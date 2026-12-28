@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
-"PO-Revision-Date: 2026-12-28 20:24\n"
+"PO-Revision-Date: 2026-12-28 20:49\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -21,57 +21,57 @@ msgstr "Deutsch"
 
 #: src/backend/account.rs
 msgid "Quit Roblox first. While it's open it would write the session back."
-msgstr ""
+msgstr "Beenden Sie Roblox zuerst, während es geöffnet ist, würde es die Sitzung zurückschreiben."
 
 #: src/backend/account.rs
 msgid "Signing out only works for the prefix XylarBlox manages."
-msgstr ""
+msgstr "Die Abmeldung funktioniert nur für den Prefix den XylarBlox Verwaltet."
 
 #: src/backend/accounts.rs
 msgid "Quit Roblox before you change accounts."
-msgstr ""
+msgstr "Schließen Sie Roblox bevor Sie Konten ändern."
 
 #: src/backend/accounts.rs
 msgid "Accounts only work with the prefix XylarBlox manages."
-msgstr ""
+msgstr "Die Abmeldung funktioniert nur für den Prefix den XylarBlox Verwaltet."
 
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Quit Roblox before you clear its cache."
-msgstr ""
+msgstr "Beenden Sie Roblox, bevor Sie den Cache löschen."
 
 #: src/backend/cache.rs
 msgid "Only the cache of the prefix XylarBlox manages can be cleared."
-msgstr ""
+msgstr "Nur der Cache des Präfixes den XylarBlox verwaltet kann geleert werden."
 
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Emptying the Roblox cache"
-msgstr ""
+msgstr "Roblox Cache wird geleert"
 
 #: src/backend/desktop_entries.rs
 msgid "Shows the XylarBlox window"
-msgstr ""
+msgstr "Zeigt das XylarBlox-Fenster"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox"
-msgstr ""
+msgstr "Gehe direkt in Roblox"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox Studio"
-msgstr ""
+msgstr "Gehe direkt in Roblox Studio"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into this Roblox game"
-msgstr ""
+msgstr "Geht direkt in dieses Roblox Spiel"
 
 #: src/backend/destination.rs
 msgid "Searching {region_label} for a server"
-msgstr ""
+msgstr "Suche {region_label} nach einem Server"
 
 #: src/backend/diagnostics.rs
 msgid "Gathering diagnostics"
-msgstr ""
+msgstr "Sammelt Diagnosen"
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
@@ -316,64 +316,65 @@ msgstr "Betreten"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Close the game you're in first"
-msgstr ""
+msgstr "Beende zuerst das Spiel, in dem du gerade bist"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Open profile"
-msgstr ""
+msgstr "Profil öffnen"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Remove {friend} from your friends?"
-msgstr ""
+msgstr "{friend} aus deiner Freundesliste entfernen?"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Remove friend"
-msgstr ""
+msgstr "Freund entfernen"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Friended"
-msgstr ""
+msgstr "Befreundet"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Request Sent"
-msgstr ""
+msgstr "Anfrage gesendet"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Accept"
-msgstr ""
+msgstr "Akzeptieren"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Send Friend Request"
-msgstr ""
+msgstr "Freundschaftsanfrage senden"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Your games, friends and avatar come from your Roblox account, so this menu needs you to sign in first. Roblox's own sign-in page opens, and this menu comes back when you're done. XylarBlox never sees your password, and your session is only sent to roblox.com."
-msgstr ""
+msgstr "Deine Spiele, Freunde und dein Avatar stammen von deinem Roblox-Konto. Deshalb musst du dich zuerst anmelden, damit dieses Menü darauf zugreifen kann. Die offizielle Anmeldeseite von Roblox wird geöffnet. Sobald du fertig bist, kehrst du automatisch zu diesem Menü zurück. XylarBlox sieht niemals dein Passwort, und deine Anmeldesitzung wird ausschließlich an roblox.com gesendet."
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "You're already signed in to Roblox on this computer. This menu needs that session to show your games, friends and avatar. It's only ever sent to roblox.com."
-msgstr ""
+msgstr "Du bist auf diesem Computer bereits bei Roblox angemeldet. Dieses Menü benötigt diese Sitzung, um deine Spiele, Freunde und deinen Avatar anzuzeigen.\n"
+"Diese Sitzung wird NUR an roblox.com gesendet."
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in again"
-msgstr ""
+msgstr "Nochmal anmelden"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in to Roblox"
-msgstr ""
+msgstr "Bei Roblox anmelden"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 #: src/pages/roblox_menu/home.rs
 msgid "Continue"
-msgstr ""
+msgstr "weitermachen"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Asking Roblox…"
-msgstr ""
+msgstr "Roblox wird angefragt..."
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Try again"
-msgstr ""
+msgstr "Versuchen Sie es erneut"
 
 #: src/components/error_dialog.rs
 msgid "That didn't work"
@@ -439,7 +440,7 @@ msgstr ""
 #: src/components/logs_dialog.rs
 #: src/pages/home/logs_button.rs
 msgid "Logs"
-msgstr ""
+msgstr "Protokolle"
 
 #: src/components/open_link_dialog.rs
 msgid "Open this Roblox link?"
