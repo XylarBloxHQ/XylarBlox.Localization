@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
-"PO-Revision-Date: 2026-12-28 15:15\n"
+"PO-Revision-Date: 2026-12-28 16:21\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -97,7 +97,7 @@ msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Double-clicking an .rbxl or .rbxlx file starts Roblox Studio"
-msgstr ""
+msgstr ".rbxl veya .rbxlx dosyasına çift tıklamak Roblox Studio'yu başlatır"
 
 #: src/backend/handlers.rs
 msgid "Sends Roblox links to XylarBlox"
@@ -189,7 +189,7 @@ msgstr ""
 
 #: src/backend/updater.rs
 msgid "Updating has to wait until Roblox is closed and XylarBlox is idle."
-msgstr ""
+msgstr "Güncelleme için Roblox'un kapanması ve XylarBlox'un boşta olması beklenmelidir."
 
 #: src/backend/vpn_guard.rs
 msgid "Your VPN disconnected, so XylarBlox closed Roblox."
@@ -205,11 +205,11 @@ msgstr ""
 
 #: src/backend/vr.rs
 msgid "This build of XylarBlox has no VR library. It's built when clang and lld are installed."
-msgstr ""
+msgstr "Bu XylarBlox derlemesinde VR kütüphanesi yok. clang ve lld kurulu olduğunda derlenir."
 
 #: src/backend/vr.rs
 msgid "The selected Rosemary can't load VR into Roblox yet. Update it, or choose another one under Runtime."
-msgstr ""
+msgstr "Seçili Rosemary henüz Roblox'a VR yükleyemiyor. Güncelleyin veya Runtime altından başka bir tane seçin."
 
 #: src/backend/vr.rs
 msgid "The OpenXR loader isn't installed (package openxr or libopenxr-loader1)."
