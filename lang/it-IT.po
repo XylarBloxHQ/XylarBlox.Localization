@@ -1,11 +1,19 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: XylarBlox\n"
+"Project-Id-Version: xylarblox\n"
 "Report-Msgid-Bugs-To: https://github.com/XylarBloxHQ/XylarBlox/issues\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: it-IT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: xylarblox\n"
+"X-Crowdin-Project-ID: 967513\n"
+"X-Crowdin-Language: it\n"
+"X-Crowdin-File: /[XylarBloxHQ.XylarBlox.Localization] main/lang/en-US.pot\n"
+"X-Crowdin-File-ID: 6\n"
+"Language-Team: Italian\n"
+"Language: it_IT\n"
+"PO-Revision-Date: 2026-12-28 14:49\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -524,7 +532,7 @@ msgstr "Cerca un'impostazione"
 
 #: src/components/settings_search.rs
 msgid "Ctrl+F"
-msgstr "Ctrl+F"
+msgstr ""
 
 #: src/components/settings_search.rs
 msgid "Nothing found"
@@ -610,7 +618,7 @@ msgstr "Qui compaiono i giochi a cui giochi."
 #: src/pages/roblox_menu/activity.rs
 #: src/state/server_history.rs
 msgid "Place {number}"
-msgstr "Place {number}"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
@@ -711,8 +719,10 @@ msgid "Nothing found."
 msgstr "Nessun risultato."
 
 #: src/pages/roblox_menu/marketplace.rs
-msgid "{item}\nOpens on roblox.com, where you can buy it"
-msgstr "{item}\nSi apre su roblox.com, dove puoi comprarlo"
+msgid "{item}\n"
+"Opens on roblox.com, where you can buy it"
+msgstr "{item}\n"
+"Si apre su roblox.com, dove puoi comprarlo"
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Free"
@@ -725,7 +735,7 @@ msgstr "Non in vendita"
 #: src/pages/roblox_menu/mod.rs
 #: src/xylarblox.rs
 msgid "Home"
-msgstr "Home"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Games"
@@ -733,11 +743,11 @@ msgstr "Giochi"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Marketplace"
-msgstr "Marketplace"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Avatar"
-msgstr "Avatar"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Activity"
@@ -905,7 +915,7 @@ msgstr "Account Roblox"
 
 #: src/pages/settings/account.rs
 msgid "Account"
-msgstr "Account"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Play as"
@@ -953,8 +963,10 @@ msgid "The saved session is erased, so Roblox asks you to sign in next time."
 msgstr "La sessione salvata viene cancellata, quindi la prossima volta Roblox ti chiederà di accedere."
 
 #: src/pages/settings/advanced.rs
-msgid "⚠️ Expert options\nA wrong value here can stop Roblox or XylarBlox from working."
-msgstr "⚠️ Opzioni per esperti\nUn valore sbagliato qui può impedire a Roblox o a XylarBlox di funzionare."
+msgid "⚠️ Expert options\n"
+"A wrong value here can stop Roblox or XylarBlox from working."
+msgstr "⚠️ Opzioni per esperti\n"
+"Un valore sbagliato qui può impedire a Roblox o a XylarBlox di funzionare."
 
 #: src/pages/settings/bound_rows.rs
 msgid "None"
@@ -1080,7 +1092,7 @@ msgstr "Generali"
 
 #: src/pages/settings/desktop.rs
 msgid "Privacy"
-msgstr "Privacy"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Mods"
@@ -1240,7 +1252,7 @@ msgstr "Distanza di dettaglio dei modelli, dal livello 3 al 4"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Rendering"
-msgstr "Rendering"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Let Roblox handle Alt+Enter"
@@ -1364,7 +1376,7 @@ msgstr "Super+F la cambia mentre giochi, se il tuo desktop non usa già quei tas
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscaling"
-msgstr "Upscaling"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Roblox draws at one size and Gamescope shows it at another"
@@ -1550,8 +1562,10 @@ msgid "MangoHud needs a Flatpak extension"
 msgstr "A MangoHud serve un'estensione Flatpak"
 
 #: src/pages/settings/mangohud.rs
-msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n{command}"
-msgstr "Un Flatpak non può usare il MangoHud del tuo sistema. Aggiungi l'estensione, poi riapri XylarBlox:\n\n{command}"
+msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n"
+"{command}"
+msgstr "Un Flatpak non può usare il MangoHud del tuo sistema. Aggiungi l'estensione, poi riapri XylarBlox:\n\n"
+"{command}"
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Pointer"
@@ -1644,7 +1658,7 @@ msgstr "Più prestazioni"
 
 #: src/pages/settings/performance.rs
 msgid "Ultra Performance"
-msgstr "Ultra Performance"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Simpler graphics that keep lights and shadows: low textures, simpler shapes, no grass and no antialiasing. Overrides conflicting FastFlags"
@@ -1924,7 +1938,7 @@ msgstr "Massimo"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Comfort"
-msgstr "Comfort"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/state/process_priority.rs
@@ -2018,7 +2032,7 @@ msgstr "Statistiche sulle prestazioni"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Audio"
-msgstr "Audio"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Master volume (%)"
@@ -2086,7 +2100,7 @@ msgstr "Terza persona, verticale"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad"
-msgstr "Gamepad"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad camera speed"
@@ -2102,7 +2116,7 @@ msgstr "Schermo e chat"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Chat"
-msgstr "Chat"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Player list"
@@ -2210,7 +2224,7 @@ msgstr "Altro"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Renderer"
-msgstr "Renderer"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Which graphics card renders the game."
@@ -2331,11 +2345,11 @@ msgstr "Scegli il file di un runner…"
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/studio.rs
 msgid "Runner"
-msgstr "Runner"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Prefix"
-msgstr "Prefix"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "The Darwin filesystem Roblox runs in."
@@ -2675,15 +2689,15 @@ msgstr "Alta"
 
 #: src/state/roblox_people.rs
 msgid "Offline"
-msgstr "Offline"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Online"
-msgstr "Online"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "In Studio"
-msgstr "In Studio"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Playing"
@@ -2699,7 +2713,7 @@ msgstr "Immediato (senza V-Sync)"
 
 #: src/state/rosemary_options.rs
 msgid "FIFO (V-Sync)"
-msgstr "FIFO (V-Sync)"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "FIFO relaxed (adaptive V-Sync)"
@@ -2748,3 +2762,4 @@ msgstr "Impossibile aprire {path} ({error}), quindi si riparte dai valori predef
 #: src/xylarblox.rs
 msgid "Servers"
 msgstr "Server"
+
