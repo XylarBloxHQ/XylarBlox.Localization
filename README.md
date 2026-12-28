@@ -10,7 +10,6 @@ These are the texts of [XylarBlox](https://github.com/XylarBloxHQ/XylarBlox) in 
 - Names stay in English: XylarBlox, Roblox, Studio, Rosemary, FastFlags, Vulkan, OpenGL.
 - Write like you'd say it to a friend, short and clear.
 - A text without a translation shows up in English, so nothing breaks if a language isn't finished.
-
 - The first text asks for the name of your language, like "Italiano". It's what people see in Settings.
 
 ## When does a language show up in XylarBlox?
@@ -26,3 +25,11 @@ Everything is in `lang/`, with one file per language:
 | `en-US.pot` | English, the texts everyone translates from. Made from the app's code, so don't edit it by hand |
 | `it-IT.po` | Italian |
 | Other `.po` files | Added by Crowdin |
+
+## Contributors
+
+| | |
+| :---: | :---: |
+| [<img src="https://github.com/mrmariixx.png?size=96" width="64" alt=""><br>**Mrmariix**](https://github.com/mrmariixx) | [<img src="https://github.com/KingAR1000.png?size=96" width="64" alt=""><br>**KingAR1000**](https://github.com/KingAR1000) |
+
+Thanks to everyone who translates on [Crowdin](https://crowdin.com/project/xylarblox) too.
