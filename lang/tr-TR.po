@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
-"PO-Revision-Date: 2026-12-28 16:21\n"
+"PO-Revision-Date: 2026-12-28 17:48\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -213,7 +213,7 @@ msgstr "Seçili Rosemary henüz Roblox'a VR yükleyemiyor. Güncelleyin veya Run
 
 #: src/backend/vr.rs
 msgid "The OpenXR loader isn't installed (package openxr or libopenxr-loader1)."
-msgstr ""
+msgstr "OpenXR yükleyicisi kurulu değil (openxr veya libopenxr-loader1 paketi)."
 
 #: src/backend/vr.rs
 msgid "No VR runtime found. Install SteamVR, WiVRn or Monado."
@@ -225,7 +225,7 @@ msgstr ""
 
 #: src/backend/windows/handlers.rs
 msgid "Edit in Studio and Studio sign-in"
-msgstr ""
+msgstr "Studio'da Düzenle ve Studio oturum açma"
 
 #: src/backend/windows.rs
 msgid "Preparing {app}"
