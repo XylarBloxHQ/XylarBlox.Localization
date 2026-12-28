@@ -1,0 +1,3 @@
+files:
+  - source: /xylarblox.pot
+    translation: /translations/%locale_with_underscore%.po
