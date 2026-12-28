@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
-"PO-Revision-Date: 2026-12-28 17:48\n"
+"PO-Revision-Date: 2026-12-28 19:03\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -332,19 +332,19 @@ msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Friended"
-msgstr ""
+msgstr "Eklendi"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Request Sent"
-msgstr ""
+msgstr "İstek Gönderildi"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Accept"
-msgstr ""
+msgstr "Kabul Et"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Send Friend Request"
-msgstr ""
+msgstr "Arkadaşlık İsteği Gönder"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Your games, friends and avatar come from your Roblox account, so this menu needs you to sign in first. Roblox's own sign-in page opens, and this menu comes back when you're done. XylarBlox never sees your password, and your session is only sent to roblox.com."
@@ -352,11 +352,11 @@ msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "You're already signed in to Roblox on this computer. This menu needs that session to show your games, friends and avatar. It's only ever sent to roblox.com."
-msgstr ""
+msgstr "Bu bilgisayarda Roblox oturumunuz zaten açık. Bu menünün oyunlarınızı, arkadaşlarınızı ve avatarınızı gösterebilmesi için bu oturuma ihtiyacı var. Oturum yalnızca roblox.com'a gönderilir."
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in again"
-msgstr ""
+msgstr "Tekrar oturum aç"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in to Roblox"
@@ -434,7 +434,7 @@ msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Find (Ctrl+F)"
-msgstr ""
+msgstr "Ara (Ctrl+F)"
 
 #: src/components/logs_dialog.rs
 #: src/pages/home/logs_button.rs
@@ -461,7 +461,7 @@ msgstr ""
 
 #: src/components/play_action.rs
 msgid "Roblox is already running."
-msgstr ""
+msgstr "Roblox zaten çalışıyor."
 
 #: src/components/play_action.rs
 msgid "Roblox Studio is already running."
@@ -492,7 +492,7 @@ msgstr ""
 
 #: src/components/play_action.rs
 msgid "Stop"
-msgstr ""
+msgstr "Durdur"
 
 #: src/components/play_action.rs
 msgid "Stopping…"
@@ -500,7 +500,7 @@ msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "{app} is running"
-msgstr ""
+msgstr "{app} çalışıyor"
 
 #: src/components/roblox_status.rs
 msgid "Open the installed {app} application"
@@ -512,7 +512,7 @@ msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Opening {app}…"
-msgstr ""
+msgstr "{app} açılıyor..."
 
 #: src/components/roblox_status.rs
 msgid "Playing {game}"
