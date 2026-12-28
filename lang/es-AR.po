@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: Spanish, Argentina\n"
 "Language: es_AR\n"
-"PO-Revision-Date: 2026-12-28 21:46\n"
+"PO-Revision-Date: 2026-12-28 23:16\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -25,7 +25,7 @@ msgstr "Salí de Roblox primero. Mientras esté abierto podría volver a escribi
 
 #: src/backend/account.rs
 msgid "Signing out only works for the prefix XylarBlox manages."
-msgstr "Cerrar sesión solo sirve para el prefijo que XylarBlox maneja"
+msgstr "Cerrar sesión solo sirve para el prefijo que XylarBlox maneja."
 
 #: src/backend/accounts.rs
 msgid "Quit Roblox before you change accounts."
@@ -2509,257 +2509,257 @@ msgstr "Soporte"
 
 #: src/pages/settings/updates.rs
 msgid "Look for updates"
-msgstr ""
+msgstr "Buscar actualizaciones"
 
 #: src/pages/settings/updates.rs
 msgid "Version"
-msgstr ""
+msgstr "Versión"
 
 #: src/pages/settings/vr.rs
 msgid "Play in VR"
-msgstr ""
+msgstr "Jugar en VR"
 
 #: src/pages/settings/vr.rs
 msgid "Show the game in its window too"
-msgstr ""
+msgstr "Mostrar también el juego en su ventana"
 
 #: src/pages/settings/vr.rs
 msgid "Copies the headset's picture about 30 times a second. Turn it off for the smoothest VR"
-msgstr ""
+msgstr "Copia la imagen del auricular 30 veces por segundo. Desactivala para una RV más rápida."
 
 #: src/pages/settings/vr.rs
 msgid "Headset refresh rate"
-msgstr ""
+msgstr "Tasa de actualización de auriculares"
 
 #: src/pages/settings/vr.rs
 msgid "A lower rate your PC can hold feels smoother than a higher one it misses"
-msgstr ""
+msgstr "Una tasa más baja que tu PC puede tener una sensación más rápida que la más alta que te falta"
 
 #: src/pages/settings/vr.rs
 msgid "OpenGL on Vulkan (zink)"
-msgstr ""
+msgstr "OpenGL en Vulkan (zink)"
 
 #: src/pages/settings/vr.rs
 msgid "Runs Roblox's OpenGL renderer on Mesa's Vulkan driver"
-msgstr ""
+msgstr "Ejecuta el renderizador OpenGL en el controlador Vulkan de Mesa"
 
 #: src/pages/settings/vr.rs
 msgid "Plays Roblox on a headset through this computer's OpenXR runtime, like SteamVR, WiVRn or Monado. VR uses Roblox's OpenGL renderer."
-msgstr ""
+msgstr "Reproduce Roblox en un auricular a través del runtime OpenXR de esta computadora, como SteamVR, WiVRn o Monado. RV utiliza el renderizador OpenGL de Roblox."
 
 #: src/pages/settings/vr.rs
 msgid "Render scale (%)"
-msgstr ""
+msgstr "Escala de renderizado (%)"
 
 #: src/pages/settings/vr.rs
 msgid "Percent of the headset's recommended resolution. The setting that changes FPS the most"
-msgstr ""
+msgstr "Porcentaje de la resolución recomendada de los auriculares. El ajuste que cambia más FPS"
 
 #: src/pages/settings/vr_access.rs
 msgid "Let XylarBlox reach your headset"
-msgstr ""
+msgstr "Dejar que XylarBlox llegue a tus auriculares"
 
 #: src/pages/settings/vr_access.rs
 msgid "XylarBlox runs as a Flatpak, so it can't reach this computer's OpenXR runtime yet. Run this in a terminal to let it read where Monado or WiVRn is installed and talk to it, then restart XylarBlox:"
-msgstr ""
+msgstr "XylarBlox se ejecuta como un Flatpak, por lo que no puede llegar al runtime de OpenXR de esta computadora. Ejecutá esto en una terminal para permitirle leer donde Monado o WiVRn está instalado y que hable con él, y luego reiniciá XylarBlox:"
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Worth a look in Windows"
-msgstr ""
+msgstr "Vale la pena chequear esto en Windows"
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Settings that can cost you FPS. XylarBlox shows them and leaves them to you."
-msgstr ""
+msgstr "Configuración que puede costar FPS. XylarBlox los muestra y te los deja."
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Nothing to improve here"
-msgstr ""
+msgstr "Nada que mejorar acá"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Graphics API"
-msgstr ""
+msgstr "API de gráficos"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Automatic suits most computers. If Roblox stutters, try Vulkan and compare"
-msgstr ""
+msgstr "\"Automatico\" Se adapta automáticamente a la mayoría de las computadoras. Si Roblox va mal, intentá con Vulkan y compará"
 
 #: src/pages/settings/windows_performance.rs
 msgid "High performance while playing"
-msgstr ""
+msgstr "Alto rendimiento mientras jugás"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Switches Windows to its High performance power plan and back afterwards. Uses more battery and makes more heat"
-msgstr ""
+msgstr "Cambia Windows a su plan de alto rendimiento y lo devuelve a como estaba antes cuando termina. Usa más batería y hace más calor"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Priority"
-msgstr ""
+msgstr "Prioridad"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Helps when other programs are busy. High can make voice calls and recordings stutter"
-msgstr ""
+msgstr "Ayuda cuando otros programas están ocupados. \"Alto\" puede hacer llamadas de voz y grabaciones entrecortadas."
 
 #: src/pages/settings/windows_performance.rs
 msgid "Slow down in the background"
-msgstr ""
+msgstr "Ralentizar en segundo plano"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Roblox gives way to other programs while you're in another window"
-msgstr ""
+msgstr "Roblox da paso a otros programas mientras estás en otra ventana"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Compress Roblox's files"
-msgstr ""
+msgstr "Comprimir los archivos de Roblox"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Takes less space on the disk with the compression built into Windows. Turning it off undoes it"
-msgstr ""
+msgstr "Hace menos espacio en el disco con la compresión incorporada en Windows. Desactivarla lo deshace"
 
 #: src/state/app_font.rs
 msgid "Wide"
-msgstr ""
+msgstr "Ancho"
 
 #: src/state/fast_flags.rs
 msgid "That isn't a JSON object with flags."
-msgstr ""
+msgstr "Eso no es un objeto JSON con flags."
 
 #: src/state/gamescope.rs
 msgid "Linear (smooth)"
-msgstr ""
+msgstr "Lineal (suave)"
 
 #: src/state/gamescope.rs
 msgid "Nearest (blocky)"
-msgstr ""
+msgstr "Más cercano (cuadrado)"
 
 #: src/state/gamescope.rs
 msgid "Pixel (clean edges)"
-msgstr ""
+msgstr "Pixel (bordes limpios)"
 
 #: src/state/gamescope.rs
 msgid "Integer (whole steps)"
-msgstr ""
+msgstr "Entero (pasos completos)"
 
 #: src/state/gamescope.rs
 msgid "Stretch to fill"
-msgstr ""
+msgstr "Estirar para rellenar"
 
 #: src/state/gamescope.rs
 msgid "Full screen"
-msgstr ""
+msgstr "Pantalla completa"
 
 #: src/state/gamescope.rs
 msgid "Borderless"
-msgstr ""
+msgstr "Sin bordes"
 
 #: src/state/gamescope.rs
 msgid "Window"
-msgstr ""
+msgstr "Ventana"
 
 #: src/state/gamescope_presets.rs
 msgid "Screen size"
-msgstr ""
+msgstr "Tamaño de pantalla"
 
 #: src/state/gamescope_presets.rs
 msgid "No upscaling"
-msgstr ""
+msgstr "Sin reescalado"
 
 #: src/state/launch_mode.rs
 msgid "Go straight into Roblox"
-msgstr ""
+msgstr "Ir directo a Roblox"
 
 #: src/state/mods.rs
 msgid "Purple crosshair"
-msgstr ""
+msgstr "Crosshair púrpura"
 
 #: src/state/mods.rs
 msgid "Dot"
-msgstr ""
+msgstr "Punto"
 
 #: src/state/mods.rs
 msgid "My own file or folder"
-msgstr ""
+msgstr "Mi propio archivo o carpeta"
 
 #: src/state/process_priority.rs
 msgid "Above normal"
-msgstr ""
+msgstr "Sobre lo normal"
 
 #: src/state/process_priority.rs
 msgid "High"
-msgstr ""
+msgstr "Alto"
 
 #: src/state/roblox_people.rs
 msgid "Offline"
-msgstr ""
+msgstr "Desconectado"
 
 #: src/state/roblox_people.rs
 msgid "Online"
-msgstr ""
+msgstr "En línea"
 
 #: src/state/roblox_people.rs
 msgid "In Studio"
-msgstr ""
+msgstr "En Studio"
 
 #: src/state/roblox_people.rs
 msgid "Playing"
-msgstr ""
+msgstr "Jugando"
 
 #: src/state/rosemary_options.rs
 msgid "Metal (via Vulkan)"
-msgstr ""
+msgstr "Metal (a través de Vulkan)"
 
 #: src/state/rosemary_options.rs
 msgid "Immediate (no V-Sync)"
-msgstr ""
+msgstr "Inmediato (sin V-Sync)"
 
 #: src/state/rosemary_options.rs
 msgid "FIFO (V-Sync)"
-msgstr ""
+msgstr "FIFO (V-Sync)"
 
 #: src/state/rosemary_options.rs
 msgid "FIFO relaxed (adaptive V-Sync)"
-msgstr ""
+msgstr "FIFO relajado (V-Sync adaptativo)"
 
 #: src/state/rosemary_options.rs
 msgid "Adaptive V-Sync"
-msgstr ""
+msgstr "V-Sync adaptativo"
 
 #: src/state/rosemary_options.rs
 msgid "Leave it to the headset"
-msgstr ""
+msgstr "Dejaselo a los auriculares"
 
 #: src/state/rosemary_options.rs
 msgid "Mac-style"
-msgstr ""
+msgstr "Estilo Mac"
 
 #: src/state/rosemary_options.rs
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 #: src/state.rs
 msgid "Rosemary default"
-msgstr ""
+msgstr "Rosemary por defecto"
 
 #: src/state.rs
 msgid "Same as Player"
-msgstr ""
+msgstr "Igual que el jugador"
 
 #: src/state.rs
 msgid "Your settings file was unreadable, so everything starts from the defaults."
-msgstr ""
+msgstr "Su archivo de configuración era ilegible, por lo que todo empieza por defecto."
 
 #: src/state.rs
 msgid "These settings had unknown values and went back to their defaults: {names}."
-msgstr ""
+msgstr "Estos ajustes tenían valores desconocidos y volvieron a sus valores predeterminados: {names}."
 
 #: src/state.rs
 msgid "{what_happened} The old file is kept at {path}."
-msgstr ""
+msgstr "{what_happened} El archivo antiguo se mantiene en {path}."
 
 #: src/state.rs
 msgid "{path} couldn't be opened ({error}), so everything starts from the defaults."
-msgstr ""
+msgstr "{path} no se pudo abrir ({error}), así que todo arranca con lo que está por defecto."
 
 #: src/xylarblox.rs
 msgid "Servers"
-msgstr ""
+msgstr "Servidores"
 
