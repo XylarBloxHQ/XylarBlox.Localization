@@ -13,11 +13,11 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
-"PO-Revision-Date: 2026-12-28 14:49\n"
+"PO-Revision-Date: 2026-12-28 20:24\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
-msgstr ""
+msgstr "Deutsch"
 
 #: src/backend/account.rs
 msgid "Quit Roblox first. While it's open it would write the session back."
@@ -272,23 +272,23 @@ msgstr ""
 #: src/pages/settings/account.rs
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Cancel"
-msgstr ""
+msgstr "Abbrechen"
 
 #: src/components/close_roblox_dialog.rs
 msgid "Quit Roblox as well?"
-msgstr ""
+msgstr "Roblox ebenfalls schließen?"
 
 #: src/components/close_roblox_dialog.rs
 msgid "A game is still open, and it closes together with XylarBlox."
-msgstr ""
+msgstr "Ein Spiel ist noch geöffnet und wird zusammen mit XylarBlox geschlossen."
 
 #: src/components/close_roblox_dialog.rs
 msgid "Back to the game"
-msgstr ""
+msgstr "Zurück zum Spiel"
 
 #: src/components/close_roblox_dialog.rs
 msgid "Quit both"
-msgstr ""
+msgstr "Beide beenden"
 
 #: src/components/command_dialog.rs
 #: src/components/error_dialog.rs
@@ -298,21 +298,21 @@ msgstr ""
 #: src/pages/settings/game_mode.rs
 #: src/pages/settings/mangohud.rs
 msgid "Close"
-msgstr ""
+msgstr "Schließen"
 
 #: src/components/command_dialog.rs
 #: src/pages/settings/custom_flags/transfer.rs
 #: src/pages/settings/mangohud.rs
 msgid "Copy"
-msgstr ""
+msgstr "Kopieren"
 
 #: src/components/custom_ui/mod.rs
 msgid "The page couldn't be opened: {error}"
-msgstr ""
+msgstr "Diese Seite konnte nicht geöffnet werden: {error}"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Join"
-msgstr ""
+msgstr "Betreten"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Close the game you're in first"
