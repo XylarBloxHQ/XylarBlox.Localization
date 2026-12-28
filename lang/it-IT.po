@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
-"PO-Revision-Date: 2026-12-28 14:49\n"
+"PO-Revision-Date: 2026-12-28 23:16\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -532,7 +532,7 @@ msgstr "Cerca un'impostazione"
 
 #: src/components/settings_search.rs
 msgid "Ctrl+F"
-msgstr ""
+msgstr "CTRL + F"
 
 #: src/components/settings_search.rs
 msgid "Nothing found"
@@ -618,7 +618,7 @@ msgstr "Qui compaiono i giochi a cui giochi."
 #: src/pages/roblox_menu/activity.rs
 #: src/state/server_history.rs
 msgid "Place {number}"
-msgstr ""
+msgstr "Piazza {number}"
 
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
@@ -735,7 +735,7 @@ msgstr "Non in vendita"
 #: src/pages/roblox_menu/mod.rs
 #: src/xylarblox.rs
 msgid "Home"
-msgstr ""
+msgstr "Inizio"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Games"
@@ -743,11 +743,11 @@ msgstr "Giochi"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Marketplace"
-msgstr ""
+msgstr "Negozio"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Avatar"
-msgstr ""
+msgstr "Avatar"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Activity"
@@ -915,7 +915,7 @@ msgstr "Account Roblox"
 
 #: src/pages/settings/account.rs
 msgid "Account"
-msgstr ""
+msgstr "Account"
 
 #: src/pages/settings/account.rs
 msgid "Play as"
@@ -1092,7 +1092,7 @@ msgstr "Generali"
 
 #: src/pages/settings/desktop.rs
 msgid "Privacy"
-msgstr ""
+msgstr "Privacy"
 
 #: src/pages/settings/desktop.rs
 msgid "Mods"
@@ -1252,7 +1252,7 @@ msgstr "Distanza di dettaglio dei modelli, dal livello 3 al 4"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Rendering"
-msgstr ""
+msgstr "Renderizzazione"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Let Roblox handle Alt+Enter"
@@ -1376,7 +1376,7 @@ msgstr "Super+F la cambia mentre giochi, se il tuo desktop non usa già quei tas
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscaling"
-msgstr ""
+msgstr "Ridimensionamento"
 
 #: src/pages/settings/gamescope.rs
 msgid "Roblox draws at one size and Gamescope shows it at another"
@@ -1658,7 +1658,7 @@ msgstr "Più prestazioni"
 
 #: src/pages/settings/performance.rs
 msgid "Ultra Performance"
-msgstr ""
+msgstr "Ultra Prestazioni"
 
 #: src/pages/settings/performance.rs
 msgid "Simpler graphics that keep lights and shadows: low textures, simpler shapes, no grass and no antialiasing. Overrides conflicting FastFlags"
@@ -1938,7 +1938,7 @@ msgstr "Massimo"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Comfort"
-msgstr ""
+msgstr "Comfort"
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/state/process_priority.rs
@@ -2032,7 +2032,7 @@ msgstr "Statistiche sulle prestazioni"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Master volume (%)"
@@ -2100,7 +2100,7 @@ msgstr "Terza persona, verticale"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad"
-msgstr ""
+msgstr "Gamepad"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad camera speed"
@@ -2116,7 +2116,7 @@ msgstr "Schermo e chat"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Chat"
-msgstr ""
+msgstr "Chat"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Player list"
@@ -2224,7 +2224,7 @@ msgstr "Altro"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Renderer"
-msgstr ""
+msgstr "Motore grafico"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Which graphics card renders the game."
@@ -2345,11 +2345,11 @@ msgstr "Scegli il file di un runner…"
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/studio.rs
 msgid "Runner"
-msgstr ""
+msgstr "Runner"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Prefix"
-msgstr ""
+msgstr "Prefisso"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "The Darwin filesystem Roblox runs in."
@@ -2689,15 +2689,15 @@ msgstr "Alta"
 
 #: src/state/roblox_people.rs
 msgid "Offline"
-msgstr ""
+msgstr "Non in linea"
 
 #: src/state/roblox_people.rs
 msgid "Online"
-msgstr ""
+msgstr "In linea"
 
 #: src/state/roblox_people.rs
 msgid "In Studio"
-msgstr ""
+msgstr "Su Roblox Studio"
 
 #: src/state/roblox_people.rs
 msgid "Playing"
@@ -2713,7 +2713,7 @@ msgstr "Immediato (senza V-Sync)"
 
 #: src/state/rosemary_options.rs
 msgid "FIFO (V-Sync)"
-msgstr ""
+msgstr "FIFO (V-Sync)"
 
 #: src/state/rosemary_options.rs
 msgid "FIFO relaxed (adaptive V-Sync)"
