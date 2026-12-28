@@ -11,9 +11,18 @@ These are the texts of [XylarBlox](https://github.com/XylarBloxHQ/XylarBlox) in 
 - Write like you'd say it to a friend, short and clear.
 - A text without a translation shows up in English, so nothing breaks if a language isn't finished.
 
+- The first text asks for the name of your language, like "Italiano". It's what people see in Settings.
+
+## When does a language show up in XylarBlox?
+
+Once at least 80% of it is translated. Until then it waits here, so nobody gets an app that is half in one language and half in another.
+
 ## Files
+
+Everything is in `lang/`, with one file per language:
 
 | File | What it is |
 | --- | --- |
-| `xylarblox.pot` | The English texts. Made from the app's code, so don't edit it by hand |
-| `translations/` | One file per language, written by Crowdin |
+| `en-US.pot` | English, the texts everyone translates from. Made from the app's code, so don't edit it by hand |
+| `it-IT.po` | Italian |
+| Other `.po` files | Added by Crowdin |
