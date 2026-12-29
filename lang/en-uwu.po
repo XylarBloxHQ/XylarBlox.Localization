@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: XylarBlox\n"
+"Project-Id-Version: xylarblox\n"
 "Report-Msgid-Bugs-To: https://github.com/XylarBloxHQ/XylarBlox/issues\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -12,308 +12,309 @@ msgstr ""
 "X-Crowdin-File: /[XylarBloxHQ.XylarBlox.Localization] main/lang/en-US.pot\n"
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: UwUish\n"
-"Language: en_US\n"
+"Language: en_uw\n"
+"PO-Revision-Date: 2026-12-29 02:47\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
-msgstr "UwUish"
+msgstr ""
 
 #: src/backend/account.rs
 msgid "Quit Roblox first. While it's open it would write the session back."
-msgstr "Quit Roblox fiwst. Whiwe it's open it wouwd wwite da session back."
+msgstr ""
 
 #: src/backend/account.rs
 msgid "Signing out only works for the prefix XylarBlox manages."
-msgstr "Signing out onwy wowks fow da pwefix XylarBlox manages."
+msgstr ""
 
 #: src/backend/accounts.rs
 msgid "Quit Roblox before you change accounts."
-msgstr "Quit Roblox befowe yuw change accounts. owo"
+msgstr ""
 
 #: src/backend/accounts.rs
 msgid "Accounts only work with the prefix XylarBlox manages."
-msgstr "Accounts onwy wowk with da pwefix XylarBlox manages. uwu"
+msgstr ""
 
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Quit Roblox before you clear its cache."
-msgstr "Quit Roblox befowe yuw cweaw its cache."
+msgstr ""
 
 #: src/backend/cache.rs
 msgid "Only the cache of the prefix XylarBlox manages can be cleared."
-msgstr "Onwy da cache of da pwefix XylarBlox manages can be cweawed."
+msgstr ""
 
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Emptying the Roblox cache"
-msgstr "Emptying da Roblox cache"
+msgstr ""
 
 #: src/backend/desktop_entries.rs
 msgid "Shows the XylarBlox window"
-msgstr "Shows da XylarBlox window"
+msgstr ""
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox"
-msgstr "Goes stwaight into Roblox~ uwu"
+msgstr ""
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox Studio"
-msgstr "Goes stwaight into Roblox Studio"
+msgstr ""
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into this Roblox game"
-msgstr "Goes stwaight into this Roblox game"
+msgstr ""
 
 #: src/backend/destination.rs
 msgid "Searching {region_label} for a server"
-msgstr "Seawching {region_label} fow a sewvew uwu"
+msgstr ""
 
 #: src/backend/diagnostics.rs
 msgid "Gathering diagnostics"
-msgstr "Gathewing diagnostics~"
+msgstr ""
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
 msgid "Handle Roblox links"
-msgstr "Handwe Roblox winks"
+msgstr ""
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
 msgid "Handle Roblox Studio links"
-msgstr "Handwe Roblox Studio winks~ owo"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Handle place files"
-msgstr "Handwe pwace fiwes~"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "The Play button on roblox.com (roblox:// and roblox-player:)"
-msgstr "Da Pway button on roblox.com (roblox:// and roblox-player:)"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Edit in Studio and Studio sign-in (roblox-studio: and roblox-studio-auth:)"
-msgstr "Edit in Studio and Studio sign-in (roblox-studio: and roblox-studio-auth:)~ :3"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Double-clicking an .rbxl or .rbxlx file starts Roblox Studio"
-msgstr "Doubwe-cwicking an .rbxl ow .rbxlx fiwe stawts Roblox Studio"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Sends Roblox links to XylarBlox"
-msgstr "Sends Roblox winks to XylarBlox"
+msgstr ""
 
 #: src/backend/installed_settings.rs
 msgid "Settings worker stopped unexpectedly"
-msgstr "Settings wowkew stopped unexpectedwy"
+msgstr ""
 
 #: src/backend/macos.rs
 msgid "Invalid server identifier"
-msgstr "Invawid sewvew identifiew~"
+msgstr ""
 
 #: src/backend/memory_limit.rs
 msgid "Roblox went over your memory limit, so XylarBlox closed it."
-msgstr "Roblox went ovew youw memowy wimit, so XylarBlox cwosed it~"
+msgstr ""
 
 #: src/backend/prefix.rs
 msgid "Refreshing the Darwin base to {newer_release}"
-msgstr "Wefweshing da Darwin base to {newer_release} owo"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Fetching the {name} {version} update"
-msgstr "Fetching da {name} {version} update"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Fetching {name} {version}"
-msgstr "Fetching {name} {version}~"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Moving {name} up to {version}"
-msgstr "Moving {name} up to {version}~"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Setting up {name} {version}"
-msgstr "Setting up {name} {version}~"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Looking for a newer {app}"
-msgstr "Wooking fow a nyewew {app}"
+msgstr ""
 
 #: src/backend/roblox_watch.rs
 msgid "Roblox is listening"
-msgstr "Roblox is wistening"
+msgstr ""
 
 #: src/backend/roblox_watch.rs
 msgid "Your microphone is on"
-msgstr "Youw micwophone is on ^w^"
+msgstr ""
 
 #: src/backend/server_location.rs
 msgid "You're in"
-msgstr "Yuw'we in"
+msgstr ""
 
 #: src/backend/server_location.rs
 msgid "This server runs in {location}"
-msgstr "This sewvew wuns in {location}"
+msgstr ""
 
 #: src/backend/side_windows.rs
 #: src/backend.rs
 msgid "Your runner is missing. Pick a different one in Settings."
-msgstr "Youw wunnew is missing. Pick a diffewent one in Settings."
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "Preparing the other account"
-msgstr "Pwepawing da othew account"
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "Roblox was closed in the meantime, so the other account wasn't opened."
-msgstr "Roblox was cwosed in da meantime, so da othew account wasn't opened~"
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "The other account's sign-in couldn't be unlocked. Unlock your keyring and try again."
-msgstr "Da othew account's sign-in couwdn't be unwocked. Unwock youw keywing and twy again~ :3"
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "The window playing as {account} closed by itself."
-msgstr "Da window pwaying as {account} cwosed by itsewf."
+msgstr ""
 
 #: src/backend/studio_mcp.rs
 msgid "Install Roblox Studio in XylarBlox first."
-msgstr "Instaww Roblox Studio in XylarBlox fiwst. owo"
+msgstr ""
 
 #: src/backend/updater/appimage.rs
 msgid "Fetching XylarBlox {version}"
-msgstr "Fetching XylarBlox {version}~"
+msgstr ""
 
 #: src/backend/updater/appimage.rs
 msgid "Verifying the download"
-msgstr "Vewifying da downwoad~ uwu"
+msgstr ""
 
 #: src/backend/updater.rs
 msgid "Flatpak keeps this copy up to date"
-msgstr "Flatpak keeps this copy up to date~"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "Looking for updates…"
-msgstr "Wooking fow updates…"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "{version} is out"
-msgstr "{version} is out~"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "You have the newest version"
-msgstr "Yuw have da nyewest vewsion"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "The update check failed"
-msgstr "Da update check faiwed~"
+msgstr ""
 
 #: src/backend/updater.rs
 msgid "Updating has to wait until Roblox is closed and XylarBlox is idle."
-msgstr "Updating has to wait untiw Roblox is cwosed and XylarBlox is idwe."
+msgstr ""
 
 #: src/backend/updater.rs
 msgid "XylarBlox couldn't restart ({error}). Close it and open it again to see the change."
-msgstr "XylarBlox couwdn't westawt ({error}). Cwose it and open it again to see da change. :3"
+msgstr ""
 
 #: src/backend/vpn_guard.rs
 msgid "Your VPN disconnected, so XylarBlox closed Roblox."
-msgstr "Youw VPN disconnected, so XylarBlox cwosed Roblox~"
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "Choose an installed Rosemary to use VR."
-msgstr "Choose an instawwed Rosemary to use VR. ^w^"
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "Uses {runtime}. Start it and connect the headset before playing."
-msgstr "Uses {runtime}. Stawt it and connect da headset befowe pwaying."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "This build of XylarBlox has no VR library. It's built when clang and lld are installed."
-msgstr "This buiwd of XylarBlox has no VR wibwawy. It's buiwt when clang and lld awe instawwed. ^w^"
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "The selected Rosemary can't load VR into Roblox yet. Update it, or choose another one under Runtime."
-msgstr "Da sewected Rosemary can't woad VR into Roblox yet. Update it, ow choose anothew one undew Wuntime."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "The OpenXR loader isn't installed (package openxr or libopenxr-loader1)."
-msgstr "Da OpenXR woadew isn't instawwed (package openxr or libopenxr-loader1)~ uwu"
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "No VR runtime found. Install SteamVR, WiVRn or Monado."
-msgstr "No VR wuntime found. Instaww SteamVR, WiVRn ow Monado."
+msgstr ""
 
 #: src/backend/windows/handlers.rs
 msgid "The Play button on roblox.com then uses your mods and settings"
-msgstr "Da Pway button on roblox.com then uses youw mods and settings"
+msgstr ""
 
 #: src/backend/windows/handlers.rs
 msgid "Edit in Studio and Studio sign-in"
-msgstr "Edit in Studio and Studio sign-in~"
+msgstr ""
 
 #: src/backend/windows.rs
 msgid "Preparing {app}"
-msgstr "Pwepawing {app}"
+msgstr ""
 
 #: src/backend/windows.rs
 #: src/backend.rs
 msgid "Putting mods in place"
-msgstr "Putting mods in pwace"
+msgstr ""
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Looking up the newest Rosemary"
-msgstr "Wooking up da nyewest Rosemary~"
+msgstr ""
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Fetching Rosemary {version}"
-msgstr "Fetching Rosemary {version}~"
+msgstr ""
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Extracting Rosemary {version}"
-msgstr "Extwacting Rosemary {version}"
+msgstr ""
 
 #: src/backend.rs
 msgid "Preparing the prefix"
-msgstr "Pwepawing da pwefix"
+msgstr ""
 
 #: src/backend.rs
 msgid "Looking up the newest {app} release"
-msgstr "Wooking up da nyewest {app} wewease"
+msgstr ""
 
 #: src/backend.rs
 msgid "The Studio runner is missing. Pick a different one in Settings."
-msgstr "Da Studio wunnew is missing. Pick a diffewent one in Settings."
+msgstr ""
 
 #: src/backend.rs
 msgid "That runner isn't on this computer yet. Install it first."
-msgstr "That wunnew isn't on this computew yet. Instaww it fiwst. owo"
+msgstr ""
 
 #: src/components/cancel_button.rs
 #: src/pages/downloads/mod.rs
 #: src/pages/settings/account.rs
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Cancel"
-msgstr "Cancew~"
+msgstr ""
 
 #: src/components/close_roblox_dialog.rs
 msgid "Quit Roblox as well?"
-msgstr "Quit Roblox as weww? ^w^"
+msgstr ""
 
 #: src/components/close_roblox_dialog.rs
 msgid "A game is still open, and it closes together with XylarBlox."
-msgstr "A game is stiww open, and it cwoses togethew with XylarBlox."
+msgstr ""
 
 #: src/components/close_roblox_dialog.rs
 msgid "Back to the game"
-msgstr "Back to da game~ uwu"
+msgstr ""
 
 #: src/components/close_roblox_dialog.rs
 msgid "Quit both"
-msgstr "Quit both~"
+msgstr ""
 
 #: src/components/command_dialog.rs
 #: src/components/error_dialog.rs
@@ -324,1158 +325,1160 @@ msgstr "Quit both~"
 #: src/pages/settings/game_mode.rs
 #: src/pages/settings/mangohud.rs
 msgid "Close"
-msgstr "Cwose"
+msgstr ""
 
 #: src/components/command_dialog.rs
 #: src/pages/settings/custom_flags/transfer.rs
 #: src/pages/settings/mangohud.rs
 msgid "Copy"
-msgstr "Copy~"
+msgstr ""
 
 #: src/components/custom_ui/mod.rs
 msgid "The page couldn't be opened: {error}"
-msgstr "Da page couwdn't be opened: {error}"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Join"
-msgstr "Join~"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Close the game you're in first"
-msgstr "Cwose da game yuw'we in fiwst"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Open profile"
-msgstr "Open pwofiwe"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Remove {friend} from your friends?"
-msgstr "Wemuv {friend} fwom youw fwiends?"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Remove friend"
-msgstr "Wemuv fwiend"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Friended"
-msgstr "Fwiended"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Request Sent"
-msgstr "Wequest Sent"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Accept"
-msgstr "Accept~"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Send Friend Request"
-msgstr "Send Fwiend Wequest~"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Your games, friends and avatar come from your Roblox account, so this menu needs you to sign in first. Roblox's own sign-in page opens, and this menu comes back when you're done. XylarBlox never sees your password, and your session is only sent to roblox.com."
-msgstr "Youw games, fwiends and avataw come fwom youw Roblox account, so this menu nyeeds yuw to sign in fiwst. Roblox's own sign-in page opens, and this menu comes back when yuw'we done. XylarBlox nyevew sees youw passwowd, and youw session is onwy sent to roblox.com~"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "You're already signed in to Roblox on this computer. This menu needs that session to show your games, friends and avatar. It's only ever sent to roblox.com."
-msgstr "Yuw'we awweady signed in to Roblox on this computew. This menu nyeeds that session to show youw games, fwiends and avataw. It's onwy evew sent to roblox.com~ :3"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in again"
-msgstr "Sign in again~"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in to Roblox"
-msgstr "Sign in to Roblox~"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 #: src/pages/roblox_menu/home.rs
 msgid "Continue"
-msgstr "Continue~"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Asking Roblox…"
-msgstr "Asking Roblox…"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Try again"
-msgstr "Twy again~"
+msgstr ""
 
 #: src/components/error_dialog.rs
 msgid "That didn't work"
-msgstr "That didn't wowk"
+msgstr ""
 
 #: src/components/error_dialog.rs
 msgid "{app} didn't open"
-msgstr "{app} didn't open~"
+msgstr ""
 
 #: src/components/error_dialog.rs
 msgid "Show logs"
-msgstr "Show wogs~"
+msgstr ""
 
 #: src/components/file_row.rs
 msgid "None selected"
-msgstr "Nyone sewected~"
+msgstr ""
 
 #: src/components/file_row.rs
 #: src/pages/settings/support.rs
 msgid "Clear"
-msgstr "Cweaw~"
+msgstr ""
 
 #: src/components/file_row.rs
 msgid "Pick a file"
-msgstr "Pick a fiwe"
+msgstr ""
 
 #: src/components/file_row.rs
 msgid "Pick a folder"
-msgstr "Pick a fowdew"
+msgstr ""
 
 #: src/components/ignored_flag_icon.rs
 msgid "Not on Roblox's allowlist, so it does nothing"
-msgstr "Nyot on Roblox's awwowwist, so it does nyothing ^w^"
+msgstr ""
 
 #: src/components/launch_window.rs
 msgid "Starting {app}"
-msgstr "Stawting {app}"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Nothing Here Yet"
-msgstr "Nyothing Hewe Yet"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Start Roblox and its output appears here."
-msgstr "Stawt Roblox and its output appeaws hewe. uwu"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Copy everything, without cookies and join tickets"
-msgstr "Copy evewything, without cookies and join tickets~"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Logs copied"
-msgstr "Wogs copied uwu"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Find in the logs"
-msgstr "Find in da wogs"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Find (Ctrl+F)"
-msgstr "Find (Ctrl+F)~"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 #: src/pages/home/logs_button.rs
 msgid "Logs"
-msgstr "Wogs~"
+msgstr ""
 
 #: src/components/open_link_dialog.rs
 msgid "Open this Roblox link?"
-msgstr "Open this Roblox wink? ^w^"
+msgstr ""
 
 #: src/components/open_link_dialog.rs
 msgid "A website or another app wants to open {destination}. Continue only if you just clicked it yourself."
-msgstr "A website ow anothew app wants to open {destination}. Continue onwy if yuw just cwicked it youwsewf. :3"
+msgstr ""
 
 #: src/components/open_link_dialog.rs
 msgid "Ignore"
-msgstr "Ignowe uwu"
+msgstr ""
 
 #: src/components/open_link_dialog.rs
 #: src/pages/settings/account.rs
 #: src/pages/settings/mods/folder.rs
 #: src/pages/settings/windows_checkup.rs
 msgid "Open"
-msgstr "Open~"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Roblox is already running."
-msgstr "Roblox is awweady wunning. uwu"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Roblox Studio is already running."
-msgstr "Roblox Studio is awweady wunning."
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "That runner isn't on this computer. Pick a different one in Settings."
-msgstr "That wunnew isn't on this computew. Pick a diffewent one in Settings."
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Get Roblox"
-msgstr "Get Roblox~"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Get Roblox Studio"
-msgstr "Get Roblox Studio~"
+msgstr ""
 
 #: src/components/play_action.rs
 #: src/pages/home/macos_play_button.rs
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
 msgid "Play"
-msgstr "Pway"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Opening…"
-msgstr "Opening…"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Stop"
-msgstr "Stop~"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Stopping…"
-msgstr "Stopping… uwu"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "{app} is running"
-msgstr "{app} is wunning~"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Open the installed {app} application"
-msgstr "Open da instawwed {app} appwication owo"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Starting"
-msgstr "Stawting"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Opening {app}…"
-msgstr "Opening {app}…"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Playing {game}"
-msgstr "Pwaying {game}"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Playing a game"
-msgstr "Pwaying a game~"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "{app} isn't on this computer yet"
-msgstr "{app} isn't on this computew yet :3"
+msgstr ""
 
 #: src/components/settings_search.rs
 msgid "Find a setting"
-msgstr "Find a setting~ uwu"
+msgstr ""
 
 #: src/components/settings_search.rs
 msgid "Ctrl+F"
-msgstr "Ctrl+F~"
+msgstr ""
 
 #: src/components/settings_search.rs
 msgid "Nothing found"
-msgstr "Nyothing found"
+msgstr ""
 
 #: src/components/settings_search.rs
 msgid "Expert options only show up here once they're turned on in General."
-msgstr "Expewt options onwy show up hewe once they'we tuwned on in Genewaw~"
+msgstr ""
 
 #: src/components/switch_roblox_dialog.rs
 msgid "{running} is already open"
-msgstr "{running} is awweady open :3"
+msgstr ""
 
 #: src/components/switch_roblox_dialog.rs
 msgid "XylarBlox can close it and open {destination} instead. Whatever you haven't saved is lost."
-msgstr "XylarBlox can cwose it and open {destination} instead. Whatevew yuw haven't saved is wost."
+msgstr ""
 
 #: src/components/switch_roblox_dialog.rs
 msgid "Stay here"
-msgstr "Stay hewe"
+msgstr ""
 
 #: src/components/switch_roblox_dialog.rs
 msgid "Close and open"
-msgstr "Cwose and open~"
+msgstr ""
 
 #: src/components/tray/linux.rs
 msgid "Recent games"
-msgstr "Wecent games"
+msgstr ""
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 #: src/state/launch_mode.rs
 msgid "Show the launcher"
-msgstr "Show da waunchew"
+msgstr ""
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 #: src/pages/roblox_menu/mod.rs
 #: src/xylarblox.rs
 msgid "Settings"
-msgstr "Settings~"
+msgstr ""
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 msgid "Quit"
-msgstr "Quit~"
+msgstr ""
 
 #: src/components/update_banner.rs
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/updates.rs
 msgid "Update"
-msgstr "Update~"
+msgstr ""
 
 #: src/components/update_banner.rs
 msgid "XylarBlox {version} is out"
-msgstr "XylarBlox {version} is out~"
+msgstr ""
 
 #: src/components/video_backdrop.rs
 msgid "This video is no longer there. Pick another one."
-msgstr "This video is no wongew thewe. Pick anothew one. owo"
+msgstr ""
 
 #: src/components/video_backdrop.rs
 msgid "Your system's GTK can't play videos. The AppImage of XylarBlox can."
-msgstr "Youw system's GTK can't pway videos. Da AppImage of XylarBlox can. owo"
+msgstr ""
 
 #: src/components/video_backdrop.rs
 msgid "This video can't be played here. Try an MP4 or WebM, or install GStreamer's video plugins (gst-plugins-good and gst-libav)."
-msgstr "This video can't be pwayed hewe. Twy an MP4 ow WebM, ow instaww GStreamer's video pwugins (gst-plugins-good and gst-libav)~"
+msgstr ""
 
 #: src/components/window_controls.rs
 #: src/pages/roblox_menu/mod.rs
 msgid "Minimize"
-msgstr "Minimize~"
+msgstr ""
 
 #: src/components/window_controls.rs
 msgid "Maximize or restore"
-msgstr "Maximize ow westowe"
+msgstr ""
 
 #: src/localization.rs
 msgid "System language"
-msgstr "System wanguage"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Download"
-msgstr "Download~"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Writing to disk"
-msgstr "Wwiting to disk~"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Download speed"
-msgstr "Download speed~"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Storage"
-msgstr "Stowage"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Nothing is downloading"
-msgstr "Nyothing is downwoading~"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 #: src/xylarblox.rs
 msgid "Downloads"
-msgstr "Downwoads"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Downloading  {percent}%  {time}"
-msgstr "Downwoading  {percent}%  {time}"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Downloaded {done} of {size}"
-msgstr "Downwoaded {done} of {size}"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Written {size}"
-msgstr "Wwitten {size}"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "{free} free of {size}"
-msgstr "{free} fwee of {size} :3"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Search a game or paste a link"
-msgstr "Seawch a game ow paste a wink"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 #: src/pages/roblox_menu/games.rs
 msgid "No games found."
-msgstr "No games found~"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 #: src/pages/roblox_menu/games.rs
 msgid "{players} playing"
-msgstr "{players} pwaying~"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Roblox didn't answer. Check your connection."
-msgstr "Roblox didn't answew. Check youw connection. uwu"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Jump back in"
-msgstr "Jump back in~"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Roblox can't open this link."
-msgstr "Roblox can't open this wink. owo"
+msgstr ""
 
 #: src/pages/home/playtime_label.rs
 msgid "{time} in game"
-msgstr "{time} in game~"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Played for {time}"
-msgstr "Pwayed fow {time}"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Games you play show up here."
-msgstr "Games yuw pway show up hewe."
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 #: src/state/server_history.rs
 msgid "Place {number}"
-msgstr "Pwace {number}"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
 msgid "Location unknown"
-msgstr "Wocation unknown~"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Same server"
-msgstr "Same sewvew~"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Going back to that server…"
-msgstr "Going back to that sewvew…"
+msgstr ""
 
 #: src/pages/roblox_menu/avatar.rs
 msgid "Open Roblox's own editor"
-msgstr "Open Roblox's own editow"
+msgstr ""
 
 #: src/pages/roblox_menu/avatar.rs
 msgid "You don't have anything here yet."
-msgstr "Yuw don't have anything hewe yet."
+msgstr ""
 
 #: src/pages/roblox_menu/captures.rs
 msgid "No captures yet. In a game, take one with Roblox's own capture button and it shows up here."
-msgstr "No captuwes yet. In a game, take one with Roblox's own captuwe button and it shows up hewe."
+msgstr ""
 
 #: src/pages/roblox_menu/captures.rs
 msgid "Open this capture"
-msgstr "Open this captuwe"
+msgstr ""
 
 #: src/pages/roblox_menu/captures.rs
 msgid "The capture couldn't be opened: {error}"
-msgstr "Da captuwe couwdn't be opened: {error}"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 #: src/pages/roblox_menu/mod.rs
 msgid "Friends"
-msgstr "Fwiends"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Requests"
-msgstr "Wequests"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Find people"
-msgstr "Find peopwe"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Search by username"
-msgstr "Seawch by usewname~"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "No friends yet."
-msgstr "No fwiends yet~"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "No friend requests waiting."
-msgstr "No fwiend wequests waiting."
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Type at least three letters of a username."
-msgstr "Type at weast thwee wettews of a usewname~"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Nobody found."
-msgstr "Nyobody found~"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Decline"
-msgstr "Decwine"
+msgstr ""
 
 #: src/pages/roblox_menu/games.rs
 msgid "Search games"
-msgstr "Seawch games"
+msgstr ""
 
 #: src/pages/roblox_menu/games.rs
 msgid "Starting the game…"
-msgstr "Stawting da game…"
+msgstr ""
 
 #: src/pages/roblox_menu/home.rs
 msgid "Friends online ({count})"
-msgstr "Fwiends onwine ({count})"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Search the Marketplace"
-msgstr "Seawch da Marketplace"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Nothing found."
-msgstr "Nyothing found. uwu"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
-msgid "{item}\nOpens on roblox.com, where you can buy it"
-msgstr "{item}\nOpens on roblox.com, whewe yuw can buy it~"
+msgid "{item}\n"
+"Opens on roblox.com, where you can buy it"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Free"
-msgstr "Fwee uwu"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Not for sale"
-msgstr "Nyot fow sawe"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 #: src/xylarblox.rs
 msgid "Home"
-msgstr "Home~"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Games"
-msgstr "Games~"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Marketplace"
-msgstr "Marketplace~"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Avatar"
-msgstr "Avataw"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Activity"
-msgstr "Activity~"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Captures"
-msgstr "Captuwes"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Maximize"
-msgstr "Maximize~"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Change the card size"
-msgstr "Change da cawd size"
+msgstr ""
 
 #: src/pages/roblox_menu/settings.rs
 msgid "XylarBlox settings"
-msgstr "XylarBlox settings~ uwu"
+msgstr ""
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Show or hide the names"
-msgstr "Show ow hide da nyames owo"
+msgstr ""
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Your Robux"
-msgstr "Youw Robux~"
+msgstr ""
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Friends online"
-msgstr "Fwiends onwine~ uwu"
+msgstr ""
 
 #: src/pages/roblox_menu/sign_in.rs
 msgid "Sign in first"
-msgstr "Sign in fiwst~"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "More"
-msgstr "Mowe"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Unpin"
-msgstr "Unpin~"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Pin to the top"
-msgstr "Pin to da top"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Copy link"
-msgstr "Copy wink~"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Add to the desktop"
-msgstr "Add to da desktop~ ^w^"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Forget this game"
-msgstr "Fowget this game~"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Remove from app menu"
-msgstr "Wemuv fwom app menu~ :3"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Add to app menu"
-msgstr "Add to app menu~"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Recent servers"
-msgstr "Wecent sewvews"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Go back to a server you've played on. If it's gone, Roblox puts you in another one."
-msgstr "Go back to a sewvew yuw've pwayed on. If it's gone, Roblox puts yuw in anothew one. :3"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Forget all"
-msgstr "Fowget aww~"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Pinned games stay, without their servers"
-msgstr "Pinned games stay, without theiw sewvews owo"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "{time} played"
-msgstr "{time} pwayed~"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Nothing here yet"
-msgstr "Nyothing hewe yet~"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Servers appear once you join a game."
-msgstr "Sewvews appeaw once yuw join a game~ uwu"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Pinned"
-msgstr "Pinned~ uwu"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Back to the last server you were in"
-msgstr "Back to da wast sewvew yuw wewe in"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Rejoin"
-msgstr "Wejoin uwu"
+msgstr ""
 
 #: src/pages/servers/join_by_link_row.rs
 msgid "Paste a game ID, game link or private server link"
-msgstr "Paste a game ID, game wink ow pwivate sewvew wink"
+msgstr ""
 
 #: src/pages/servers/mod.rs
 msgid "Joining"
-msgstr "Joining~ uwu"
+msgstr ""
 
 #: src/pages/servers/mod.rs
 msgid "Games you start here look for a server in your region through RoValra (apis.rovalra.com). It learns which game and region you want, never your account."
-msgstr "Games yuw stawt hewe wook fow a sewvew in youw wegion thwough RoValra (apis.rovalra.com). It weawns which game and wegion yuw want, nyevew youw account."
+msgstr ""
 
 #: src/pages/servers/mod.rs
 msgid "Not available at the moment"
-msgstr "Nyot avaiwabwe at da moment uwu"
+msgstr ""
 
 #: src/pages/servers/region_row.rs
 msgid "Any"
-msgstr "Any~"
+msgstr ""
 
 #: src/pages/servers/region_row.rs
 msgid "Server region"
-msgstr "Sewvew wegion uwu"
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "{minutes} min ago"
-msgstr "{minutes} min ago~"
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "{hours} h ago"
-msgstr "{hours} h ago~"
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "1 day ago"
-msgstr "1 day ago~"
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "{days} days ago"
-msgstr "{days} days ago~"
+msgstr ""
 
 #: src/pages/settings/about.rs
 msgid "A launcher for Roblox Player and Studio, with mods, FastFlags and server history."
-msgstr "A waunchew fow Roblox Player and Studio, with mods, FastFlags and sewvew histowy. ^w^"
+msgstr ""
 
 #: src/pages/settings/about.rs
 msgid "Roblox Player and Studio for Linux, powered by the macOS client and Rosemary."
-msgstr "Roblox Player and Studio fow Linux, powewed by da macOS cwient and Rosemary."
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Sign out"
-msgstr "Sign out~"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Roblox account"
-msgstr "Roblox account~"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Account"
-msgstr "Account~"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Play side by side"
-msgstr "Pway side by side"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Start Roblox, then open your other accounts in windows of their own"
-msgstr "Stawt Roblox, then open youw othew accounts in windows of theiw own"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Play as"
-msgstr "Pway as"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Each account keeps its own sign-in"
-msgstr "Each account keeps its own sign-in~"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Add another account, with a name only you see"
-msgstr "Add anothew account, with a nyame onwy yuw see"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Remove {account}"
-msgstr "Wemuv {account}"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Remove {account}?"
-msgstr "Wemuv {account}?"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Its saved session is erased from this computer. The Roblox account itself stays."
-msgstr "Its saved session is ewased fwom this computew. Da Roblox account itsewf stays."
+msgstr ""
 
 #: src/pages/settings/account.rs
 #: src/pages/settings/integration.rs
 msgid "Remove"
-msgstr "Wemuv~"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "You're signed in. The session never leaves this computer"
-msgstr "Yuw'we signed in. Da session nyevew weaves this computew"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Signed out"
-msgstr "Signed out~"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Leave your Roblox account?"
-msgstr "Weave youw Roblox account?"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "The saved session is erased, so Roblox asks you to sign in next time."
-msgstr "Da saved session is ewased, so Roblox asks yuw to sign in nyext time."
+msgstr ""
 
 #: src/pages/settings/advanced.rs
-msgid "⚠️ Expert options\nA wrong value here can stop Roblox or XylarBlox from working."
-msgstr "⚠️ Expewt options\nA wwong vawue hewe can stop Roblox ow XylarBlox fwom wowking. uwu"
+msgid "⚠️ Expert options\n"
+"A wrong value here can stop Roblox or XylarBlox from working."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Lets an AI tool see and change the place you have open in Studio. In Studio, open the Assistant, then its settings, and turn on Studio as an MCP server. Only connect tools you trust."
-msgstr "Wets an AI toow see and change da pwace yuw have open in Studio. In Studio, open da Assistant, then its settings, and tuwn on Studio as an MCP sewvew. Onwy connect toows yuw twust."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "AI tools (MCP)"
-msgstr "AI toows (MCP)~"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Install Roblox Studio first."
-msgstr "Instaww Roblox Studio fiwst."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 #: src/pages/settings/controller_access.rs
 msgid "This needs a newer Rosemary. Update it, then come back here."
-msgstr "This nyeeds a nyewew Rosemary. Update it, then come back hewe."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Not found on this computer"
-msgstr "Nyot found on this computew~ owo"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Not connected to Studio"
-msgstr "Nyot connected to Studio :3"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Connected to Studio"
-msgstr "Connected to Studio~"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Disconnect"
-msgstr "Disconnect~"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Connect"
-msgstr "Connect~"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Other tools"
-msgstr "Othew toows"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Cursor, Gemini CLI, Windsurf and others that read MCP settings"
-msgstr "Cursor, Gemini CLI, Windsurf and othews that wead MCP settings"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Show settings"
-msgstr "Show settings~"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Settings for your AI tool"
-msgstr "Settings fow youw AI toow"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Paste this into the tool's MCP settings, then restart it with Studio open:"
-msgstr "Paste this into da toow's MCP settings, then westawt it with Studio open:"
+msgstr ""
 
 #: src/pages/settings/bound_rows.rs
 msgid "None"
-msgstr "Nyone~"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Instructions"
-msgstr "Instwuctions~"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Using Butter?"
-msgstr "Using Butter~?"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Flatpak keeps Butter's runners hidden until you grant access."
-msgstr "Flatpak keeps Butter's wunnews hidden untiw yuw gwant access."
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Grant access to Butter's runners"
-msgstr "Gwant access to Butter's wunnews"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Paste this into a terminal, then reopen XylarBlox to see Butter's runners:"
-msgstr "Paste this into a tewminaw, then weopen XylarBlox to see Butter's wunnews:"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Connected controllers"
-msgstr "Connected contwowwews uwu"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "None right now. Plug one in or pair it before you start Roblox."
-msgstr "Nyone wight nyow. Pwug one in ow paiw it befowe yuw stawt Roblox. ^w^"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Stick deadzone (%)"
-msgstr "Stick deadzone (%)~ uwu"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Raise it if your character walks by itself. 0 is off"
-msgstr "Waise it if youw chawactew wawks by itsewf. 0 is off"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Controllers"
-msgstr "Contwowwews"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Flatpak hides controllers until you grant access."
-msgstr "Flatpak hides contwowwews untiw yuw gwant access."
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Grant access to controllers"
-msgstr "Gwant access to contwowwews"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Paste this into a terminal, then reopen XylarBlox to play with a controller:"
-msgstr "Paste this into a tewminaw, then weopen XylarBlox to pway with a contwowwew:"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Revoke access to controllers"
-msgstr "Wevoke access to contwowwews :3"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Paste this into a terminal to hide your devices again, then reopen XylarBlox:"
-msgstr "Paste this into a tewminaw to hide youw devices again, then weopen XylarBlox:"
+msgstr ""
 
 #: src/pages/settings/custom_flags/flag_rows.rs
 msgid "Delete flag"
-msgstr "Dewete fwag"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Type any flag as NAME=value. Flags outside the allowlist do nothing."
-msgstr "Type any fwag as NAME=value. Fwags outside da awwowwist do nyothing~ ^w^"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Type Studio flags as NAME=value."
-msgstr "Type Studio fwags as NAME=value."
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "New flag"
-msgstr "Nyew fwag"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Load flags from JSON"
-msgstr "Woad fwags fwom JSON"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Import"
-msgstr "Impowt~ uwu"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Share flags as JSON"
-msgstr "Shawe fwags as JSON"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Export"
-msgstr "Expowt~"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Your own flags"
-msgstr "Youw own fwags~"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Load FastFlags"
-msgstr "Woad FastFlags"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Paste a list such as {\"FlagName\": value}. It's merged with the flags you have."
-msgstr "Paste a wist such as {\"FlagName\": value}. It's mewged with da fwags yuw have. owo"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Those flags couldn't be loaded: {error}"
-msgstr "Those fwags couwdn't be woaded: {error}"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Share FastFlags"
-msgstr "Shawe FastFlags uwu"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Copy the list, or keep it as a file."
-msgstr "Copy da wist, ow keep it as a fiwe. uwu"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Save as…"
-msgstr "Save as…"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Save FastFlags"
-msgstr "Save FastFlags~"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Saving to {file} failed: {error}"
-msgstr "Saving to {file} faiwed: {error}"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 #: src/pages/settings/macos.rs
 msgid "General"
-msgstr "Genewaw"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Privacy"
-msgstr "Pwivacy"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Mods"
-msgstr "Mods~"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Integration"
-msgstr "Integwation~"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Experimental Features"
-msgstr "Expewimentaw Featuwes"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Advanced"
-msgstr "Advanced~"
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "No Discord app is open, so the command covers all supported ones. Open yours and try again to cover just that one."
-msgstr "No Discord app is open, so da command covews aww suppowted ones. Open youws and twy again to covew just that one."
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "{app} is open, but Flatpak blocks the connection."
-msgstr "{app} is open, but Flatpak bwocks da connection. uwu"
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid " and "
-msgstr " and "
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "Grant access to Discord"
-msgstr "Gwant access to Discord~ uwu"
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "{found} Paste this into a terminal, then reopen XylarBlox:"
-msgstr "{found} Paste this into a tewminaw, then weopen XylarBlox:"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Show XylarBlox on Discord"
-msgstr "Show XylarBlox on Discord~ uwu"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Off unless you turn it on. Needs the Discord app, not the website"
-msgstr "Off unwess yuw tuwn it on. Nyeeds da Discord app, nyot da website ^w^"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Game you're playing"
-msgstr "Game yuw'we pwaying"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Its name, creator and picture. Off shows only \"Playing Roblox\""
-msgstr "Its nyame, cweatow and pictuwe. Off shows onwy \"Playing Roblox\" ^w^"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Hours played"
-msgstr "Houws pwayed"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Your total time in Roblox through XylarBlox"
-msgstr "Youw totaw time in Roblox thwough XylarBlox~"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Link to the game"
-msgstr "Wink to da game"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "A button that opens the game's page on Roblox"
-msgstr "A button that opens da game's page on Roblox"
+msgstr ""
 
 #: src/pages/settings/displays.rs
 msgid "Displays"
-msgstr "Dispways~"
+msgstr ""
 
 #: src/pages/settings/displays.rs
 msgid "Display"
-msgstr "Dispway~"
+msgstr ""
 
 #: src/pages/settings/displays.rs
 msgid "Refresh rate unavailable"
-msgstr "Wefwesh wate unavaiwabwe"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "New variable"
-msgstr "Nyew vawiabwe~"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Environment variables"
-msgstr "Enviwonment vawiabwes"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Handed to Rosemary at launch. Type them as NAME=value."
-msgstr "Handed to Rosemary at waunch. Type them as NAME=value."
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Use this variable"
-msgstr "Use this vawiabwe"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Delete variable"
-msgstr "Dewete vawiabwe uwu"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Play opens a light menu made by XylarBlox instead of Roblox's own home. Roblox only starts when you pick a game. Nothing inside Roblox is changed."
-msgstr "Pway opens a wight menu made by XylarBlox instead of Roblox's own home. Roblox onwy stawts when yuw pick a game. Nyothing inside Roblox is changed. owo"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Restoring makes Play open Roblox again. Resetting also forgets every choice you made in the menu."
-msgstr "Westowing makes Pway open Roblox again. Wesetting awso fowgets evewy choice yuw made in da menu. owo"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Custom Roblox UI (BETA)"
-msgstr "Custom Roblox UI (BETA)~ owo"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Enable Custom UI"
-msgstr "Enabwe Custom UI~"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Asks you to sign in to Roblox before it opens"
-msgstr "Asks yuw to sign in to Roblox befowe it opens :3"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Use my Roblox sign-in"
-msgstr "Use my Roblox sign-in~"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "The menu can't open without it. It's the session Roblox saved here, and it's only sent to roblox.com"
-msgstr "Da menu can't open without it. It's da session Roblox saved hewe, and it's onwy sent to roblox.com~ uwu"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Restore Original UI"
-msgstr "Westowe Owiginaw UI"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Reset Configuration"
-msgstr "Weset Configuwation"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Geometry"
-msgstr "Geometwy"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance"
-msgstr "Modew detaiw distance"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 1 to 2"
-msgstr "Modew detaiw distance, wevew 1 to 2"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 2 to 3"
-msgstr "Modew detaiw distance, wevew 2 to 3 owo"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 3 to 4"
-msgstr "Modew detaiw distance, wevew 3 to 4 owo"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Rendering"
-msgstr "Wendewing"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Let Roblox handle Alt+Enter"
-msgstr "Wet Roblox handwe Alt+Enter uwu"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Use the texture quality below"
-msgstr "Use da textuwe quawity bewow"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Texture level"
-msgstr "Textuwe wevew"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "MSAA samples"
-msgstr "MSAA sampwes uwu"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Ignore DPI scaling"
-msgstr "Ignowe DPI scawing"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Plain gray sky"
-msgstr "Pwain gway sky~"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Freeze voxel lighting"
-msgstr "Fweeze voxew wighting"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Fixed graphics level"
-msgstr "Fixed gwaphics wevew uwu"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass distance, maximum"
-msgstr "Gwass distance, maximum"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass distance, minimum"
-msgstr "Gwass distance, minimum"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "User interface"
-msgstr "Usew intewface~"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass sway with reduced motion"
-msgstr "Gwass sway with weduced motion~"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 #: src/pages/settings/roblox_settings/choices.rs
@@ -1483,599 +1486,600 @@ msgstr "Gwass sway with weduced motion~"
 #: src/state/mods.rs
 #: src/state/rosemary_options.rs
 msgid "Default"
-msgstr "Defauwt uwu"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "On"
-msgstr "On~ uwu"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "Off"
-msgstr "Off~"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "See the allowlist"
-msgstr "See da awwowwist"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "Tweaks written to ClientAppSettings.json at every launch. Roblox accepts only the flags on its allowlist."
-msgstr "Tweaks wwitten to ClientAppSettings.json at evewy waunch. Roblox accepts onwy da fwags on its awwowwist."
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "Use a whole number. Blank means default"
-msgstr "Use a whowe nyumbew. Bwank means defauwt~ owo"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Install GameMode first"
-msgstr "Instaww GameMode fiwst"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Asks the system for full speed while you play. Needs the gamemode package from your system"
-msgstr "Asks da system fow fuww speed whiwe yuw pway. Nyeeds da gamemode package fwom youw system"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Paste this into a terminal, restart the computer, then turn GameMode on here:"
-msgstr "Paste this into a tewminaw, westawt da computew, then tuwn GameMode on hewe:"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Install the gamemode package from your system's software source, then turn GameMode on here."
-msgstr "Instaww da gamemode package fwom youw system's softwawe souwce, then tuwn GameMode on hewe~ uwu"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Runs Roblox in its own small display that you control. Not used for Studio or VR"
-msgstr "Wuns Roblox in its own smaww dispway that yuw contwow. Nyot used fow Studio ow VR~ owo"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Needs the gamescope package, which isn't installed"
-msgstr "Nyeeds da gamescope package, which isn't instawwed ^w^"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Extra Gamescope options"
-msgstr "Extwa Gamescope options"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "My screen"
-msgstr "My scween~"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Play inside Gamescope"
-msgstr "Pway inside Gamescope~"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Window type"
-msgstr "Window type~"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Super+F switches while playing, unless your desktop uses it"
-msgstr "Super+F switches whiwe pwaying, unwess youw desktop uses it"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscaling"
-msgstr "Upscawing"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Roblox draws at one size and Gamescope shows it at another"
-msgstr "Roblox dwaws at one size and Gamescope shows it at anothew~ uwu"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscale method"
-msgstr "Upscawe method"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Sharpness"
-msgstr "Shawpness"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Game resolution"
-msgstr "Game wesowution"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "What Roblox draws. Lower is faster"
-msgstr "What Roblox dwaws. Wowew is fastew owo"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscale resolution"
-msgstr "Upscawe wesowution"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "What you see. Empty follows your screen"
-msgstr "What yuw see. Empty fowwows youw scween uwu"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS limiter"
-msgstr "FPS wimitew uwu"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS while playing"
-msgstr "FPS whiwe pwaying"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Screen rate"
-msgstr "Scween wate"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS in the background"
-msgstr "FPS in da backgwound"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Same"
-msgstr "Same~"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Let the mouse leave the game"
-msgstr "Wet da mouse weave da game~"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "For a second screen. The camera and shift lock can jump"
-msgstr "Fow a second scween. Da camewa and shift wock can jump"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Adaptive sync (VRR)"
-msgstr "Adaptive sync (VRR)~"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Needs a screen and a desktop that support it"
-msgstr "Nyeeds a scween and a desktop that suppowt it owo"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 #: src/pages/settings/performance.rs
 #: src/pages/settings/privacy.rs
 msgid "Changes apply the next time Roblox starts."
-msgstr "Changes appwy da nyext time Roblox stawts."
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "My presets"
-msgstr "My pwesets"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Name the settings below to bring them back in one click"
-msgstr "Nyame da settings bewow to bwing them back in one cwick~"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Click one to use it"
-msgstr "Cwick one to use it"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "In use"
-msgstr "In use~"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Remove this preset"
-msgstr "Wemuv this pweset uwu"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Save the current settings as"
-msgstr "Save da cuwwent settings as~"
+msgstr ""
 
 #: src/pages/settings/general.rs
 #: src/pages/settings/macos.rs
 msgid "App theme"
-msgstr "App theme~"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Font"
-msgstr "Font~"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Wide stretches titles and buttons. Works with every theme"
-msgstr "Wide stwetches titwes and buttons. Wowks with evewy theme owo"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "On startup"
-msgstr "On stawtup~"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "The tray icon always brings you back here"
-msgstr "Da tway icon awways bwings yuw back hewe"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Stay in the tray"
-msgstr "Stay in da tway ^w^"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Closing the window leaves XylarBlox running"
-msgstr "Cwosing da window weaves XylarBlox wunning~"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Expert options"
-msgstr "Expewt options"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Reveals settings that can break things."
-msgstr "Weveaws settings that can bweak things. ^w^"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Default app"
-msgstr "Defauwt app"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Choose what your system hands over to XylarBlox."
-msgstr "Choose what youw system hands ovew to XylarBlox."
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Shortcuts"
-msgstr "Showtcuts"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Put launchers in your app menu. The Roblox ones skip this window and go right into the game."
-msgstr "Put waunchews in youw app menu. Da Roblox ones skip this window and go wight into da game. owo"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Game shortcuts"
-msgstr "Game showtcuts"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Add one from a game's menu on the Servers page."
-msgstr "Add one fwom a game's menu on da Sewvews page. owo"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Add"
-msgstr "Add~"
+msgstr ""
 
 #: src/pages/settings/language.rs
 msgid "Language"
-msgstr "Wanguage"
+msgstr ""
 
 #: src/pages/settings/language.rs
 msgid "Changes the next time XylarBlox starts"
-msgstr "Changes da nyext time XylarBlox stawts~"
+msgstr ""
 
 #: src/pages/settings/language.rs
 msgid "XylarBlox reopens in the new language"
-msgstr "XylarBlox weopens in da nyew wanguage~ uwu"
+msgstr ""
 
 #: src/pages/settings/launch_wrapper.rs
 msgid "A command placed in front of Rosemary, such as gamemoderun or gamescope -f --. Combine as many as you like."
-msgstr "A command pwaced in fwont of Rosemary, such as gamemoderun ow gamescope -f --. Combine as many as yuw wike."
+msgstr ""
 
 #: src/pages/settings/launch_wrapper.rs
 msgid "Launch wrapper"
-msgstr "Waunch wwappew"
+msgstr ""
 
 #: src/pages/settings/mangohud.rs
 msgid "FPS, frame times and GPU load on top of the game"
-msgstr "FPS, fwame times and GPU woad on top of da game owo"
+msgstr ""
 
 #: src/pages/settings/mangohud.rs
 msgid "MangoHud needs a Flatpak extension"
-msgstr "MangoHud nyeeds a Flatpak extension owo"
+msgstr ""
 
 #: src/pages/settings/mangohud.rs
-msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n{command}"
-msgstr "Youw system's MangoHud isn't weachabwe fwom a Flatpak. Add da extension, then weopen XylarBlox:\n\n{command}"
+msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n"
+"{command}"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Pointer"
-msgstr "Pointew"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Changes the in-game mouse pointer"
-msgstr "Changes da in-game mouse pointew"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Your pointer"
-msgstr "Youw pointew"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Cursors"
-msgstr "Cuwsows~"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Load my files"
-msgstr "Woad my fiwes"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Replaces Roblox's files with yours at launch"
-msgstr "Wepwaces Roblox's fiwes with youws at waunch~"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Your files"
-msgstr "Youw fiwes~"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Textures, sounds and models go in here"
-msgstr "Textuwes, sounds and modews go in hewe owo"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Your own mods"
-msgstr "Youw own mods"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "The modifications folder didn't open: {error}"
-msgstr "Da modifications fowdew didn't open: {error}"
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Switched off after a crash"
-msgstr "Switched off aftew a cwash"
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Roblox stopped working right after you added these."
-msgstr "Roblox stopped wowking wight aftew yuw added these~"
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Re-enable"
-msgstr "We-enabwe~"
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "{unit_name} couldn't be switched back on: {error}"
-msgstr "{unit_name} couwdn't be switched back on: {error}"
+msgstr ""
 
 #: src/pages/settings/mods/sounds.rs
 msgid "Sounds"
-msgstr "Sounds~"
+msgstr ""
 
 #: src/pages/settings/mods/sounds.rs
 msgid "Old-school footsteps"
-msgstr "Owd-schoow footsteps"
+msgstr ""
 
 #: src/pages/settings/mods/typography.rs
 msgid "Typography"
-msgstr "Typogwaphy"
+msgstr ""
 
 #: src/pages/settings/mods/typography.rs
 msgid "Game font"
-msgstr "Game font~ uwu"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "NVIDIA's neural rendering redraws light and materials on the finished picture. It's about looks, not FPS: expect fewer frames and more delay. It works on Gamescope's picture, so nothing inside Roblox is changed."
-msgstr "NVIDIA's nyeuwaw wendewing wedwaws wight and matewiaws on da finished pictuwe. It's about wooks, nyot FPS: expect fewew fwames and mowe deway. It wowks on Gamescope's pictuwe, so nyothing inside Roblox is changed~ owo"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "DLSS 5 (EXPERIMENTAL)"
-msgstr "DLSS 5 (EXPERIMENTAL)~"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Use DLSS 5"
-msgstr "Use DLSS 5~"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Only for NVIDIA RTX graphics cards"
-msgstr "Onwy fow NVIDIA RTX gwaphics cawds owo"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Not available in the Flatpak"
-msgstr "Nyot avaiwabwe in da Flatpak :3"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Install DLSS5VKLayer first"
-msgstr "Instaww DLSS5VKLayer fiwst~"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Turn on Play inside Gamescope first"
-msgstr "Tuwn on Pway inside Gamescope fiwst"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Start the DLSS5VKLayer helper before you play"
-msgstr "Stawt da DLSS5VKLayer hewpew befowe yuw pway"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Get DLSS5VKLayer"
-msgstr "Get DLSS5VKLayer~"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Made by bmitch87, not by XylarBlox or NVIDIA. You also need NVIDIA's own files, which neither project includes"
-msgstr "Made by bmitch87, nyot by XylarBlox ow NVIDIA. Yuw awso nyeed NVIDIA's own fiwes, which nyeithew pwoject incwudes ^w^"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on the fastest graphics card, unless you already chose one, and stops Windows from slowing it down to save power"
-msgstr "Wuns Roblox on da fastest gwaphics cawd, unwess yuw awweady chose one, and stops Windows fwom swowing it down to save powew"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Performance"
-msgstr "Pewfowmance~"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Performance boost"
-msgstr "Pewfowmance boost~"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on your separate graphics card, holds the fastest power profile and keeps Roblox's threads ready between frames"
-msgstr "Wuns Roblox on youw sepawate gwaphics cawd, howds da fastest powew pwofiwe and keeps Roblox's thweads weady between fwames~"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on your separate graphics card and remembers more compiled shaders"
-msgstr "Wuns Roblox on youw sepawate gwaphics cawd and wemembews mowe compiwed shadews owo"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Remembers more compiled shaders, so games you know stutter less. On built-in graphics don't expect more FPS"
-msgstr "Wemembews mowe compiwed shadews, so games yuw know stuttew wess. On buiwt-in gwaphics don't expect mowe FPS"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox normally sees your whole disk. This leaves it only its own folders, so uploads from your PC won't find your files. Not used for Studio or VR"
-msgstr "Roblox nyowmawwy sees youw whowe disk. This weaves it onwy its own fowdews, so upwoads fwom youw PC won't find youw fiwes. Nyot used fow Studio ow VR"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Needs Bubblewrap (the bubblewrap package), which isn't working on this system"
-msgstr "Nyeeds Bubblewrap (da bubblewrap package), which isn't wowking on this system"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Protection"
-msgstr "Pwotection uwu"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Ask before opening links"
-msgstr "Ask befowe opening winks~"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Websites can't start Roblox or Studio without your OK. Works for the links XylarBlox handles, under Integration"
-msgstr "Websites can't stawt Roblox ow Studio without youw OK. Wowks fow da winks XylarBlox handwes, undew Integwation uwu"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Websites can't start Roblox or Studio without your OK"
-msgstr "Websites can't stawt Roblox ow Studio without youw OK"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Hide my files from Roblox"
-msgstr "Hide my fiwes fwom Roblox~ uwu"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Cut off desktop services"
-msgstr "Cut off desktop sewvices~"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Also hides keyrings, SSH keys and other apps from Roblox. Links to your browser stop opening"
-msgstr "Awso hides keywings, SSH keys and othew apps fwom Roblox. Winks to youw bwowsew stop opening"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Lock XylarBlox's folders"
-msgstr "Lock XylarBlox's fowdews"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Other accounts on this computer can't read your saved Roblox session"
-msgstr "Othew accounts on this computew can't wead youw saved Roblox session~"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Encrypt my saved sign-in"
-msgstr "Encwypt my saved sign-in"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "A copied file can't be used to get into your Roblox account. Your system keeps the key"
-msgstr "A copied fiwe can't be used to get into youw Roblox account. Youw system keeps da key"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "No memory dumps"
-msgstr "No memowy dumps"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "A Roblox crash can't save its memory, which holds your session, to disk"
-msgstr "A Roblox cwash can't save its memowy, which howds youw session, to disk~ ^w^"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Everything here is optional."
-msgstr "Evewything hewe is optionaw. owo"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Turn on the recommended ones"
-msgstr "Tuwn on da wecommended ones owo"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Also block these addresses, separated by commas"
-msgstr "Awso bwock these addwesses, sepawated by commas~"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Block my microphone"
-msgstr "Bwock my micwophone"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox is told this computer has no microphone"
-msgstr "Roblox is towd this computew has no micwophone ^w^"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Tell me when the mic is on"
-msgstr "Teww me when da mic is on"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Shows a notification for as long as Roblox is listening"
-msgstr "Shows a nyotification fow as wong as Roblox is wistening"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Keep my clipboard private"
-msgstr "Keep my cwipboawd pwivate owo"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox sees what you copied in other apps only when you press Ctrl+V. Not used for Studio"
-msgstr "Roblox sees what yuw copied in othew apps onwy when yuw pwess Ctrl+V. Nyot used fow Studio~ uwu"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Hide my computer's name"
-msgstr "Hide my computew's nyame"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox is told it's called Mac"
-msgstr "Roblox is towd it's cawwed Mac ^w^"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "What Roblox can see"
-msgstr "What Roblox can see~ :3"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Blocked this time"
-msgstr "Bwocked this time"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Stop telemetry"
-msgstr "Stop tewemetwy~"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Cuts off Roblox's tracking and crash-report servers"
-msgstr "Cuts off Roblox's twacking and cwash-wepowt sewvews :3"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Turn off voice chat"
-msgstr "Tuwn off voice chat uwu"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox can't reach its voice service, so your microphone isn't sent to other players"
-msgstr "Roblox can't weach its voice sewvice, so youw micwophone isn't sent to othew pwayews :3"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Keep Roblox off my home network"
-msgstr "Keep Roblox off my home nyetwowk~"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Games can't reach your router, printers or other devices. Playing over your own network stops working"
-msgstr "Games can't weach youw woutew, pwintews ow othew devices. Pwaying ovew youw own nyetwowk stops wowking~"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Only play with my VPN on"
-msgstr "Onwy pway with my VPN on :3"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox won't start without a WireGuard or OpenVPN connection, and closes if it drops"
-msgstr "Roblox won't stawt without a WireGuard ow OpenVPN connection, and cwoses if it dwops"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Connections"
-msgstr "Connections~"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Don't remember servers"
-msgstr "Don't wemembew sewvews"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "New servers stay out of the Servers page. Forget all there erases the ones already saved"
-msgstr "Nyew sewvews stay out of da Sewvews page. Fowget aww thewe ewases da ones awweady saved :3"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Clean up after playing"
-msgstr "Cwean up aftew pwaying~"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Deletes Roblox's cache, logs and crash reports when it closes. The next launch downloads more"
-msgstr "Dewetes Roblox's cache, wogs and cwash wepowts when it cwoses. Da nyext waunch downwoads mowe~ uwu"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Delete old logs by itself"
-msgstr "Dewete owd wogs by itsewf uwu"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox's logs disappear after 7 days"
-msgstr "Roblox's wogs disappeaw aftew 7 days"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Sign out after playing"
-msgstr "Sign out aftew pwaying~"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "For shared computers. Roblox asks you to sign in every time"
-msgstr "Fow shawed computews. Roblox asks yuw to sign in evewy time ^w^"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Left on this computer"
-msgstr "Weft on this computew"
+msgstr ""
 
 #: src/pages/settings/resolution_row.rs
 msgid "Width"
-msgstr "Width~"
+msgstr ""
 
 #: src/pages/settings/resolution_row.rs
 msgid "Height"
-msgstr "Height~"
+msgstr ""
 
 #: src/pages/settings/resolution_row.rs
 msgid "Common sizes"
-msgstr "Common sizes~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/pages/settings/rosemary_options.rs
@@ -2083,983 +2087,984 @@ msgstr "Common sizes~"
 #: src/state/rosemary_options.rs
 #: src/state.rs
 msgid "Automatic"
-msgstr "Automatic~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Balanced"
-msgstr "Bawanced~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Quality"
-msgstr "Quawity"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Classic"
-msgstr "Cwassic"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Follow"
-msgstr "Fowwow uwu"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Orbital"
-msgstr "Owbitaw~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Camera toggle"
-msgstr "Camewa toggwe uwu"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Keyboard and mouse"
-msgstr "Keyboawd and mouse"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Click to move"
-msgstr "Cwick to muv"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Mouse lock switch"
-msgstr "Mouse wock switch"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Card"
-msgstr "Cawd"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "List"
-msgstr "Wist"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Medium"
-msgstr "Medium~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Large"
-msgstr "Wawge"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Larger"
-msgstr "Wawgew"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Largest"
-msgstr "Wawgest~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Comfort"
-msgstr "Comfowt~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/state/process_priority.rs
 msgid "Normal"
-msgstr "Nyowmaw"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Expert"
-msgstr "Expewt"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Custom"
-msgstr "Custom~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Enter confirms"
-msgstr "Enter confiwms"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Use a whole number between 1 and 2147483647"
-msgstr "Use a whowe nyumbew between 1 and 2147483647"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "FPS cap"
-msgstr "FPS cap~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Requested Player FPS. The client and presentation mode determine the achievable rate."
-msgstr "Wequested Player FPS. Da cwient and pwesentation mode detewmine da achievabwe wate~ uwu"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Your FPS cap"
-msgstr "Youw FPS cap"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Your screen ({fps})"
-msgstr "Youw scween ({fps})~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Adaptive sync ({fps})"
-msgstr "Adaptive sync ({fps})~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "In-game settings"
-msgstr "In-game settings~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Nothing to show until you've played once."
-msgstr "Nyothing to show untiw yuw've pwayed once."
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Roblox's settings file is unreadable: {reason}"
-msgstr "Roblox's settings fiwe is unweadabwe: {reason}"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Locked while Roblox is open, because it would undo your changes."
-msgstr "Wocked whiwe Roblox is open, because it wouwd undo youw changes~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "The same options as Roblox's own menu, read from GlobalBasicSettings. Not all of them work on every setup."
-msgstr "Da same options as Roblox's own menu, wead fwom GlobalBasicSettings. Nyot aww of them wowk on evewy setup."
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Picture"
-msgstr "Pictuwe"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Graphics level"
-msgstr "Gwaphics wevew"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Used from the next launch"
-msgstr "Used fwom da nyext waunch"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Manual level"
-msgstr "Manuaw wevew~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Ignored when the graphics level is automatic"
-msgstr "Ignowed when da gwaphics wevew is automatic ^w^"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Level in use"
-msgstr "Wevew in use"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Counted on a different scale from the graphics level"
-msgstr "Counted on a diffewent scawe fwom da gwaphics wevew~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Fullscreen"
-msgstr "Fuwwscween uwu"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Performance stats"
-msgstr "Pewfowmance stats"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Audio"
-msgstr "Audio~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Master volume (%)"
-msgstr "Mastew vowume (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Voice volume (%)"
-msgstr "Voice vowume (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Party volume (%)"
-msgstr "Pawty vowume (%)~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Controls"
-msgstr "Contwows~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Camera mode"
-msgstr "Camewa mode"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Extra camera mode"
-msgstr "Extwa camewa mode"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Roblox saves this apart from the camera mode"
-msgstr "Roblox saves this apawt fwom da camewa mode~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Movement"
-msgstr "Movement~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Mouse lock"
-msgstr "Mouse wock~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Mouse lock switch adds a key that locks the pointer"
-msgstr "Mouse wock switch adds a key that wocks da pointew~ ^w^"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Flip camera up and down"
-msgstr "Fwip camewa up and down"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Camera speed"
-msgstr "Camewa speed"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "First person, horizontal"
-msgstr "Fiwst pewson, howizontaw~ uwu"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "First person, vertical"
-msgstr "Fiwst pewson, vewticaw uwu"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person, horizontal"
-msgstr "Thiwd pewson, howizontaw"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person, vertical"
-msgstr "Thiwd pewson, vewticaw"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad"
-msgstr "Gamepad~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad camera speed"
-msgstr "Gamepad camewa speed~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Rumble (%)"
-msgstr "Wumbwe (%) uwu"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Screen and chat"
-msgstr "Scween and chat uwu"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Chat"
-msgstr "Chat~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Player list"
-msgstr "Player wist~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Player names"
-msgstr "Player nyames"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Badge pop-ups"
-msgstr "Badge pop-ups~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "People page layout"
-msgstr "Peopwe page wayout uwu"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Translate chat"
-msgstr "Twanswate chat"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Translate button in chat"
-msgstr "Twanswate button in chat~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "UI navigation key"
-msgstr "UI nyavigation key~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Skip tutorials"
-msgstr "Skip tutowiaws~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Accessibility"
-msgstr "Accessibiwity"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Font size"
-msgstr "Font size~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "See-through panels (%)"
-msgstr "See-thwough panews (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "0 is fully solid, 100 is Roblox's default"
-msgstr "0 is fuwwy sowid, 100 is Roblox's defauwt~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Less motion"
-msgstr "Wess motion"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Screen reader"
-msgstr "Scween weadew"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "VR comfort"
-msgstr "VR comfowt"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Comfort level"
-msgstr "Comfowt wevew uwu"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Pick Custom to tune each option yourself"
-msgstr "Pick Custom to tune each option youwsewf"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Vignette"
-msgstr "Vignette~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Smooth rotation"
-msgstr "Smooth wotation"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person follow camera"
-msgstr "Thiwd pewson fowwow camewa~ ^w^"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: vignette"
-msgstr "Custom pweset: vignette~"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: smooth rotation"
-msgstr "Custom pweset: smooth wotation :3"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: third person follow camera"
-msgstr "Custom pweset: thiwd pewson fowwow camewa"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Profiler overlay"
-msgstr "Pwofiwew ovewway"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Profiler in the browser"
-msgstr "Pwofiwew in da bwowsew"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/rows.rs
 msgid "Other"
-msgstr "Othew"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Renderer"
-msgstr "Wendewew"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Which graphics card renders the game."
-msgstr "Which gwaphics cawd wendews da game."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Vulkan frame pacing"
-msgstr "Vulkan fwame pacing"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Immediate gives the lowest delay without V-Sync."
-msgstr "Immediate gives da wowest deway without V-Sync~"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "OpenGL frame pacing"
-msgstr "OpenGL fwame pacing uwu"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "The same choice for the OpenGL renderer."
-msgstr "Da same choice fow da OpenGL wendewew. ^w^"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Graphics"
-msgstr "Gwaphics"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "How frames get from Roblox to your screen."
-msgstr "How fwames get fwom Roblox to youw scween."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "VR needs OpenGL. Turn off Play in VR to change this."
-msgstr "VR nyeeds OpenGL. Tuwn off Pway in VR to change this~ ^w^"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Automatic uses OpenGL on the built-in AMD graphics that run faster with it, and Metal elsewhere."
-msgstr "Automatic uses OpenGL on da buiwt-in AMD gwaphics that wun fastew with it, and Metal ewsewhewe."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Title bar"
-msgstr "Titwe baw"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Mac-style puts Roblox's menus in the title bar."
-msgstr "Mac-stywe puts Roblox's menus in da titwe baw~"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Roblox menus"
-msgstr "Roblox menus~"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Roblox, Edit and Window. Shortcuts work even without them."
-msgstr "Roblox, Edit and Window. Showtcuts wowk even without them~ uwu"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Command key"
-msgstr "Command key~"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Acts as ⌘ inside Roblox."
-msgstr "Acts as ⌘ inside Roblox~"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Edit with Ctrl"
-msgstr "Edit with Ctrl~"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Copy, paste, cut, undo, redo and select all work as on Linux."
-msgstr "Copy, paste, cut, undo, wedo and sewect aww wowk as on Linux."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Plain Ctrl+click"
-msgstr "Pwain Ctrl+click"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Stops Ctrl+click from turning into a right click."
-msgstr "Stops Ctrl+click fwom tuwning into a wight cwick. owo"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Keyboard, mouse &amp; window"
-msgstr "Keyboawd, mouse &amp; window~ owo"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "How Roblox reacts to your keys, mouse and desktop."
-msgstr "How Roblox weacts to youw keys, mouse and desktop. uwu"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Web pages in their own window"
-msgstr "Web pages in theiw own window"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Helps when pages inside Roblox freeze or stay empty. Needs XylarBlox's Rosemary."
-msgstr "Hewps when pages inside Roblox fweeze ow stay empty. Nyeeds XylarBlox's Rosemary."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Not part of this build of XylarBlox."
-msgstr "Nyot pawt of this buiwd of XylarBlox. ^w^"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Composite web pages"
-msgstr "Composite web pages~"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Helps when pages inside Roblox flicker or stay empty."
-msgstr "Hewps when pages inside Roblox fwickew ow stay empty. ^w^"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Refresh rate (Hz)"
-msgstr "Wefwesh wate (Hz)~"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Guest display rate. Automatic follows Player limits above 60 FPS. Studio, VR and lower limits use the monitor."
-msgstr "Guest dispway wate. Automatic fowwows Player wimits abuv 60 FPS. Studio, VR and wowew wimits use da monitow. ^w^"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Choose a runner file…"
-msgstr "Choose a wunnew fiwe…"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/studio.rs
 msgid "Runner"
-msgstr "Wunnew"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Prefix"
-msgstr "Pwefix~"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "The Darwin filesystem Roblox runs in."
-msgstr "Da Darwin fiwesystem Roblox wuns in."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Which Rosemary runs Roblox, and where."
-msgstr "Which Rosemary wuns Roblox, and whewe."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Install"
-msgstr "Instaww"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Repair"
-msgstr "Wepaiw~"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Prefix status"
-msgstr "Pwefix status~"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "No Darwin base yet"
-msgstr "No Darwin base yet~"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Darwin base {version} is out and arrives at the next launch"
-msgstr "Darwin base {version} is out and awwives at da nyext waunch~"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Darwin base ready"
-msgstr "Darwin base weady"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Rosemary is missing"
-msgstr "Rosemary is missing~"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Roblox needs it to run on Linux."
-msgstr "Roblox nyeeds it to wun on Linux."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Rosemary update"
-msgstr "Rosemary update~ uwu"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "{newer_version} arrives at the next launch, or right now if you like."
-msgstr "{newer_version} awwives at da nyext waunch, ow wight nyow if yuw wike~ owo"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Pick a Rosemary runner"
-msgstr "Pick a Rosemary wunnew uwu"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Use this one"
-msgstr "Use this one~"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "The newest build is fetched at your next launch."
-msgstr "Da nyewest buiwd is fetched at youw nyext waunch."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Compiled on this computer, for its own processor."
-msgstr "Compiwed on this computew, fow its own pwocessow."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Which Rosemary build starts Roblox."
-msgstr "Which Rosemary buiwd stawts Roblox."
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Get out of the way"
-msgstr "Get out of da way~ ^w^"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "The window closes when Roblox opens, and XylarBlox ends with the game"
-msgstr "Da window cwoses when Roblox opens, and XylarBlox ends with da game"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Come back after the game"
-msgstr "Come back aftew da game :3"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Close Roblox when I leave a game"
-msgstr "Cwose Roblox when I weave a game~"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Instead of going back to Roblox's home. Teleports don't count"
-msgstr "Instead of going back to Roblox's home. Tewepowts don't count"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Playtime counter"
-msgstr "Pwaytime countew"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Your total time in Roblox, on the home page"
-msgstr "Youw totaw time in Roblox, on da home page owo"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Tell me where the server is"
-msgstr "Teww me whewe da sewvew is"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "A notification with the server's city. ipinfo.io receives the server's address and sees yours too"
-msgstr "A nyotification with da sewvew's city. ipinfo.io weceives da sewvew's addwess and sees youws too"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "During the game"
-msgstr "Duwing da game uwu"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "CPU core limit"
-msgstr "CPU cowe wimit"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Experimental. Takes the fastest cores first. 0 means no limit"
-msgstr "Expewimentaw. Takes da fastest cowes fiwst. 0 means no wimit uwu"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Video memory (MB)"
-msgstr "Video memowy (MB)"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "0 is automatic. A higher number can sharpen blurry textures on integrated graphics"
-msgstr "0 is automatic. A highew nyumbew can shawpen bwuwwy textuwes on integwated gwaphics~ ^w^"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Memory limit (MB)"
-msgstr "Memowy wimit (MB)~"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Closes Roblox before it fills your memory and freezes the PC. 0 means no limit"
-msgstr "Cwoses Roblox befowe it fiwws youw memowy and fweezes da PC. 0 means no wimit"
+msgstr ""
 
 #: src/pages/settings/studio.rs
 msgid "Which Rosemary build starts Studio."
-msgstr "Which Rosemary buiwd stawts Studio."
+msgstr ""
 
 #: src/pages/settings/studio.rs
 msgid "Only for Studio. All other settings count for both."
-msgstr "Onwy fow Studio. Aww othew settings count fow both~"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Frees space by dropping downloaded assets. You stay signed in, and Roblox fetches what it needs again"
-msgstr "Fwees space by dwopping downwoaded assets. Yuw stay signed in, and Roblox fetches what it nyeeds again"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Collect"
-msgstr "Cowwect uwu"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Diagnostics"
-msgstr "Diagnostics~"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "One archive for bug reports, with settings, hardware and the latest log. Cookies and join tickets are left out"
-msgstr "One awchive fow bug wepowts, with settings, hawdwawe and da watest wog. Cookies and join tickets awe weft out :3"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Cached files"
-msgstr "Cached fiwes"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "{megabytes} MB freed"
-msgstr "{megabytes} MB fweed~"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "About XylarBlox"
-msgstr "About XylarBlox~"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Support"
-msgstr "Suppowt~"
+msgstr ""
 
 #: src/pages/settings/updates.rs
 msgid "Look for updates"
-msgstr "Wook fow updates"
+msgstr ""
 
 #: src/pages/settings/updates.rs
 msgid "Version"
-msgstr "Vewsion"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Your video"
-msgstr "Youw video~ uwu"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Get the video"
-msgstr "Get da video"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "{theme} needs its video once ({size} MB)"
-msgstr "{theme} nyeeds its video once ({size} MB)"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Waiting for the download. The theme starts by itself when it's done"
-msgstr "Waiting fow da downwoad. Da theme stawts by itsewf when it's done"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Opens its page on MoeWalls. Press Download there and XylarBlox does the rest"
-msgstr "Opens its page on MoeWalls. Pwess Download thewe and XylarBlox does da west~ owo"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Opens its page on MoeWalls. Download the video there, then pick the file here"
-msgstr "Opens its page on MoeWalls. Download da video thewe, then pick da fiwe hewe~"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Sharpens and smooths the finished picture. It costs a few FPS. Scroll Lock turns it on and off while you play."
-msgstr "Shawpens and smooths da finished pictuwe. It costs a few FPS. Scroll Lock tuwns it on and off whiwe yuw pway."
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Use vkBasalt"
-msgstr "Use vkBasalt~"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Sharpness (%)"
-msgstr "Shawpness (%)~ uwu"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Smooth jagged edges"
-msgstr "Smooth jagged edges~"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "SMAA, before the sharpening"
-msgstr "SMAA, befowe da shawpening :3"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Shaders"
-msgstr "Shadews uwu"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Using your own effects from {file}"
-msgstr "Using youw own effects fwom {file}"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Works with the Metal renderer"
-msgstr "Wowks with da Metal wendewew"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Install vkBasalt with your package manager first"
-msgstr "Instaww vkBasalt with youw package managew fiwst"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Needs the Metal renderer, chosen under Graphics"
-msgstr "Nyeeds da Metal wendewew, chosen undew Gwaphics"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Play in VR"
-msgstr "Pway in VR~"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Show the game in its window too"
-msgstr "Show da game in its window too"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Copies the headset's picture about 30 times a second. Turn it off for the smoothest VR"
-msgstr "Copies da headset's pictuwe about 30 times a second. Tuwn it off fow da smoothest VR owo"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Headset refresh rate"
-msgstr "Headset wefwesh wate"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "A lower rate your PC can hold feels smoother than a higher one it misses"
-msgstr "A wowew wate youw PC can howd feews smoothew than a highew one it misses owo"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "OpenGL on Vulkan (zink)"
-msgstr "OpenGL on Vulkan (zink)~"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Runs Roblox's OpenGL renderer on Mesa's Vulkan driver"
-msgstr "Wuns Roblox's OpenGL wendewew on Mesa's Vulkan dwivew"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Plays Roblox on a headset through this computer's OpenXR runtime, like SteamVR, WiVRn or Monado. VR uses Roblox's OpenGL renderer."
-msgstr "Pways Roblox on a headset thwough this computew's OpenXR wuntime, wike SteamVR, WiVRn ow Monado. VR uses Roblox's OpenGL wendewew."
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Render scale (%)"
-msgstr "Wendew scawe (%)"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Percent of the headset's recommended resolution. The setting that changes FPS the most"
-msgstr "Pewcent of da headset's wecommended wesowution. Da setting that changes FPS da most~"
+msgstr ""
 
 #: src/pages/settings/vr_access.rs
 msgid "Let XylarBlox reach your headset"
-msgstr "Wet XylarBlox weach youw headset~"
+msgstr ""
 
 #: src/pages/settings/vr_access.rs
 msgid "XylarBlox runs as a Flatpak, so it can't reach this computer's OpenXR runtime yet. Run this in a terminal to let it read where Monado or WiVRn is installed and talk to it, then restart XylarBlox:"
-msgstr "XylarBlox wuns as a Flatpak, so it can't weach this computew's OpenXR wuntime yet. Wun this in a tewminaw to wet it wead whewe Monado ow WiVRn is instawwed and tawk to it, then westawt XylarBlox:"
+msgstr ""
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Worth a look in Windows"
-msgstr "Wowth a wook in Windows~"
+msgstr ""
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Settings that can cost you FPS. XylarBlox shows them and leaves them to you."
-msgstr "Settings that can cost yuw FPS. XylarBlox shows them and weaves them to yuw~"
+msgstr ""
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Nothing to improve here"
-msgstr "Nyothing to impwuv hewe"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Graphics API"
-msgstr "Gwaphics API"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Automatic suits most computers. If Roblox stutters, try Vulkan and compare"
-msgstr "Automatic suits most computews. If Roblox stuttews, twy Vulkan and compawe owo"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "High performance while playing"
-msgstr "High pewfowmance whiwe pwaying :3"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Switches Windows to its High performance power plan and back afterwards. Uses more battery and makes more heat"
-msgstr "Switches Windows to its High pewfowmance powew pwan and back aftewwawds. Uses mowe battewy and makes mowe heat~"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Priority"
-msgstr "Pwiowity~"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Helps when other programs are busy. High can make voice calls and recordings stutter"
-msgstr "Hewps when othew pwogwams awe busy. High can make voice cawws and wecowdings stuttew"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Slow down in the background"
-msgstr "Swow down in da backgwound~"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Roblox gives way to other programs while you're in another window"
-msgstr "Roblox gives way to othew pwogwams whiwe yuw'we in anothew window ^w^"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Compress Roblox's files"
-msgstr "Compwess Roblox's fiwes"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Takes less space on the disk with the compression built into Windows. Turning it off undoes it"
-msgstr "Takes wess space on da disk with da compwession buiwt into Windows. Tuwning it off undoes it :3"
+msgstr ""
 
 #: src/state/app_font.rs
 msgid "Wide"
-msgstr "Wide~"
+msgstr ""
 
 #: src/state/fast_flags.rs
 msgid "That isn't a JSON object with flags."
-msgstr "That isn't a JSON object with fwags. owo"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Linear (smooth)"
-msgstr "Wineaw (smooth)"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Nearest (blocky)"
-msgstr "Nyeawest (bwocky)~"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Pixel (clean edges)"
-msgstr "Pixew (cwean edges) uwu"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Integer (whole steps)"
-msgstr "Integew (whowe steps)~"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Stretch to fill"
-msgstr "Stwetch to fiww~"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Full screen"
-msgstr "Fuww scween"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Borderless"
-msgstr "Bowdewwess~"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Window"
-msgstr "Window~"
+msgstr ""
 
 #: src/state/gamescope_presets.rs
 msgid "Screen size"
-msgstr "Scween size"
+msgstr ""
 
 #: src/state/gamescope_presets.rs
 msgid "No upscaling"
-msgstr "No upscawing~"
+msgstr ""
 
 #: src/state/launch_mode.rs
 msgid "Go straight into Roblox"
-msgstr "Go stwaight into Roblox"
+msgstr ""
 
 #: src/state/mods.rs
 msgid "Purple crosshair"
-msgstr "Puwpwe cwosshaiw"
+msgstr ""
 
 #: src/state/mods.rs
 msgid "Dot"
-msgstr "Dot~"
+msgstr ""
 
 #: src/state/mods.rs
 msgid "My own file or folder"
-msgstr "My own fiwe ow fowdew~ owo"
+msgstr ""
 
 #: src/state/process_priority.rs
 msgid "Above normal"
-msgstr "Abuv nyowmaw"
+msgstr ""
 
 #: src/state/process_priority.rs
 msgid "High"
-msgstr "High~"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Offline"
-msgstr "Offwine~"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Online"
-msgstr "Onwine uwu"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "In Studio"
-msgstr "In Studio~"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Playing"
-msgstr "Pwaying~"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Metal (via Vulkan)"
-msgstr "Metal (via Vulkan)~"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Immediate (no V-Sync)"
-msgstr "Immediate (no V-Sync)~"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "FIFO (V-Sync)"
-msgstr "FIFO (V-Sync)~"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "FIFO relaxed (adaptive V-Sync)"
-msgstr "FIFO wewaxed (adaptive V-Sync)"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Adaptive V-Sync"
-msgstr "Adaptive V-Sync~"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Leave it to the headset"
-msgstr "Weave it to da headset ^w^"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Mac-style"
-msgstr "Mac-stywe~"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "System"
-msgstr "System~"
+msgstr ""
 
 #: src/state.rs
 msgid "Rosemary default"
-msgstr "Rosemary defauwt~"
+msgstr ""
 
 #: src/state.rs
 msgid "Same as Player"
-msgstr "Same as Player~"
+msgstr ""
 
 #: src/state.rs
 msgid "Your settings file was unreadable, so everything starts from the defaults."
-msgstr "Youw settings fiwe was unweadabwe, so evewything stawts fwom da defauwts."
+msgstr ""
 
 #: src/state.rs
 msgid "These settings had unknown values and went back to their defaults: {names}."
-msgstr "These settings had unknown vawues and went back to theiw defauwts: {names}~"
+msgstr ""
 
 #: src/state.rs
 msgid "{what_happened} The old file is kept at {path}."
-msgstr "{what_happened} Da owd fiwe is kept at {path}."
+msgstr ""
 
 #: src/state.rs
 msgid "{path} couldn't be opened ({error}), so everything starts from the defaults."
-msgstr "{path} couwdn't be opened ({error}), so evewything stawts fwom da defauwts~"
+msgstr ""
 
 #: src/theme.rs
 msgid "Your own video"
-msgstr "Youw own video~ uwu"
+msgstr ""
 
 #: src/xylarblox.rs
 msgid "Servers"
-msgstr "Sewvews"
+msgstr ""
+
