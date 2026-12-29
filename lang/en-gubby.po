@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: XylarBlox\n"
+"Project-Id-Version: xylarblox\n"
 "Report-Msgid-Bugs-To: https://github.com/XylarBloxHQ/XylarBlox/issues\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -13,307 +13,308 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: Gubbyglish\n"
 "Language: en_GB\n"
+"PO-Revision-Date: 2026-12-29 02:47\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
-msgstr "Gubbyglish"
+msgstr ""
 
 #: src/backend/account.rs
 msgid "Quit Roblox first. While it's open it would write the session back."
-msgstr "Quit Roblox first. While it's gubopen it would write the gubsession back."
+msgstr ""
 
 #: src/backend/account.rs
 msgid "Signing out only works for the prefix XylarBlox manages."
-msgstr "Signing out only works for the prefix XylarBlox manages, gubby."
+msgstr ""
 
 #: src/backend/accounts.rs
 msgid "Quit Roblox before you change accounts."
-msgstr "Quit Roblox before you change gubcounts."
+msgstr ""
 
 #: src/backend/accounts.rs
 msgid "Accounts only work with the prefix XylarBlox manages."
-msgstr "Gubcounts only work with the prefix XylarBlox manages."
+msgstr ""
 
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Quit Roblox before you clear its cache."
-msgstr "Quit Roblox before you clear its gubcache."
+msgstr ""
 
 #: src/backend/cache.rs
 msgid "Only the cache of the prefix XylarBlox manages can be cleared."
-msgstr "Only the gubcache of the prefix XylarBlox manages can be cleared."
+msgstr ""
 
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Emptying the Roblox cache"
-msgstr "Emptying the Roblox gubcache"
+msgstr ""
 
 #: src/backend/desktop_entries.rs
 msgid "Shows the XylarBlox window"
-msgstr "Shows the XylarBlox gubdow"
+msgstr ""
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox"
-msgstr "Goes straight into Roblox gubby"
+msgstr ""
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox Studio"
-msgstr "Goes straight into Roblox Studio gubby"
+msgstr ""
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into this Roblox game"
-msgstr "Goes straight into this Roblox gubgame"
+msgstr ""
 
 #: src/backend/destination.rs
 msgid "Searching {region_label} for a server"
-msgstr "Searching {region_label} for a gubserver"
+msgstr ""
 
 #: src/backend/diagnostics.rs
 msgid "Gathering diagnostics"
-msgstr "Gathering diagnostics gubby"
+msgstr ""
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
 msgid "Handle Roblox links"
-msgstr "Handle Roblox gublinks"
+msgstr ""
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
 msgid "Handle Roblox Studio links"
-msgstr "Handle Roblox Studio gublinks"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Handle place files"
-msgstr "Handle place gubfiles"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "The Play button on roblox.com (roblox:// and roblox-player:)"
-msgstr "The Gubplay button on roblox.com (roblox:// and roblox-player:)"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Edit in Studio and Studio sign-in (roblox-studio: and roblox-studio-auth:)"
-msgstr "Edit in Studio and Studio gubsign-in (roblox-studio: and roblox-studio-auth:), gubby"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Double-clicking an .rbxl or .rbxlx file starts Roblox Studio"
-msgstr "Double-clicking an .rbxl or .rbxlx gubfile gubstarts Roblox Studio"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Sends Roblox links to XylarBlox"
-msgstr "Sends Roblox gublinks to XylarBlox"
+msgstr ""
 
 #: src/backend/installed_settings.rs
 msgid "Settings worker stopped unexpectedly"
-msgstr "Gubtings worker stopped unexpectedly"
+msgstr ""
 
 #: src/backend/macos.rs
 msgid "Invalid server identifier"
-msgstr "Invalid gubserver identifier"
+msgstr ""
 
 #: src/backend/memory_limit.rs
 msgid "Roblox went over your memory limit, so XylarBlox closed it."
-msgstr "Roblox went over your gubmemory limit, so XylarBlox closed it."
+msgstr ""
 
 #: src/backend/prefix.rs
 msgid "Refreshing the Darwin base to {newer_release}"
-msgstr "Refreshing the Darwin base to {newer_release}, gubby"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Fetching the {name} {version} update"
-msgstr "Fetching the {name} {version} gubdate"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Fetching {name} {version}"
-msgstr "Fetching {name} {version} gubby"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Moving {name} up to {version}"
-msgstr "Moving {name} up to {version} gub"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Setting up {name} {version}"
-msgstr "Gubting up {name} {version}"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Looking for a newer {app}"
-msgstr "Looking for a newer {app} gubby"
+msgstr ""
 
 #: src/backend/roblox_watch.rs
 msgid "Roblox is listening"
-msgstr "Roblox is listening gub"
+msgstr ""
 
 #: src/backend/roblox_watch.rs
 msgid "Your microphone is on"
-msgstr "Your gubmic is on"
+msgstr ""
 
 #: src/backend/server_location.rs
 msgid "You're in"
-msgstr "You're in gubby"
+msgstr ""
 
 #: src/backend/server_location.rs
 msgid "This server runs in {location}"
-msgstr "This gubserver runs in {location}"
+msgstr ""
 
 #: src/backend/side_windows.rs
 #: src/backend.rs
 msgid "Your runner is missing. Pick a different one in Settings."
-msgstr "Your gubrunner is missing. Pick a different one in Gubtings."
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "Preparing the other account"
-msgstr "Preparing the other gubcount"
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "Roblox was closed in the meantime, so the other account wasn't opened."
-msgstr "Roblox was closed in the meantime, so the other gubcount wasn't opened."
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "The other account's sign-in couldn't be unlocked. Unlock your keyring and try again."
-msgstr "The other account's gubsign-in couldn't be unlocked. Unlock your gubring and try again, gubby."
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "The window playing as {account} closed by itself."
-msgstr "The gubdow gubplaying as {account} closed by itself."
+msgstr ""
 
 #: src/backend/studio_mcp.rs
 msgid "Install Roblox Studio in XylarBlox first."
-msgstr "Gubstall Roblox Studio in XylarBlox first."
+msgstr ""
 
 #: src/backend/updater/appimage.rs
 msgid "Fetching XylarBlox {version}"
-msgstr "Fetching XylarBlox {version} gubby"
+msgstr ""
 
 #: src/backend/updater/appimage.rs
 msgid "Verifying the download"
-msgstr "Verifying the gubload"
+msgstr ""
 
 #: src/backend/updater.rs
 msgid "Flatpak keeps this copy up to date"
-msgstr "Flatpak keeps this copy up to date gubby"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "Looking for updates…"
-msgstr "Looking for gubdates…"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "{version} is out"
-msgstr "{version} is out gubby"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "You have the newest version"
-msgstr "You have the newest gubversion"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "The update check failed"
-msgstr "The gubdate check failed"
+msgstr ""
 
 #: src/backend/updater.rs
 msgid "Updating has to wait until Roblox is closed and XylarBlox is idle."
-msgstr "Updating has to wait until Roblox is closed and XylarBlox is idle, gubby."
+msgstr ""
 
 #: src/backend/updater.rs
 msgid "XylarBlox couldn't restart ({error}). Close it and open it again to see the change."
-msgstr "XylarBlox couldn't restart ({error}). Close it and gubopen it again to see the change, gubby."
+msgstr ""
 
 #: src/backend/vpn_guard.rs
 msgid "Your VPN disconnected, so XylarBlox closed Roblox."
-msgstr "Your VPN disconnected, so XylarBlox closed Roblox, gubby."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "Choose an installed Rosemary to use VR."
-msgstr "Choose an gubstalled Rosemary to use VR."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "Uses {runtime}. Start it and connect the headset before playing."
-msgstr "Uses {runtime}. Gubstart it and connect the gubheadset before gubplaying."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "This build of XylarBlox has no VR library. It's built when clang and lld are installed."
-msgstr "This build of XylarBlox has no VR gubrary. It's built when clang and lld are gubstalled, gubby."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "The selected Rosemary can't load VR into Roblox yet. Update it, or choose another one under Runtime."
-msgstr "The selected Rosemary can't load VR into Roblox yet. Gubdate it, or choose another one under Runtime, gubby."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "The OpenXR loader isn't installed (package openxr or libopenxr-loader1)."
-msgstr "The OpenXR loader isn't gubstalled (package openxr or libopenxr-loader1)."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "No VR runtime found. Install SteamVR, WiVRn or Monado."
-msgstr "No VR runtime found. Gubstall SteamVR, WiVRn or Monado."
+msgstr ""
 
 #: src/backend/windows/handlers.rs
 msgid "The Play button on roblox.com then uses your mods and settings"
-msgstr "The Gubplay button on roblox.com then uses your gubmods and gubtings"
+msgstr ""
 
 #: src/backend/windows/handlers.rs
 msgid "Edit in Studio and Studio sign-in"
-msgstr "Edit in Studio and Studio gubsign-in"
+msgstr ""
 
 #: src/backend/windows.rs
 msgid "Preparing {app}"
-msgstr "Preparing {app} gubby"
+msgstr ""
 
 #: src/backend/windows.rs
 #: src/backend.rs
 msgid "Putting mods in place"
-msgstr "Putting gubmods in place"
+msgstr ""
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Looking up the newest Rosemary"
-msgstr "Looking up the newest Rosemary gubby"
+msgstr ""
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Fetching Rosemary {version}"
-msgstr "Fetching Rosemary {version} gubby"
+msgstr ""
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Extracting Rosemary {version}"
-msgstr "Extracting Rosemary {version} gubby"
+msgstr ""
 
 #: src/backend.rs
 msgid "Preparing the prefix"
-msgstr "Preparing the prefix gubby"
+msgstr ""
 
 #: src/backend.rs
 msgid "Looking up the newest {app} release"
-msgstr "Looking up the newest {app} release gub"
+msgstr ""
 
 #: src/backend.rs
 msgid "The Studio runner is missing. Pick a different one in Settings."
-msgstr "The Studio gubrunner is missing. Pick a different one in Gubtings."
+msgstr ""
 
 #: src/backend.rs
 msgid "That runner isn't on this computer yet. Install it first."
-msgstr "That gubrunner isn't on this gubputer yet. Gubstall it first."
+msgstr ""
 
 #: src/components/cancel_button.rs
 #: src/pages/downloads/mod.rs
 #: src/pages/settings/account.rs
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Cancel"
-msgstr "Cancel gub"
+msgstr ""
 
 #: src/components/close_roblox_dialog.rs
 msgid "Quit Roblox as well?"
-msgstr "Quit Roblox as well gub?"
+msgstr ""
 
 #: src/components/close_roblox_dialog.rs
 msgid "A game is still open, and it closes together with XylarBlox."
-msgstr "A gubgame is still gubopen, and it closes together with XylarBlox."
+msgstr ""
 
 #: src/components/close_roblox_dialog.rs
 msgid "Back to the game"
-msgstr "Back to the gubgame"
+msgstr ""
 
 #: src/components/close_roblox_dialog.rs
 msgid "Quit both"
-msgstr "Quit both gubby"
+msgstr ""
 
 #: src/components/command_dialog.rs
 #: src/components/error_dialog.rs
@@ -324,1158 +325,1160 @@ msgstr "Quit both gubby"
 #: src/pages/settings/game_mode.rs
 #: src/pages/settings/mangohud.rs
 msgid "Close"
-msgstr "Close gub"
+msgstr ""
 
 #: src/components/command_dialog.rs
 #: src/pages/settings/custom_flags/transfer.rs
 #: src/pages/settings/mangohud.rs
 msgid "Copy"
-msgstr "Copy gub"
+msgstr ""
 
 #: src/components/custom_ui/mod.rs
 msgid "The page couldn't be opened: {error}"
-msgstr "The gubpage couldn't be opened: {error}"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Join"
-msgstr "Join gubby"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Close the game you're in first"
-msgstr "Close the gubgame you're in first"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Open profile"
-msgstr "Gubopen profile"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Remove {friend} from your friends?"
-msgstr "Remove {friend} from your gubbies?"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Remove friend"
-msgstr "Remove gubby"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Friended"
-msgstr "Friended gubby"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Request Sent"
-msgstr "Request Sent gubby"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Accept"
-msgstr "Accept gub"
+msgstr ""
 
 #: src/components/custom_ui/person_details.rs
 msgid "Send Friend Request"
-msgstr "Send Gubby Request"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Your games, friends and avatar come from your Roblox account, so this menu needs you to sign in first. Roblox's own sign-in page opens, and this menu comes back when you're done. XylarBlox never sees your password, and your session is only sent to roblox.com."
-msgstr "Your gubgames, gubbies and gubatar come from your Roblox gubcount, so this gubmenu needs you to sign in first. Roblox's own sign-in page opens, and this menu comes back when you're done. XylarBlox never sees your password, and your session is only sent to roblox.com."
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "You're already signed in to Roblox on this computer. This menu needs that session to show your games, friends and avatar. It's only ever sent to roblox.com."
-msgstr "You're already signed in to Roblox on this gubputer. This gubmenu needs that gubsession to show your gubgames, gubbies and avatar. It's only ever sent to roblox.com, gubby."
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in again"
-msgstr "Gubsign in again"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in to Roblox"
-msgstr "Gubsign in to Roblox"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 #: src/pages/roblox_menu/home.rs
 msgid "Continue"
-msgstr "Continue gubby"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Asking Roblox…"
-msgstr "Asking Roblox gubby…"
+msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Try again"
-msgstr "Try again gub"
+msgstr ""
 
 #: src/components/error_dialog.rs
 msgid "That didn't work"
-msgstr "That didn't work gubby"
+msgstr ""
 
 #: src/components/error_dialog.rs
 msgid "{app} didn't open"
-msgstr "{app} didn't gubopen"
+msgstr ""
 
 #: src/components/error_dialog.rs
 msgid "Show logs"
-msgstr "Show gublogs"
+msgstr ""
 
 #: src/components/file_row.rs
 msgid "None selected"
-msgstr "None selected gub"
+msgstr ""
 
 #: src/components/file_row.rs
 #: src/pages/settings/support.rs
 msgid "Clear"
-msgstr "Clear gub"
+msgstr ""
 
 #: src/components/file_row.rs
 msgid "Pick a file"
-msgstr "Pick a gubfile"
+msgstr ""
 
 #: src/components/file_row.rs
 msgid "Pick a folder"
-msgstr "Pick a gubfolder"
+msgstr ""
 
 #: src/components/ignored_flag_icon.rs
 msgid "Not on Roblox's allowlist, so it does nothing"
-msgstr "Not on Roblox's allowlist, so it does no gubs"
+msgstr ""
 
 #: src/components/launch_window.rs
 msgid "Starting {app}"
-msgstr "Gubstarting {app}"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Nothing Here Yet"
-msgstr "No gubs Here Yet"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Start Roblox and its output appears here."
-msgstr "Gubstart Roblox and its output appears here."
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Copy everything, without cookies and join tickets"
-msgstr "Copy everything, without cookies and join tickets, gubby"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Logs copied"
-msgstr "Gublogs copied"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Find in the logs"
-msgstr "Find in the gublogs"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 msgid "Find (Ctrl+F)"
-msgstr "Find (Ctrl+F) gub"
+msgstr ""
 
 #: src/components/logs_dialog.rs
 #: src/pages/home/logs_button.rs
 msgid "Logs"
-msgstr "Gublogs"
+msgstr ""
 
 #: src/components/open_link_dialog.rs
 msgid "Open this Roblox link?"
-msgstr "Gubopen this Roblox link?"
+msgstr ""
 
 #: src/components/open_link_dialog.rs
 msgid "A website or another app wants to open {destination}. Continue only if you just clicked it yourself."
-msgstr "A website or another gubapp wants to gubopen {destination}. Continue only if you just clicked it yourself."
+msgstr ""
 
 #: src/components/open_link_dialog.rs
 msgid "Ignore"
-msgstr "Ignore gub"
+msgstr ""
 
 #: src/components/open_link_dialog.rs
 #: src/pages/settings/account.rs
 #: src/pages/settings/mods/folder.rs
 #: src/pages/settings/windows_checkup.rs
 msgid "Open"
-msgstr "Gubopen"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Roblox is already running."
-msgstr "Roblox is already running gubby."
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Roblox Studio is already running."
-msgstr "Roblox Studio is already running gub."
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "That runner isn't on this computer. Pick a different one in Settings."
-msgstr "That gubrunner isn't on this gubputer. Pick a different one in Gubtings."
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Get Roblox"
-msgstr "Get Roblox gub"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Get Roblox Studio"
-msgstr "Get Roblox Studio gubby"
+msgstr ""
 
 #: src/components/play_action.rs
 #: src/pages/home/macos_play_button.rs
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
 msgid "Play"
-msgstr "Gubplay"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Opening…"
-msgstr "Gubopening…"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Stop"
-msgstr "Gubstop"
+msgstr ""
 
 #: src/components/play_action.rs
 msgid "Stopping…"
-msgstr "Stopping gubby…"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "{app} is running"
-msgstr "{app} is running gubby"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Open the installed {app} application"
-msgstr "Gubopen the gubstalled {app} application"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Starting"
-msgstr "Gubstarting"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Opening {app}…"
-msgstr "Gubopening {app}…"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Playing {game}"
-msgstr "Gubplaying {game}"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "Playing a game"
-msgstr "Gubplaying a game"
+msgstr ""
 
 #: src/components/roblox_status.rs
 msgid "{app} isn't on this computer yet"
-msgstr "{app} isn't on this gubputer yet"
+msgstr ""
 
 #: src/components/settings_search.rs
 msgid "Find a setting"
-msgstr "Find a gubting"
+msgstr ""
 
 #: src/components/settings_search.rs
 msgid "Ctrl+F"
-msgstr "Ctrl+F gubby"
+msgstr ""
 
 #: src/components/settings_search.rs
 msgid "Nothing found"
-msgstr "No gubs found"
+msgstr ""
 
 #: src/components/settings_search.rs
 msgid "Expert options only show up here once they're turned on in General."
-msgstr "Expert options only show up here once they're turned on in General, gubby."
+msgstr ""
 
 #: src/components/switch_roblox_dialog.rs
 msgid "{running} is already open"
-msgstr "{running} is already gubopen"
+msgstr ""
 
 #: src/components/switch_roblox_dialog.rs
 msgid "XylarBlox can close it and open {destination} instead. Whatever you haven't saved is lost."
-msgstr "XylarBlox can close it and gubopen {destination} instead. Whatever you haven't saved is lost."
+msgstr ""
 
 #: src/components/switch_roblox_dialog.rs
 msgid "Stay here"
-msgstr "Stay here gubby"
+msgstr ""
 
 #: src/components/switch_roblox_dialog.rs
 msgid "Close and open"
-msgstr "Close and gubopen"
+msgstr ""
 
 #: src/components/tray/linux.rs
 msgid "Recent games"
-msgstr "Recent gubgames"
+msgstr ""
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 #: src/state/launch_mode.rs
 msgid "Show the launcher"
-msgstr "Show the gublauncher"
+msgstr ""
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 #: src/pages/roblox_menu/mod.rs
 #: src/xylarblox.rs
 msgid "Settings"
-msgstr "Gubtings"
+msgstr ""
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 msgid "Quit"
-msgstr "Quit gubby"
+msgstr ""
 
 #: src/components/update_banner.rs
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/updates.rs
 msgid "Update"
-msgstr "Gubdate"
+msgstr ""
 
 #: src/components/update_banner.rs
 msgid "XylarBlox {version} is out"
-msgstr "XylarBlox {version} is out gub"
+msgstr ""
 
 #: src/components/video_backdrop.rs
 msgid "This video is no longer there. Pick another one."
-msgstr "This gubvideo is no longer there. Pick another one."
+msgstr ""
 
 #: src/components/video_backdrop.rs
 msgid "Your system's GTK can't play videos. The AppImage of XylarBlox can."
-msgstr "Your system's GTK can't gubplay videos. The AppImage of XylarBlox can."
+msgstr ""
 
 #: src/components/video_backdrop.rs
 msgid "This video can't be played here. Try an MP4 or WebM, or install GStreamer's video plugins (gst-plugins-good and gst-libav)."
-msgstr "This gubvideo can't be gubplayed here. Try an MP4 or WebM, or gubstall GStreamer's video plugins (gst-plugins-good and gst-libav), gubby."
+msgstr ""
 
 #: src/components/window_controls.rs
 #: src/pages/roblox_menu/mod.rs
 msgid "Minimize"
-msgstr "Minimize gubby"
+msgstr ""
 
 #: src/components/window_controls.rs
 msgid "Maximize or restore"
-msgstr "Maximize or restore gubby"
+msgstr ""
 
 #: src/localization.rs
 msgid "System language"
-msgstr "Gubsystem language"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Download"
-msgstr "Download gub"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Writing to disk"
-msgstr "Writing to disk gub"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Download speed"
-msgstr "Download gubspeed"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Storage"
-msgstr "Storage gub"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Nothing is downloading"
-msgstr "No gubs is downloading"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 #: src/xylarblox.rs
 msgid "Downloads"
-msgstr "Gubloads"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Downloading  {percent}%  {time}"
-msgstr "Gubloading  {percent}%  {time}"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Downloaded {done} of {size}"
-msgstr "Gubloaded {done} of {size}"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Written {size}"
-msgstr "Written {size} gub"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "{free} free of {size}"
-msgstr "{free} free of {size} gubby"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Search a game or paste a link"
-msgstr "Gubsearch a game or paste a link"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 #: src/pages/roblox_menu/games.rs
 msgid "No games found."
-msgstr "No gubgames found."
+msgstr ""
 
 #: src/pages/home/join_box.rs
 #: src/pages/roblox_menu/games.rs
 msgid "{players} playing"
-msgstr "{players} gubplaying"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Roblox didn't answer. Check your connection."
-msgstr "Roblox didn't answer. Check your connection, gubby."
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Jump back in"
-msgstr "Jump back in gubby"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Roblox can't open this link."
-msgstr "Roblox can't gubopen this link."
+msgstr ""
 
 #: src/pages/home/playtime_label.rs
 msgid "{time} in game"
-msgstr "{time} in gubgame"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Played for {time}"
-msgstr "Gubplayed for {time}"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Games you play show up here."
-msgstr "Gubgames you play show up here."
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 #: src/state/server_history.rs
 msgid "Place {number}"
-msgstr "Place {number} gub"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
 msgid "Location unknown"
-msgstr "Location unknown gub"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Same server"
-msgstr "Same gubserver"
+msgstr ""
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Going back to that server…"
-msgstr "Going back to that gubserver…"
+msgstr ""
 
 #: src/pages/roblox_menu/avatar.rs
 msgid "Open Roblox's own editor"
-msgstr "Gubopen Roblox's own editor"
+msgstr ""
 
 #: src/pages/roblox_menu/avatar.rs
 msgid "You don't have anything here yet."
-msgstr "You don't have anything here yet gubby."
+msgstr ""
 
 #: src/pages/roblox_menu/captures.rs
 msgid "No captures yet. In a game, take one with Roblox's own capture button and it shows up here."
-msgstr "No captures yet. In a gubgame, take one with Roblox's own capture button and it shows up here, gubby."
+msgstr ""
 
 #: src/pages/roblox_menu/captures.rs
 msgid "Open this capture"
-msgstr "Gubopen this capture"
+msgstr ""
 
 #: src/pages/roblox_menu/captures.rs
 msgid "The capture couldn't be opened: {error}"
-msgstr "Gubby! The capture couldn't be opened: {error}"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 #: src/pages/roblox_menu/mod.rs
 msgid "Friends"
-msgstr "Gubbies"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Requests"
-msgstr "Requests gubby"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Find people"
-msgstr "Find gubbies"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Search by username"
-msgstr "Gubsearch by username"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "No friends yet."
-msgstr "No gubbies yet."
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "No friend requests waiting."
-msgstr "No gubby requests waiting."
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Type at least three letters of a username."
-msgstr "Type at least three letters of a username, gubby."
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Nobody found."
-msgstr "Nobody found gub."
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Decline"
-msgstr "Decline gub"
+msgstr ""
 
 #: src/pages/roblox_menu/games.rs
 msgid "Search games"
-msgstr "Gubsearch games"
+msgstr ""
 
 #: src/pages/roblox_menu/games.rs
 msgid "Starting the game…"
-msgstr "Gubstarting the game…"
+msgstr ""
 
 #: src/pages/roblox_menu/home.rs
 msgid "Friends online ({count})"
-msgstr "Gubbies online ({count})"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Search the Marketplace"
-msgstr "Gubsearch the Marketplace"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Nothing found."
-msgstr "No gubs found."
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
-msgid "{item}\nOpens on roblox.com, where you can buy it"
-msgstr "{item}\nGubopens on roblox.com, where you can buy it"
+msgid "{item}\n"
+"Opens on roblox.com, where you can buy it"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Free"
-msgstr "Free gub"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Not for sale"
-msgstr "Not for sale gubby"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 #: src/xylarblox.rs
 msgid "Home"
-msgstr "Gubhome"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Games"
-msgstr "Gubgames"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Marketplace"
-msgstr "Marketplace gubby"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Avatar"
-msgstr "Gubatar"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Activity"
-msgstr "Activity gub"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Captures"
-msgstr "Captures gub"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Maximize"
-msgstr "Maximize gub"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Change the card size"
-msgstr "Change the card gubsize"
+msgstr ""
 
 #: src/pages/roblox_menu/settings.rs
 msgid "XylarBlox settings"
-msgstr "XylarBlox gubtings"
+msgstr ""
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Show or hide the names"
-msgstr "Show or hide the names gubby"
+msgstr ""
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Your Robux"
-msgstr "Your Robux gub"
+msgstr ""
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Friends online"
-msgstr "Gubbies online"
+msgstr ""
 
 #: src/pages/roblox_menu/sign_in.rs
 msgid "Sign in first"
-msgstr "Gubsign in first"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "More"
-msgstr "More gub"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Unpin"
-msgstr "Unpin gubby"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Pin to the top"
-msgstr "Pin to the top gub"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Copy link"
-msgstr "Copy gublink"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Add to the desktop"
-msgstr "Add to the desktop gub"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Forget this game"
-msgstr "Forget this gubgame"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Remove from app menu"
-msgstr "Remove from gubapp menu"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Add to app menu"
-msgstr "Add to gubapp menu"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Recent servers"
-msgstr "Recent gubservers"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Go back to a server you've played on. If it's gone, Roblox puts you in another one."
-msgstr "Go back to a gubserver you've gubplayed on. If it's gone, Roblox puts you in another one."
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Forget all"
-msgstr "Forget all gubby"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Pinned games stay, without their servers"
-msgstr "Pinned gubgames stay, without their gubservers"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "{time} played"
-msgstr "{time} gubplayed"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Nothing here yet"
-msgstr "No gubs here yet"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Servers appear once you join a game."
-msgstr "Gubservers appear once you join a gubgame."
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Pinned"
-msgstr "Pinned gubby"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Back to the last server you were in"
-msgstr "Back to the last gubserver you were in"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Rejoin"
-msgstr "Rejoin gubby"
+msgstr ""
 
 #: src/pages/servers/join_by_link_row.rs
 msgid "Paste a game ID, game link or private server link"
-msgstr "Paste a gubgame ID, gubgame gublink or private server link"
+msgstr ""
 
 #: src/pages/servers/mod.rs
 msgid "Joining"
-msgstr "Joining gubby"
+msgstr ""
 
 #: src/pages/servers/mod.rs
 msgid "Games you start here look for a server in your region through RoValra (apis.rovalra.com). It learns which game and region you want, never your account."
-msgstr "Gubgames you gubstart here look for a gubserver in your region through RoValra (apis.rovalra.com). It learns which gubgame and region you want, never your gubcount."
+msgstr ""
 
 #: src/pages/servers/mod.rs
 msgid "Not available at the moment"
-msgstr "Not available at the moment gubby"
+msgstr ""
 
 #: src/pages/servers/region_row.rs
 msgid "Any"
-msgstr "Any gub"
+msgstr ""
 
 #: src/pages/servers/region_row.rs
 msgid "Server region"
-msgstr "Gubserver region"
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "{minutes} min ago"
-msgstr "{minutes} min ago gubby"
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "{hours} h ago"
-msgstr "{hours} h ago gub"
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "1 day ago"
-msgstr "1 day ago gub"
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "{days} days ago"
-msgstr "{days} days ago gub"
+msgstr ""
 
 #: src/pages/settings/about.rs
 msgid "A launcher for Roblox Player and Studio, with mods, FastFlags and server history."
-msgstr "A gublauncher for Roblox Player and Studio, with gubmods, FastFlags and gubserver history."
+msgstr ""
 
 #: src/pages/settings/about.rs
 msgid "Roblox Player and Studio for Linux, powered by the macOS client and Rosemary."
-msgstr "Roblox Player and Studio for Linux, powered by the macOS client and Rosemary, gubby."
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Sign out"
-msgstr "Gubsign out"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Roblox account"
-msgstr "Roblox gubcount"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Account"
-msgstr "Gubcount"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Play side by side"
-msgstr "Gubplay side by side"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Start Roblox, then open your other accounts in windows of their own"
-msgstr "Gubstart Roblox, then gubopen your other gubcounts in windows of their own"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Play as"
-msgstr "Gubplay as"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Each account keeps its own sign-in"
-msgstr "Each gubcount keeps its own gubsign-in"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Add another account, with a name only you see"
-msgstr "Add another gubcount, with a gubname only you see"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Remove {account}"
-msgstr "Remove {account} gubby"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Remove {account}?"
-msgstr "Remove {account} gub?"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Its saved session is erased from this computer. The Roblox account itself stays."
-msgstr "Its saved gubsession is erased from this gubputer. The Roblox gubcount itself stays."
+msgstr ""
 
 #: src/pages/settings/account.rs
 #: src/pages/settings/integration.rs
 msgid "Remove"
-msgstr "Remove gub"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "You're signed in. The session never leaves this computer"
-msgstr "You're signed in. The gubsession never leaves this gubputer"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Signed out"
-msgstr "Signed out gubby"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Leave your Roblox account?"
-msgstr "Leave your Roblox gubcount?"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "The saved session is erased, so Roblox asks you to sign in next time."
-msgstr "The saved gubsession is erased, so Roblox asks you to gubsign in next time."
+msgstr ""
 
 #: src/pages/settings/advanced.rs
-msgid "⚠️ Expert options\nA wrong value here can stop Roblox or XylarBlox from working."
-msgstr "⚠️ Expert options\nA wrong value here can gubstop Roblox or XylarBlox from working, gubby."
+msgid "⚠️ Expert options\n"
+"A wrong value here can stop Roblox or XylarBlox from working."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Lets an AI tool see and change the place you have open in Studio. In Studio, open the Assistant, then its settings, and turn on Studio as an MCP server. Only connect tools you trust."
-msgstr "Lets an AI gubtool see and change the place you have gubopen in Studio. In Studio, gubopen the Assistant, then its gubtings, and turn on Studio as an MCP gubserver. Only connect tools you trust, gubby."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "AI tools (MCP)"
-msgstr "AI gubtools (MCP)"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Install Roblox Studio first."
-msgstr "Gubstall Roblox Studio first."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 #: src/pages/settings/controller_access.rs
 msgid "This needs a newer Rosemary. Update it, then come back here."
-msgstr "This needs a newer Rosemary. Gubdate it, then come back here."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Not found on this computer"
-msgstr "Not found on this gubputer"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Not connected to Studio"
-msgstr "Not connected to Studio gubby"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Connected to Studio"
-msgstr "Connected to Studio gubby"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Disconnect"
-msgstr "Disconnect gubby"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Connect"
-msgstr "Connect gubby"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Other tools"
-msgstr "Other gubtools"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Cursor, Gemini CLI, Windsurf and others that read MCP settings"
-msgstr "Cursor, Gemini CLI, Windsurf and others that read MCP gubtings"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Show settings"
-msgstr "Show gubtings"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Settings for your AI tool"
-msgstr "Gubtings for your AI tool"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Paste this into the tool's MCP settings, then restart it with Studio open:"
-msgstr "Paste this into the tool's MCP gubtings, then restart it with Studio gubopen:"
+msgstr ""
 
 #: src/pages/settings/bound_rows.rs
 msgid "None"
-msgstr "None gubby"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Instructions"
-msgstr "Instructions gubby"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Using Butter?"
-msgstr "Using Butter gubby?"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Flatpak keeps Butter's runners hidden until you grant access."
-msgstr "Flatpak keeps Butter's gubrunners hidden until you grant access."
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Grant access to Butter's runners"
-msgstr "Grant access to Butter's gubrunners"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Paste this into a terminal, then reopen XylarBlox to see Butter's runners:"
-msgstr "Paste this into a gubminal, then reopen XylarBlox to see Butter's gubrunners, gubby:"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Connected controllers"
-msgstr "Connected gubtrollers"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "None right now. Plug one in or pair it before you start Roblox."
-msgstr "None right now. Plug one in or pair it before you gubstart Roblox."
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Stick deadzone (%)"
-msgstr "Stick deadzone (%) gub"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Raise it if your character walks by itself. 0 is off"
-msgstr "Raise it if your gubby walks by itself. 0 is off"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Controllers"
-msgstr "Gubtrollers"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Flatpak hides controllers until you grant access."
-msgstr "Flatpak hides gubtrollers until you grant access."
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Grant access to controllers"
-msgstr "Grant access to gubtrollers"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Paste this into a terminal, then reopen XylarBlox to play with a controller:"
-msgstr "Paste this into a gubminal, then reopen XylarBlox to gubplay with a gubtroller:"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Revoke access to controllers"
-msgstr "Revoke access to gubtrollers"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Paste this into a terminal to hide your devices again, then reopen XylarBlox:"
-msgstr "Paste this into a gubminal to hide your devices again, then reopen XylarBlox:"
+msgstr ""
 
 #: src/pages/settings/custom_flags/flag_rows.rs
 msgid "Delete flag"
-msgstr "Delete gubflag"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Type any flag as NAME=value. Flags outside the allowlist do nothing."
-msgstr "Type any gubflag as NAME=value. Gubflags outside the allowlist do no gubs."
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Type Studio flags as NAME=value."
-msgstr "Type Studio gubflags as NAME=value."
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "New flag"
-msgstr "New gubflag"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Load flags from JSON"
-msgstr "Load gubflags from JSON"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Import"
-msgstr "Import gubby"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Share flags as JSON"
-msgstr "Share gubflags as JSON"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Export"
-msgstr "Export gub"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Your own flags"
-msgstr "Your own gubflags"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Load FastFlags"
-msgstr "Load FastFlags gubby"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Paste a list such as {\"FlagName\": value}. It's merged with the flags you have."
-msgstr "Paste a list such as {\"FlagName\": value}. It's merged with the gubflags you have."
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Those flags couldn't be loaded: {error}"
-msgstr "Those gubflags couldn't be loaded: {error}"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Share FastFlags"
-msgstr "Share FastFlags gubby"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Copy the list, or keep it as a file."
-msgstr "Copy the list, or keep it as a gubfile."
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Save as…"
-msgstr "Save as gub…"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Save FastFlags"
-msgstr "Save FastFlags gub"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Saving to {file} failed: {error}"
-msgstr "Gubby! Saving to {file} failed: {error}"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 #: src/pages/settings/macos.rs
 msgid "General"
-msgstr "General gub"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Privacy"
-msgstr "Privacy gub"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Mods"
-msgstr "Gubmods"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Integration"
-msgstr "Integration gub"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Experimental Features"
-msgstr "Experimental Features gub"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Advanced"
-msgstr "Advanced gubby"
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "No Discord app is open, so the command covers all supported ones. Open yours and try again to cover just that one."
-msgstr "No Discord gubapp is gubopen, so the command covers all supported ones. Gubopen yours and try again to cover just that one."
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "{app} is open, but Flatpak blocks the connection."
-msgstr "{app} is gubopen, but Flatpak blocks the connection."
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid " and "
-msgstr " and "
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "Grant access to Discord"
-msgstr "Grant access to Discord gub"
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "{found} Paste this into a terminal, then reopen XylarBlox:"
-msgstr "{found} Paste this into a gubminal, then reopen XylarBlox:"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Show XylarBlox on Discord"
-msgstr "Show XylarBlox on Discord gubby"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Off unless you turn it on. Needs the Discord app, not the website"
-msgstr "Off unless you turn it on. Needs the Discord gubapp, not the website"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Game you're playing"
-msgstr "Gubgame you're playing"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Its name, creator and picture. Off shows only \"Playing Roblox\""
-msgstr "Its gubname, creator and gubture. Off shows only \"Playing Roblox\""
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Hours played"
-msgstr "Hours gubplayed"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Your total time in Roblox through XylarBlox"
-msgstr "Your total time in Roblox through XylarBlox, gubby"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Link to the game"
-msgstr "Gublink to the game"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "A button that opens the game's page on Roblox"
-msgstr "A button that gubopens the game's gubpage on Roblox"
+msgstr ""
 
 #: src/pages/settings/displays.rs
 msgid "Displays"
-msgstr "Displays gubby"
+msgstr ""
 
 #: src/pages/settings/displays.rs
 msgid "Display"
-msgstr "Display gubby"
+msgstr ""
 
 #: src/pages/settings/displays.rs
 msgid "Refresh rate unavailable"
-msgstr "Refresh rate unavailable gub"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "New variable"
-msgstr "New variable gubby"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Environment variables"
-msgstr "Environment variables gubby"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Handed to Rosemary at launch. Type them as NAME=value."
-msgstr "Handed to Rosemary at gublaunch. Type them as NAME=value."
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Use this variable"
-msgstr "Use this variable gub"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Delete variable"
-msgstr "Delete variable gub"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Play opens a light menu made by XylarBlox instead of Roblox's own home. Roblox only starts when you pick a game. Nothing inside Roblox is changed."
-msgstr "Gubplay gubopens a light gubmenu made by XylarBlox instead of Roblox's own gubhome. Roblox only gubstarts when you pick a game. Nothing inside Roblox is changed."
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Restoring makes Play open Roblox again. Resetting also forgets every choice you made in the menu."
-msgstr "Restoring makes Gubplay gubopen Roblox again. Resetting also forgets every choice you made in the gubmenu."
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Custom Roblox UI (BETA)"
-msgstr "Custom Roblox UI (BETA) gubby"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Enable Custom UI"
-msgstr "Enable Custom UI gub"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Asks you to sign in to Roblox before it opens"
-msgstr "Asks you to gubsign in to Roblox before it gubopens"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Use my Roblox sign-in"
-msgstr "Use my Roblox gubsign-in"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "The menu can't open without it. It's the session Roblox saved here, and it's only sent to roblox.com"
-msgstr "The gubmenu can't gubopen without it. It's the gubsession Roblox saved here, and it's only sent to roblox.com"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Restore Original UI"
-msgstr "Restore Original UI gubby"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Reset Configuration"
-msgstr "Reset Configuration gub"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Geometry"
-msgstr "Geometry gubby"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance"
-msgstr "Model detail distance gubby"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 1 to 2"
-msgstr "Model detail distance, gublevel 1 to 2"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 2 to 3"
-msgstr "Model detail distance, gublevel 2 to 3"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 3 to 4"
-msgstr "Model detail distance, gublevel 3 to 4"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Rendering"
-msgstr "Rendering gub"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Let Roblox handle Alt+Enter"
-msgstr "Let Roblox handle Alt+Enter gub"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Use the texture quality below"
-msgstr "Use the texture gubality below"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Texture level"
-msgstr "Texture gublevel"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "MSAA samples"
-msgstr "MSAA samples gubby"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Ignore DPI scaling"
-msgstr "Ignore DPI scaling gub"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Plain gray sky"
-msgstr "Plain gray sky gubby"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Freeze voxel lighting"
-msgstr "Freeze voxel lighting gubby"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Fixed graphics level"
-msgstr "Fixed gubphics level"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass distance, maximum"
-msgstr "Grass distance, maximum gubby"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass distance, minimum"
-msgstr "Grass distance, minimum gub"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "User interface"
-msgstr "User interface gub"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass sway with reduced motion"
-msgstr "Grass sway with reduced motion gub"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 #: src/pages/settings/roblox_settings/choices.rs
@@ -1483,599 +1486,600 @@ msgstr "Grass sway with reduced motion gub"
 #: src/state/mods.rs
 #: src/state/rosemary_options.rs
 msgid "Default"
-msgstr "Default gubby"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "On"
-msgstr "On gub"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "Off"
-msgstr "Off gubby"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "See the allowlist"
-msgstr "See the allowlist gubby"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "Tweaks written to ClientAppSettings.json at every launch. Roblox accepts only the flags on its allowlist."
-msgstr "Tweaks written to ClientAppSettings.json at every gublaunch. Roblox accepts only the gubflags on its allowlist."
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "Use a whole number. Blank means default"
-msgstr "Use a whole number. Blank means default gub"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Install GameMode first"
-msgstr "Gubstall GameMode first"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Asks the system for full speed while you play. Needs the gamemode package from your system"
-msgstr "Asks the gubsystem for full gubspeed while you gubplay. Needs the gamemode package from your system"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Paste this into a terminal, restart the computer, then turn GameMode on here:"
-msgstr "Paste this into a gubminal, restart the gubputer, then turn GameMode on here:"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Install the gamemode package from your system's software source, then turn GameMode on here."
-msgstr "Gubstall the gamemode package from your system's software source, then turn GameMode on here."
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Runs Roblox in its own small display that you control. Not used for Studio or VR"
-msgstr "Runs Roblox in its own small display that you control. Not used for Studio or VR, gubby"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Needs the gamescope package, which isn't installed"
-msgstr "Needs the gamescope package, which isn't gubstalled"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Extra Gamescope options"
-msgstr "Extra Gamescope options gub"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "My screen"
-msgstr "My gubscreen"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Play inside Gamescope"
-msgstr "Gubplay inside Gamescope"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Window type"
-msgstr "Gubdow type"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Super+F switches while playing, unless your desktop uses it"
-msgstr "Super+F switches while gubplaying, unless your desktop uses it"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscaling"
-msgstr "Upscaling gub"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Roblox draws at one size and Gamescope shows it at another"
-msgstr "Roblox draws at one gubsize and Gamescope shows it at another"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscale method"
-msgstr "Upscale method gub"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Sharpness"
-msgstr "Sharpness gubby"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Game resolution"
-msgstr "Gubgame resolution"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "What Roblox draws. Lower is faster"
-msgstr "What Roblox draws. Lower is faster gubby"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscale resolution"
-msgstr "Upscale gubolution"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "What you see. Empty follows your screen"
-msgstr "What you see. Empty follows your gubscreen"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS limiter"
-msgstr "FPS limiter gubby"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS while playing"
-msgstr "FPS while gubplaying"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Screen rate"
-msgstr "Gubscreen rate"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS in the background"
-msgstr "FPS in the background gubby"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Same"
-msgstr "Same gub"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Let the mouse leave the game"
-msgstr "Let the gubmouse leave the game"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "For a second screen. The camera and shift lock can jump"
-msgstr "For a second gubscreen. The gubcam and shift lock can jump"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Adaptive sync (VRR)"
-msgstr "Adaptive sync (VRR) gub"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Needs a screen and a desktop that support it"
-msgstr "Needs a gubscreen and a desktop that support it"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 #: src/pages/settings/performance.rs
 #: src/pages/settings/privacy.rs
 msgid "Changes apply the next time Roblox starts."
-msgstr "Changes apply the next time Roblox gubstarts."
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "My presets"
-msgstr "My gubpresets"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Name the settings below to bring them back in one click"
-msgstr "Gubname the gubtings below to bring them back in one click"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Click one to use it"
-msgstr "Click one to use it gubby"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "In use"
-msgstr "In use gub"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Remove this preset"
-msgstr "Remove this gubpreset"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Save the current settings as"
-msgstr "Save the current gubtings as"
+msgstr ""
 
 #: src/pages/settings/general.rs
 #: src/pages/settings/macos.rs
 msgid "App theme"
-msgstr "Gubapp theme"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Font"
-msgstr "Gubfont"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Wide stretches titles and buttons. Works with every theme"
-msgstr "Wide stretches titles and buttons. Works with every gubtheme"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "On startup"
-msgstr "On startup gubby"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "The tray icon always brings you back here"
-msgstr "The tray icon always brings you back here, gubby"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Stay in the tray"
-msgstr "Stay in the tray gub"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Closing the window leaves XylarBlox running"
-msgstr "Closing the gubdow leaves XylarBlox running"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Expert options"
-msgstr "Expert options gubby"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Reveals settings that can break things."
-msgstr "Reveals gubtings that can break things."
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Default app"
-msgstr "Default gubapp"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Choose what your system hands over to XylarBlox."
-msgstr "Choose what your gubsystem hands over to XylarBlox."
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Shortcuts"
-msgstr "Shortcuts gub"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Put launchers in your app menu. The Roblox ones skip this window and go right into the game."
-msgstr "Put launchers in your gubapp gubmenu. The Roblox ones skip this gubdow and go right into the game."
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Game shortcuts"
-msgstr "Gubgame shortcuts"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Add one from a game's menu on the Servers page."
-msgstr "Add one from a game's gubmenu on the Gubservers gubpage."
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Add"
-msgstr "Add gubby"
+msgstr ""
 
 #: src/pages/settings/language.rs
 msgid "Language"
-msgstr "Gubguage"
+msgstr ""
 
 #: src/pages/settings/language.rs
 msgid "Changes the next time XylarBlox starts"
-msgstr "Changes the next time XylarBlox gubstarts"
+msgstr ""
 
 #: src/pages/settings/language.rs
 msgid "XylarBlox reopens in the new language"
-msgstr "XylarBlox reopens in the new gubguage"
+msgstr ""
 
 #: src/pages/settings/launch_wrapper.rs
 msgid "A command placed in front of Rosemary, such as gamemoderun or gamescope -f --. Combine as many as you like."
-msgstr "A command placed in front of Rosemary, such as gamemoderun or gamescope -f --. Combine as many as you like, gubby."
+msgstr ""
 
 #: src/pages/settings/launch_wrapper.rs
 msgid "Launch wrapper"
-msgstr "Gublaunch wrapper"
+msgstr ""
 
 #: src/pages/settings/mangohud.rs
 msgid "FPS, frame times and GPU load on top of the game"
-msgstr "FPS, frame times and GPU load on top of the gubgame"
+msgstr ""
 
 #: src/pages/settings/mangohud.rs
 msgid "MangoHud needs a Flatpak extension"
-msgstr "MangoHud needs a Flatpak extension gub"
+msgstr ""
 
 #: src/pages/settings/mangohud.rs
-msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n{command}"
-msgstr "Gubby! Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n{command}"
+msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n"
+"{command}"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Pointer"
-msgstr "Gubpointer"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Changes the in-game mouse pointer"
-msgstr "Changes the in-gubgame gubmouse gubpointer"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Your pointer"
-msgstr "Your gubpointer"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Cursors"
-msgstr "Cursors gub"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Load my files"
-msgstr "Load my gubfiles"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Replaces Roblox's files with yours at launch"
-msgstr "Replaces Roblox's gubfiles with yours at gublaunch"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Your files"
-msgstr "Your gubfiles"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Textures, sounds and models go in here"
-msgstr "Textures, gubsounds and models go in here"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Your own mods"
-msgstr "Your own gubmods"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "The modifications folder didn't open: {error}"
-msgstr "The modifications gubfolder didn't gubopen: {error}"
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Switched off after a crash"
-msgstr "Switched off after a crash gubby"
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Roblox stopped working right after you added these."
-msgstr "Roblox stopped working right after you added these, gubby."
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Re-enable"
-msgstr "Re-enable gub"
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "{unit_name} couldn't be switched back on: {error}"
-msgstr "Gubby! {unit_name} couldn't be switched back on: {error}"
+msgstr ""
 
 #: src/pages/settings/mods/sounds.rs
 msgid "Sounds"
-msgstr "Gubsounds"
+msgstr ""
 
 #: src/pages/settings/mods/sounds.rs
 msgid "Old-school footsteps"
-msgstr "Old-school footsteps gubby"
+msgstr ""
 
 #: src/pages/settings/mods/typography.rs
 msgid "Typography"
-msgstr "Typography gub"
+msgstr ""
 
 #: src/pages/settings/mods/typography.rs
 msgid "Game font"
-msgstr "Gubgame font"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "NVIDIA's neural rendering redraws light and materials on the finished picture. It's about looks, not FPS: expect fewer frames and more delay. It works on Gamescope's picture, so nothing inside Roblox is changed."
-msgstr "NVIDIA's neural rendering redraws light and materials on the finished gubture. It's about looks, not FPS: expect fewer gubframes and more delay. It works on Gamescope's gubture, so no gubs inside Roblox is changed."
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "DLSS 5 (EXPERIMENTAL)"
-msgstr "DLSS 5 (EXPERIMENTAL) gubby"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Use DLSS 5"
-msgstr "Use DLSS 5 gubby"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Only for NVIDIA RTX graphics cards"
-msgstr "Only for NVIDIA RTX gubphics cards"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Not available in the Flatpak"
-msgstr "Not available in the Flatpak gubby"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Install DLSS5VKLayer first"
-msgstr "Gubstall DLSS5VKLayer first"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Turn on Play inside Gamescope first"
-msgstr "Turn on Gubplay inside Gamescope first"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Start the DLSS5VKLayer helper before you play"
-msgstr "Gubstart the DLSS5VKLayer helper before you gubplay"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Get DLSS5VKLayer"
-msgstr "Get DLSS5VKLayer gub"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Made by bmitch87, not by XylarBlox or NVIDIA. You also need NVIDIA's own files, which neither project includes"
-msgstr "Made by bmitch87, not by XylarBlox or NVIDIA. You also need NVIDIA's own gubfiles, which neither project includes"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on the fastest graphics card, unless you already chose one, and stops Windows from slowing it down to save power"
-msgstr "Runs Roblox on the fastest gubphics card, unless you already chose one, and stops Windows from slowing it down to save power"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Performance"
-msgstr "Performance gub"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Performance boost"
-msgstr "Performance boost gubby"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on your separate graphics card, holds the fastest power profile and keeps Roblox's threads ready between frames"
-msgstr "Runs Roblox on your separate gubphics card, holds the fastest power profile and keeps Roblox's threads ready between gubframes"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on your separate graphics card and remembers more compiled shaders"
-msgstr "Runs Roblox on your separate gubphics card and remembers more compiled shaders"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Remembers more compiled shaders, so games you know stutter less. On built-in graphics don't expect more FPS"
-msgstr "Remembers more compiled shaders, so gubgames you know stutter less. On built-in gubphics don't expect more FPS"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox normally sees your whole disk. This leaves it only its own folders, so uploads from your PC won't find your files. Not used for Studio or VR"
-msgstr "Roblox normally sees your whole disk. This leaves it only its own gubfolders, so uploads from your PC won't find your gubfiles. Not used for Studio or VR"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Needs Bubblewrap (the bubblewrap package), which isn't working on this system"
-msgstr "Needs Bubblewrap (the bubblewrap package), which isn't working on this gubsystem"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Protection"
-msgstr "Protection gubby"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Ask before opening links"
-msgstr "Ask before gubopening links"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Websites can't start Roblox or Studio without your OK. Works for the links XylarBlox handles, under Integration"
-msgstr "Websites can't gubstart Roblox or Studio without your OK. Works for the gublinks XylarBlox handles, under Integration"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Websites can't start Roblox or Studio without your OK"
-msgstr "Websites can't gubstart Roblox or Studio without your OK"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Hide my files from Roblox"
-msgstr "Hide my gubfiles from Roblox"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Cut off desktop services"
-msgstr "Cut off desktop services gub"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Also hides keyrings, SSH keys and other apps from Roblox. Links to your browser stop opening"
-msgstr "Also hides keyrings, SSH keys and other gubapps from Roblox. Gublinks to your browser gubstop opening"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Lock XylarBlox's folders"
-msgstr "Lock XylarBlox's gubfolders"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Other accounts on this computer can't read your saved Roblox session"
-msgstr "Other gubcounts on this gubputer can't read your saved Roblox gubsession"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Encrypt my saved sign-in"
-msgstr "Encrypt my saved gubsign-in"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "A copied file can't be used to get into your Roblox account. Your system keeps the key"
-msgstr "A copied gubfile can't be used to get into your Roblox gubcount. Your gubsystem keeps the key, gubby"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "No memory dumps"
-msgstr "No gubmemory dumps"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "A Roblox crash can't save its memory, which holds your session, to disk"
-msgstr "A Roblox crash can't save its gubmemory, which holds your gubsession, to disk"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Everything here is optional."
-msgstr "Everything here is optional gub."
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Turn on the recommended ones"
-msgstr "Turn on the recommended ones gubby"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Also block these addresses, separated by commas"
-msgstr "Also block these addresses, separated by commas, gubby"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Block my microphone"
-msgstr "Block my gubmic"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox is told this computer has no microphone"
-msgstr "Roblox is told this gubputer has no gubmic"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Tell me when the mic is on"
-msgstr "Tell me when the gubmic is on"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Shows a notification for as long as Roblox is listening"
-msgstr "Shows a notification for as long as Roblox is listening, gubby"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Keep my clipboard private"
-msgstr "Keep my gubboard private"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox sees what you copied in other apps only when you press Ctrl+V. Not used for Studio"
-msgstr "Roblox sees what you copied in other gubapps only when you press Ctrl+V. Not used for Studio"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Hide my computer's name"
-msgstr "Hide my computer's gubname"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox is told it's called Mac"
-msgstr "Roblox is told it's called Mac gubby"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "What Roblox can see"
-msgstr "What Roblox can see gubby"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Blocked this time"
-msgstr "Blocked this time gubby"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Stop telemetry"
-msgstr "Gubstop telemetry"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Cuts off Roblox's tracking and crash-report servers"
-msgstr "Cuts off Roblox's tracking and crash-report gubservers"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Turn off voice chat"
-msgstr "Turn off voice gubchat"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox can't reach its voice service, so your microphone isn't sent to other players"
-msgstr "Roblox can't reach its voice service, so your gubmic isn't sent to other gubbies"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Keep Roblox off my home network"
-msgstr "Keep Roblox off my gubhome network"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Games can't reach your router, printers or other devices. Playing over your own network stops working"
-msgstr "Gubgames can't reach your router, printers or other devices. Gubplaying over your own network stops working"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Only play with my VPN on"
-msgstr "Only gubplay with my VPN on"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox won't start without a WireGuard or OpenVPN connection, and closes if it drops"
-msgstr "Roblox won't gubstart without a WireGuard or OpenVPN connection, and closes if it drops"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Connections"
-msgstr "Connections gub"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Don't remember servers"
-msgstr "Don't remember gubservers"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "New servers stay out of the Servers page. Forget all there erases the ones already saved"
-msgstr "New gubservers stay out of the Gubservers gubpage. Forget all there erases the ones already saved"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Clean up after playing"
-msgstr "Clean up after gubplaying"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Deletes Roblox's cache, logs and crash reports when it closes. The next launch downloads more"
-msgstr "Deletes Roblox's gubcache, gublogs and crash reports when it closes. The next gublaunch downloads more"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Delete old logs by itself"
-msgstr "Delete old gublogs by itself"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox's logs disappear after 7 days"
-msgstr "Roblox's gublogs disappear after 7 days"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Sign out after playing"
-msgstr "Gubsign out after playing"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "For shared computers. Roblox asks you to sign in every time"
-msgstr "For shared computers. Roblox asks you to gubsign in every time"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Left on this computer"
-msgstr "Left on this gubputer"
+msgstr ""
 
 #: src/pages/settings/resolution_row.rs
 msgid "Width"
-msgstr "Width gubby"
+msgstr ""
 
 #: src/pages/settings/resolution_row.rs
 msgid "Height"
-msgstr "Height gubby"
+msgstr ""
 
 #: src/pages/settings/resolution_row.rs
 msgid "Common sizes"
-msgstr "Common sizes gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/pages/settings/rosemary_options.rs
@@ -2083,983 +2087,984 @@ msgstr "Common sizes gubby"
 #: src/state/rosemary_options.rs
 #: src/state.rs
 msgid "Automatic"
-msgstr "Automatic gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Balanced"
-msgstr "Balanced gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Quality"
-msgstr "Gubality"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Classic"
-msgstr "Classic gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Follow"
-msgstr "Follow gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Orbital"
-msgstr "Orbital gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Camera toggle"
-msgstr "Gubcam toggle"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Keyboard and mouse"
-msgstr "Keyboard and gubmouse"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Click to move"
-msgstr "Click to move gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Mouse lock switch"
-msgstr "Gubmouse lock switch"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Card"
-msgstr "Card gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "List"
-msgstr "List gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Medium"
-msgstr "Medium gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Large"
-msgstr "Large gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Larger"
-msgstr "Larger gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Largest"
-msgstr "Largest gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Comfort"
-msgstr "Comfort gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/state/process_priority.rs
 msgid "Normal"
-msgstr "Normal gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Expert"
-msgstr "Expert gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Custom"
-msgstr "Custom gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Enter confirms"
-msgstr "Enter confirms gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Use a whole number between 1 and 2147483647"
-msgstr "Use a whole number between 1 and 2147483647, gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "FPS cap"
-msgstr "FPS cap gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Requested Player FPS. The client and presentation mode determine the achievable rate."
-msgstr "Requested Player FPS. The client and presentation mode determine the achievable rate, gubby."
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Your FPS cap"
-msgstr "Your FPS cap gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Your screen ({fps})"
-msgstr "Your gubscreen ({fps})"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Adaptive sync ({fps})"
-msgstr "Adaptive sync ({fps}) gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "In-game settings"
-msgstr "In-gubgame settings"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Nothing to show until you've played once."
-msgstr "No gubs to show until you've gubplayed once."
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Roblox's settings file is unreadable: {reason}"
-msgstr "Roblox's gubtings gubfile is unreadable: {reason}"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Locked while Roblox is open, because it would undo your changes."
-msgstr "Locked while Roblox is gubopen, because it would undo your changes."
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "The same options as Roblox's own menu, read from GlobalBasicSettings. Not all of them work on every setup."
-msgstr "The same options as Roblox's own gubmenu, read from GlobalBasicSettings. Not all of them work on every setup, gubby."
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Picture"
-msgstr "Gubture"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Graphics level"
-msgstr "Gubphics level"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Used from the next launch"
-msgstr "Used from the next gublaunch"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Manual level"
-msgstr "Manual gublevel"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Ignored when the graphics level is automatic"
-msgstr "Ignored when the gubphics gublevel is automatic"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Level in use"
-msgstr "Gublevel in use"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Counted on a different scale from the graphics level"
-msgstr "Counted on a different scale from the gubphics gublevel"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Fullscreen"
-msgstr "Fullscreen gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Performance stats"
-msgstr "Performance stats gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Audio"
-msgstr "Audio gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Master volume (%)"
-msgstr "Master gubvolume (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Voice volume (%)"
-msgstr "Voice gubvolume (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Party volume (%)"
-msgstr "Party gubvolume (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Controls"
-msgstr "Gubtrols"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Camera mode"
-msgstr "Gubcam mode"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Extra camera mode"
-msgstr "Extra gubcam mode"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Roblox saves this apart from the camera mode"
-msgstr "Roblox saves this apart from the gubcam mode"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Movement"
-msgstr "Movement gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Mouse lock"
-msgstr "Gubmouse lock"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Mouse lock switch adds a key that locks the pointer"
-msgstr "Gubmouse lock switch adds a key that locks the gubpointer"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Flip camera up and down"
-msgstr "Flip gubcam up and down"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Camera speed"
-msgstr "Gubcam speed"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "First person, horizontal"
-msgstr "First gubby, horizontal"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "First person, vertical"
-msgstr "First gubby, vertical"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person, horizontal"
-msgstr "Third gubby, horizontal"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person, vertical"
-msgstr "Third gubby, vertical"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad"
-msgstr "Gamepad gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad camera speed"
-msgstr "Gamepad gubcam speed"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Rumble (%)"
-msgstr "Rumble (%) gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Screen and chat"
-msgstr "Gubscreen and chat"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Chat"
-msgstr "Gubchat"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Player list"
-msgstr "Player list gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Player names"
-msgstr "Player names gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Badge pop-ups"
-msgstr "Badge pop-ups gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "People page layout"
-msgstr "Gubbies page layout"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Translate chat"
-msgstr "Translate gubchat"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Translate button in chat"
-msgstr "Translate button in gubchat"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "UI navigation key"
-msgstr "UI navigation key gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Skip tutorials"
-msgstr "Skip tutorials gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Accessibility"
-msgstr "Accessibility gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Font size"
-msgstr "Gubfont size"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "See-through panels (%)"
-msgstr "See-through panels (%) gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "0 is fully solid, 100 is Roblox's default"
-msgstr "0 is fully solid, 100 is Roblox's default, gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Less motion"
-msgstr "Less motion gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Screen reader"
-msgstr "Gubscreen reader"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "VR comfort"
-msgstr "VR comfort gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Comfort level"
-msgstr "Comfort gublevel"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Pick Custom to tune each option yourself"
-msgstr "Pick Custom to tune each option yourself gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Vignette"
-msgstr "Vignette gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Smooth rotation"
-msgstr "Smooth rotation gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person follow camera"
-msgstr "Third gubby follow camera"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: vignette"
-msgstr "Custom gubpreset: vignette"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: smooth rotation"
-msgstr "Custom gubpreset: smooth rotation"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: third person follow camera"
-msgstr "Custom gubpreset: third gubby follow gubcam"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Profiler overlay"
-msgstr "Profiler overlay gubby"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Profiler in the browser"
-msgstr "Profiler in the browser gub"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/rows.rs
 msgid "Other"
-msgstr "Other gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Renderer"
-msgstr "Renderer gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Which graphics card renders the game."
-msgstr "Which gubphics card renders the gubgame."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Vulkan frame pacing"
-msgstr "Vulkan frame pacing gubby"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Immediate gives the lowest delay without V-Sync."
-msgstr "Immediate gives the lowest delay without V-Sync, gubby."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "OpenGL frame pacing"
-msgstr "OpenGL frame pacing gubby"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "The same choice for the OpenGL renderer."
-msgstr "The same choice for the OpenGL renderer gub."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Graphics"
-msgstr "Gubphics"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "How frames get from Roblox to your screen."
-msgstr "How gubframes get from Roblox to your gubscreen."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "VR needs OpenGL. Turn off Play in VR to change this."
-msgstr "VR needs OpenGL. Turn off Gubplay in VR to change this."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Automatic uses OpenGL on the built-in AMD graphics that run faster with it, and Metal elsewhere."
-msgstr "Automatic uses OpenGL on the built-in AMD gubphics that run faster with it, and Metal elsewhere."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Title bar"
-msgstr "Title bar gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Mac-style puts Roblox's menus in the title bar."
-msgstr "Mac-style puts Roblox's menus in the title bar, gubby."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Roblox menus"
-msgstr "Roblox menus gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Roblox, Edit and Window. Shortcuts work even without them."
-msgstr "Roblox, Edit and Gubdow. Shortcuts work even without them."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Command key"
-msgstr "Command key gubby"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Acts as ⌘ inside Roblox."
-msgstr "Acts as ⌘ inside Roblox gub."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Edit with Ctrl"
-msgstr "Edit with Ctrl gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Copy, paste, cut, undo, redo and select all work as on Linux."
-msgstr "Copy, paste, cut, undo, redo and select all work as on Linux, gubby."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Plain Ctrl+click"
-msgstr "Plain Ctrl+click gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Stops Ctrl+click from turning into a right click."
-msgstr "Stops Ctrl+click from turning into a right click, gubby."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Keyboard, mouse &amp; window"
-msgstr "Keyboard, gubmouse &amp; window"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "How Roblox reacts to your keys, mouse and desktop."
-msgstr "How Roblox reacts to your keys, gubmouse and desktop."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Web pages in their own window"
-msgstr "Web gubpages in their own window"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Helps when pages inside Roblox freeze or stay empty. Needs XylarBlox's Rosemary."
-msgstr "Helps when gubpages inside Roblox freeze or stay empty. Needs XylarBlox's Rosemary, gubby."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Not part of this build of XylarBlox."
-msgstr "Not part of this build of XylarBlox gubby."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Composite web pages"
-msgstr "Composite web gubpages"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Helps when pages inside Roblox flicker or stay empty."
-msgstr "Helps when gubpages inside Roblox flicker or stay empty."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Refresh rate (Hz)"
-msgstr "Refresh rate (Hz) gubby"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Guest display rate. Automatic follows Player limits above 60 FPS. Studio, VR and lower limits use the monitor."
-msgstr "Guest display rate. Automatic follows Player limits above 60 FPS. Studio, VR and lower limits use the monitor, gubby."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Choose a runner file…"
-msgstr "Choose a gubrunner file…"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/studio.rs
 msgid "Runner"
-msgstr "Gubrunner"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Prefix"
-msgstr "Prefix gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "The Darwin filesystem Roblox runs in."
-msgstr "The Darwin filesystem Roblox runs in gubby."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Which Rosemary runs Roblox, and where."
-msgstr "Which Rosemary runs Roblox, and where gub."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Install"
-msgstr "Gubstall"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Repair"
-msgstr "Repair gubby"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Prefix status"
-msgstr "Prefix status gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "No Darwin base yet"
-msgstr "No Darwin base yet gubby"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Darwin base {version} is out and arrives at the next launch"
-msgstr "Darwin base {version} is out and arrives at the next gublaunch"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Darwin base ready"
-msgstr "Darwin base ready gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Rosemary is missing"
-msgstr "Rosemary is missing gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Roblox needs it to run on Linux."
-msgstr "Roblox needs it to run on Linux gubby."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Rosemary update"
-msgstr "Rosemary gubdate"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "{newer_version} arrives at the next launch, or right now if you like."
-msgstr "{newer_version} arrives at the next gublaunch, or right now if you like."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Pick a Rosemary runner"
-msgstr "Pick a Rosemary gubrunner"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Use this one"
-msgstr "Use this one gub"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "The newest build is fetched at your next launch."
-msgstr "The newest build is fetched at your next gublaunch."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Compiled on this computer, for its own processor."
-msgstr "Compiled on this gubputer, for its own processor."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Which Rosemary build starts Roblox."
-msgstr "Which Rosemary build gubstarts Roblox."
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Get out of the way"
-msgstr "Get out of the way gubby"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "The window closes when Roblox opens, and XylarBlox ends with the game"
-msgstr "The gubdow closes when Roblox gubopens, and XylarBlox ends with the gubgame"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Come back after the game"
-msgstr "Come back after the gubgame"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Close Roblox when I leave a game"
-msgstr "Close Roblox when I leave a gubgame"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Instead of going back to Roblox's home. Teleports don't count"
-msgstr "Instead of going back to Roblox's gubhome. Teleports don't count"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Playtime counter"
-msgstr "Playtime counter gub"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Your total time in Roblox, on the home page"
-msgstr "Your total time in Roblox, on the gubhome gubpage"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Tell me where the server is"
-msgstr "Tell me where the gubserver is"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "A notification with the server's city. ipinfo.io receives the server's address and sees yours too"
-msgstr "A notification with the server's city. ipinfo.io receives the server's gubdress and sees yours too"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "During the game"
-msgstr "During the gubgame"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "CPU core limit"
-msgstr "CPU core limit gubby"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Experimental. Takes the fastest cores first. 0 means no limit"
-msgstr "Experimental. Takes the fastest cores first. 0 means no limit, gubby"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Video memory (MB)"
-msgstr "Gubvideo memory (MB)"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "0 is automatic. A higher number can sharpen blurry textures on integrated graphics"
-msgstr "0 is automatic. A higher number can sharpen blurry textures on integrated gubphics"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Memory limit (MB)"
-msgstr "Gubmemory limit (MB)"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Closes Roblox before it fills your memory and freezes the PC. 0 means no limit"
-msgstr "Closes Roblox before it fills your gubmemory and freezes the PC. 0 means no limit"
+msgstr ""
 
 #: src/pages/settings/studio.rs
 msgid "Which Rosemary build starts Studio."
-msgstr "Which Rosemary build gubstarts Studio."
+msgstr ""
 
 #: src/pages/settings/studio.rs
 msgid "Only for Studio. All other settings count for both."
-msgstr "Only for Studio. All other gubtings count for both."
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Frees space by dropping downloaded assets. You stay signed in, and Roblox fetches what it needs again"
-msgstr "Frees space by dropping gubloaded assets. You stay signed in, and Roblox fetches what it needs again"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Collect"
-msgstr "Collect gub"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Diagnostics"
-msgstr "Diagnostics gub"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "One archive for bug reports, with settings, hardware and the latest log. Cookies and join tickets are left out"
-msgstr "One archive for bug reports, with gubtings, hardware and the latest gublog. Cookies and join tickets are left out"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Cached files"
-msgstr "Cached gubfiles"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "{megabytes} MB freed"
-msgstr "{megabytes} MB freed gub"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "About XylarBlox"
-msgstr "About XylarBlox gub"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Support"
-msgstr "Support gubby"
+msgstr ""
 
 #: src/pages/settings/updates.rs
 msgid "Look for updates"
-msgstr "Look for gubdates"
+msgstr ""
 
 #: src/pages/settings/updates.rs
 msgid "Version"
-msgstr "Gubversion"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Your video"
-msgstr "Your gubvideo"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Get the video"
-msgstr "Get the gubvideo"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "{theme} needs its video once ({size} MB)"
-msgstr "{theme} needs its gubvideo once ({size} MB)"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Waiting for the download. The theme starts by itself when it's done"
-msgstr "Waiting for the gubload. The gubtheme gubstarts by itself when it's done, gubby"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Opens its page on MoeWalls. Press Download there and XylarBlox does the rest"
-msgstr "Gubopens its gubpage on MoeWalls. Press Download there and XylarBlox does the rest"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Opens its page on MoeWalls. Download the video there, then pick the file here"
-msgstr "Gubopens its gubpage on MoeWalls. Download the gubvideo there, then pick the file here, gubby"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Sharpens and smooths the finished picture. It costs a few FPS. Scroll Lock turns it on and off while you play."
-msgstr "Sharpens and smooths the finished gubture. It costs a few FPS. Scroll Lock turns it on and off while you gubplay."
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Use vkBasalt"
-msgstr "Use vkBasalt gubby"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Sharpness (%)"
-msgstr "Sharpness (%) gubby"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Smooth jagged edges"
-msgstr "Smooth jagged edges gub"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "SMAA, before the sharpening"
-msgstr "SMAA, before the sharpening gub"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Shaders"
-msgstr "Shaders gubby"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Using your own effects from {file}"
-msgstr "Gubby! Using your own effects from {file}"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Works with the Metal renderer"
-msgstr "Works with the Metal renderer gub"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Install vkBasalt with your package manager first"
-msgstr "Gubstall vkBasalt with your package manager first"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Needs the Metal renderer, chosen under Graphics"
-msgstr "Needs the Metal renderer, chosen under Gubphics"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Play in VR"
-msgstr "Gubplay in VR"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Show the game in its window too"
-msgstr "Show the gubgame in its gubdow too"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Copies the headset's picture about 30 times a second. Turn it off for the smoothest VR"
-msgstr "Copies the headset's gubture about 30 times a second. Turn it off for the smoothest VR"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Headset refresh rate"
-msgstr "Gubheadset refresh rate"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "A lower rate your PC can hold feels smoother than a higher one it misses"
-msgstr "A lower rate your PC can hold feels smoother than a higher one it misses, gubby"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "OpenGL on Vulkan (zink)"
-msgstr "OpenGL on Vulkan (zink) gubby"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Runs Roblox's OpenGL renderer on Mesa's Vulkan driver"
-msgstr "Runs Roblox's OpenGL renderer on Mesa's Vulkan driver, gubby"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Plays Roblox on a headset through this computer's OpenXR runtime, like SteamVR, WiVRn or Monado. VR uses Roblox's OpenGL renderer."
-msgstr "Plays Roblox on a gubheadset through this computer's OpenXR runtime, like SteamVR, WiVRn or Monado. VR uses Roblox's OpenGL renderer."
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Render scale (%)"
-msgstr "Render scale (%) gubby"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Percent of the headset's recommended resolution. The setting that changes FPS the most"
-msgstr "Percent of the headset's recommended gubolution. The gubting that changes FPS the most"
+msgstr ""
 
 #: src/pages/settings/vr_access.rs
 msgid "Let XylarBlox reach your headset"
-msgstr "Let XylarBlox reach your gubheadset"
+msgstr ""
 
 #: src/pages/settings/vr_access.rs
 msgid "XylarBlox runs as a Flatpak, so it can't reach this computer's OpenXR runtime yet. Run this in a terminal to let it read where Monado or WiVRn is installed and talk to it, then restart XylarBlox:"
-msgstr "XylarBlox runs as a Flatpak, so it can't reach this computer's OpenXR runtime yet. Run this in a gubminal to let it read where Monado or WiVRn is gubstalled and talk to it, then restart XylarBlox:"
+msgstr ""
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Worth a look in Windows"
-msgstr "Worth a look in Windows gubby"
+msgstr ""
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Settings that can cost you FPS. XylarBlox shows them and leaves them to you."
-msgstr "Gubtings that can cost you FPS. XylarBlox shows them and leaves them to you, gubby."
+msgstr ""
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Nothing to improve here"
-msgstr "No gubs to improve here"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Graphics API"
-msgstr "Gubphics API"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Automatic suits most computers. If Roblox stutters, try Vulkan and compare"
-msgstr "Automatic suits most computers. If Roblox stutters, try Vulkan and compare, gubby"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "High performance while playing"
-msgstr "High performance while gubplaying"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Switches Windows to its High performance power plan and back afterwards. Uses more battery and makes more heat"
-msgstr "Switches Windows to its High performance power plan and back afterwards. Uses more battery and makes more heat, gubby"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Priority"
-msgstr "Priority gubby"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Helps when other programs are busy. High can make voice calls and recordings stutter"
-msgstr "Helps when other programs are busy. High can make voice calls and recordings stutter, gubby"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Slow down in the background"
-msgstr "Slow down in the background gub"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Roblox gives way to other programs while you're in another window"
-msgstr "Roblox gives way to other programs while you're in another gubdow"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Compress Roblox's files"
-msgstr "Compress Roblox's gubfiles"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Takes less space on the disk with the compression built into Windows. Turning it off undoes it"
-msgstr "Takes less space on the disk with the compression built into Windows. Turning it off undoes it, gubby"
+msgstr ""
 
 #: src/state/app_font.rs
 msgid "Wide"
-msgstr "Wide gub"
+msgstr ""
 
 #: src/state/fast_flags.rs
 msgid "That isn't a JSON object with flags."
-msgstr "That isn't a JSON object with gubflags."
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Linear (smooth)"
-msgstr "Linear (smooth) gub"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Nearest (blocky)"
-msgstr "Nearest (blocky) gub"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Pixel (clean edges)"
-msgstr "Pixel (clean edges) gub"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Integer (whole steps)"
-msgstr "Integer (whole steps) gub"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Stretch to fill"
-msgstr "Stretch to fill gub"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Full screen"
-msgstr "Full gubscreen"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Borderless"
-msgstr "Borderless gub"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Window"
-msgstr "Gubdow"
+msgstr ""
 
 #: src/state/gamescope_presets.rs
 msgid "Screen size"
-msgstr "Gubscreen size"
+msgstr ""
 
 #: src/state/gamescope_presets.rs
 msgid "No upscaling"
-msgstr "No upscaling gub"
+msgstr ""
 
 #: src/state/launch_mode.rs
 msgid "Go straight into Roblox"
-msgstr "Go straight into Roblox gubby"
+msgstr ""
 
 #: src/state/mods.rs
 msgid "Purple crosshair"
-msgstr "Purple crosshair gub"
+msgstr ""
 
 #: src/state/mods.rs
 msgid "Dot"
-msgstr "Dot gubby"
+msgstr ""
 
 #: src/state/mods.rs
 msgid "My own file or folder"
-msgstr "My own gubfile or folder"
+msgstr ""
 
 #: src/state/process_priority.rs
 msgid "Above normal"
-msgstr "Above normal gubby"
+msgstr ""
 
 #: src/state/process_priority.rs
 msgid "High"
-msgstr "High gubby"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Offline"
-msgstr "Offline gub"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Online"
-msgstr "Online gub"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "In Studio"
-msgstr "In Studio gub"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Playing"
-msgstr "Gubplaying"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Metal (via Vulkan)"
-msgstr "Metal (via Vulkan) gub"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Immediate (no V-Sync)"
-msgstr "Immediate (no V-Sync) gub"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "FIFO (V-Sync)"
-msgstr "FIFO (V-Sync) gub"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "FIFO relaxed (adaptive V-Sync)"
-msgstr "FIFO relaxed (adaptive V-Sync) gubby"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Adaptive V-Sync"
-msgstr "Adaptive V-Sync gubby"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Leave it to the headset"
-msgstr "Leave it to the gubheadset"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Mac-style"
-msgstr "Mac-style gub"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "System"
-msgstr "Gubsystem"
+msgstr ""
 
 #: src/state.rs
 msgid "Rosemary default"
-msgstr "Rosemary default gubby"
+msgstr ""
 
 #: src/state.rs
 msgid "Same as Player"
-msgstr "Same as Player gub"
+msgstr ""
 
 #: src/state.rs
 msgid "Your settings file was unreadable, so everything starts from the defaults."
-msgstr "Your gubtings gubfile was unreadable, so everything gubstarts from the defaults."
+msgstr ""
 
 #: src/state.rs
 msgid "These settings had unknown values and went back to their defaults: {names}."
-msgstr "These gubtings had unknown values and went back to their defaults: {names}, gubby."
+msgstr ""
 
 #: src/state.rs
 msgid "{what_happened} The old file is kept at {path}."
-msgstr "{what_happened} The old gubfile is kept at {path}."
+msgstr ""
 
 #: src/state.rs
 msgid "{path} couldn't be opened ({error}), so everything starts from the defaults."
-msgstr "{path} couldn't be opened ({error}), so everything gubstarts from the defaults."
+msgstr ""
 
 #: src/theme.rs
 msgid "Your own video"
-msgstr "Your own gubvideo"
+msgstr ""
 
 #: src/xylarblox.rs
 msgid "Servers"
-msgstr "Gubservers"
+msgstr ""
+
