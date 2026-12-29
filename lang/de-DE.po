@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: XylarBlox\n"
+"Project-Id-Version: xylarblox\n"
 "Report-Msgid-Bugs-To: https://github.com/XylarBloxHQ/XylarBlox/issues\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -13,6 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
+"PO-Revision-Date: 2026-12-29 02:46\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -20,33 +21,33 @@ msgstr "Deutsch"
 
 #: src/backend/account.rs
 msgid "Quit Roblox first. While it's open it would write the session back."
-msgstr "Beende zuerst Roblox. Solange es offen ist, würde es die Sitzung wieder zurückschreiben."
+msgstr "Beenden Sie Roblox zuerst, während es geöffnet ist, würde es die Sitzung zurückschreiben."
 
 #: src/backend/account.rs
 msgid "Signing out only works for the prefix XylarBlox manages."
-msgstr "Abmelden geht nur bei dem Präfix, das XylarBlox verwaltet."
+msgstr "Die Abmeldung funktioniert nur für den Prefix den XylarBlox Verwaltet."
 
 #: src/backend/accounts.rs
 msgid "Quit Roblox before you change accounts."
-msgstr "Beende Roblox, bevor du das Konto wechselst."
+msgstr "Schließen Sie Roblox bevor Sie Konten ändern."
 
 #: src/backend/accounts.rs
 msgid "Accounts only work with the prefix XylarBlox manages."
-msgstr "Konten funktionieren nur mit dem Präfix, das XylarBlox verwaltet."
+msgstr "Die Abmeldung funktioniert nur für den Prefix den XylarBlox Verwaltet."
 
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Quit Roblox before you clear its cache."
-msgstr "Beende Roblox, bevor du den Cache leerst."
+msgstr "Beenden Sie Roblox, bevor Sie den Cache löschen."
 
 #: src/backend/cache.rs
 msgid "Only the cache of the prefix XylarBlox manages can be cleared."
-msgstr "Nur der Cache des Präfixes, das XylarBlox verwaltet, kann geleert werden."
+msgstr "Nur der Cache des Präfixes den XylarBlox verwaltet kann geleert werden."
 
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Emptying the Roblox cache"
-msgstr "Roblox-Cache wird geleert"
+msgstr "Roblox Cache wird geleert"
 
 #: src/backend/desktop_entries.rs
 msgid "Shows the XylarBlox window"
@@ -54,243 +55,243 @@ msgstr "Zeigt das XylarBlox-Fenster"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox"
-msgstr "Geht direkt zu Roblox"
+msgstr "Gehe direkt in Roblox"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox Studio"
-msgstr "Geht direkt zu Roblox Studio"
+msgstr "Gehe direkt in Roblox Studio"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into this Roblox game"
-msgstr "Geht direkt in dieses Roblox-Spiel"
+msgstr "Geht direkt in dieses Roblox Spiel"
 
 #: src/backend/destination.rs
 msgid "Searching {region_label} for a server"
-msgstr "Suche in {region_label} nach einem Server"
+msgstr "Suche {region_label} nach einem Server"
 
 #: src/backend/diagnostics.rs
 msgid "Gathering diagnostics"
-msgstr "Diagnosedaten werden gesammelt"
+msgstr "Sammelt Diagnosen"
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
 msgid "Handle Roblox links"
-msgstr "Roblox-Links öffnen"
+msgstr ""
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
 msgid "Handle Roblox Studio links"
-msgstr "Roblox-Studio-Links öffnen"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Handle place files"
-msgstr "Place-Dateien öffnen"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "The Play button on roblox.com (roblox:// and roblox-player:)"
-msgstr "Der Spielen-Knopf auf roblox.com (roblox:// und roblox-player:)"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Edit in Studio and Studio sign-in (roblox-studio: and roblox-studio-auth:)"
-msgstr "„In Studio bearbeiten“ und die Studio-Anmeldung (roblox-studio: und roblox-studio-auth:)"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Double-clicking an .rbxl or .rbxlx file starts Roblox Studio"
-msgstr "Ein Doppelklick auf eine .rbxl- oder .rbxlx-Datei startet Roblox Studio"
+msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Sends Roblox links to XylarBlox"
-msgstr "Schickt Roblox-Links an XylarBlox"
+msgstr ""
 
 #: src/backend/installed_settings.rs
 msgid "Settings worker stopped unexpectedly"
-msgstr "Der Einstellungsdienst wurde unerwartet beendet"
+msgstr ""
 
 #: src/backend/macos.rs
 msgid "Invalid server identifier"
-msgstr "Ungültige Server-ID"
+msgstr ""
 
 #: src/backend/memory_limit.rs
 msgid "Roblox went over your memory limit, so XylarBlox closed it."
-msgstr "Roblox hat dein Speicherlimit überschritten, deshalb hat XylarBlox es geschlossen."
+msgstr ""
 
 #: src/backend/prefix.rs
 msgid "Refreshing the Darwin base to {newer_release}"
-msgstr "Darwin-Basis wird auf {newer_release} aktualisiert"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Fetching the {name} {version} update"
-msgstr "Update für {name} {version} wird geladen"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Fetching {name} {version}"
-msgstr "{name} {version} wird geladen"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Moving {name} up to {version}"
-msgstr "{name} wird auf {version} aktualisiert"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Setting up {name} {version}"
-msgstr "{name} {version} wird eingerichtet"
+msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Looking for a newer {app}"
-msgstr "Suche nach einer neueren Version von {app}"
+msgstr ""
 
 #: src/backend/roblox_watch.rs
 msgid "Roblox is listening"
-msgstr "Roblox hört zu"
+msgstr ""
 
 #: src/backend/roblox_watch.rs
 msgid "Your microphone is on"
-msgstr "Dein Mikrofon ist an"
+msgstr ""
 
 #: src/backend/server_location.rs
 msgid "You're in"
-msgstr "Du bist drin"
+msgstr ""
 
 #: src/backend/server_location.rs
 msgid "This server runs in {location}"
-msgstr "Dieser Server steht in {location}"
+msgstr ""
 
 #: src/backend/side_windows.rs
 #: src/backend.rs
 msgid "Your runner is missing. Pick a different one in Settings."
-msgstr "Dein Runner fehlt. Wähle in den Einstellungen einen anderen."
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "Preparing the other account"
-msgstr "Das andere Konto wird vorbereitet"
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "Roblox was closed in the meantime, so the other account wasn't opened."
-msgstr "Roblox wurde inzwischen geschlossen, deshalb wurde das andere Konto nicht geöffnet."
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "The other account's sign-in couldn't be unlocked. Unlock your keyring and try again."
-msgstr "Die Anmeldung des anderen Kontos konnte nicht entsperrt werden. Entsperre deinen Schlüsselbund und versuch es noch mal."
+msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "The window playing as {account} closed by itself."
-msgstr "Das Fenster, in dem {account} gespielt hat, wurde von selbst geschlossen."
+msgstr ""
 
 #: src/backend/studio_mcp.rs
 msgid "Install Roblox Studio in XylarBlox first."
-msgstr "Installiere zuerst Roblox Studio in XylarBlox."
+msgstr ""
 
 #: src/backend/updater/appimage.rs
 msgid "Fetching XylarBlox {version}"
-msgstr "XylarBlox {version} wird geladen"
+msgstr ""
 
 #: src/backend/updater/appimage.rs
 msgid "Verifying the download"
-msgstr "Download wird geprüft"
+msgstr ""
 
 #: src/backend/updater.rs
 msgid "Flatpak keeps this copy up to date"
-msgstr "Flatpak hält diese Kopie aktuell"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "Looking for updates…"
-msgstr "Suche nach Updates…"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "{version} is out"
-msgstr "{version} ist da"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "You have the newest version"
-msgstr "Du hast die neueste Version"
+msgstr ""
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "The update check failed"
-msgstr "Die Suche nach Updates ist fehlgeschlagen"
+msgstr ""
 
 #: src/backend/updater.rs
 msgid "Updating has to wait until Roblox is closed and XylarBlox is idle."
-msgstr "Das Update muss warten, bis Roblox geschlossen ist und XylarBlox nichts mehr tut."
+msgstr ""
 
 #: src/backend/updater.rs
 msgid "XylarBlox couldn't restart ({error}). Close it and open it again to see the change."
-msgstr "XylarBlox konnte nicht neu starten ({error}). Schließ es und öffne es wieder, um die Änderung zu sehen."
+msgstr ""
 
 #: src/backend/vpn_guard.rs
 msgid "Your VPN disconnected, so XylarBlox closed Roblox."
-msgstr "Deine VPN-Verbindung wurde getrennt, deshalb hat XylarBlox Roblox geschlossen."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "Choose an installed Rosemary to use VR."
-msgstr "Wähle eine installierte Rosemary, um VR zu nutzen."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "Uses {runtime}. Start it and connect the headset before playing."
-msgstr "Nutzt {runtime}. Starte es und verbinde das Headset, bevor du spielst."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "This build of XylarBlox has no VR library. It's built when clang and lld are installed."
-msgstr "Diese Version von XylarBlox enthält keine VR-Bibliothek. Sie wird mitgebaut, wenn clang und lld installiert sind."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "The selected Rosemary can't load VR into Roblox yet. Update it, or choose another one under Runtime."
-msgstr "Die gewählte Rosemary kann VR noch nicht in Roblox laden. Aktualisiere sie oder wähle unter Runtime eine andere."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "The OpenXR loader isn't installed (package openxr or libopenxr-loader1)."
-msgstr "Der OpenXR-Loader ist nicht installiert (Paket openxr oder libopenxr-loader1)."
+msgstr ""
 
 #: src/backend/vr.rs
 msgid "No VR runtime found. Install SteamVR, WiVRn or Monado."
-msgstr "Keine VR-Laufzeit gefunden. Installiere SteamVR, WiVRn oder Monado."
+msgstr ""
 
 #: src/backend/windows/handlers.rs
 msgid "The Play button on roblox.com then uses your mods and settings"
-msgstr "Der Spielen-Knopf auf roblox.com nutzt dann deine Mods und Einstellungen"
+msgstr ""
 
 #: src/backend/windows/handlers.rs
 msgid "Edit in Studio and Studio sign-in"
-msgstr "„In Studio bearbeiten“ und die Studio-Anmeldung"
+msgstr ""
 
 #: src/backend/windows.rs
 msgid "Preparing {app}"
-msgstr "{app} wird vorbereitet"
+msgstr ""
 
 #: src/backend/windows.rs
 #: src/backend.rs
 msgid "Putting mods in place"
-msgstr "Mods werden eingesetzt"
+msgstr ""
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Looking up the newest Rosemary"
-msgstr "Suche nach der neuesten Rosemary"
+msgstr ""
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Fetching Rosemary {version}"
-msgstr "Rosemary {version} wird geladen"
+msgstr ""
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Extracting Rosemary {version}"
-msgstr "Rosemary {version} wird entpackt"
+msgstr ""
 
 #: src/backend.rs
 msgid "Preparing the prefix"
-msgstr "Präfix wird vorbereitet"
+msgstr ""
 
 #: src/backend.rs
 msgid "Looking up the newest {app} release"
-msgstr "Suche nach der neuesten Version von {app}"
+msgstr ""
 
 #: src/backend.rs
 msgid "The Studio runner is missing. Pick a different one in Settings."
-msgstr "Der Studio-Runner fehlt. Wähle in den Einstellungen einen anderen."
+msgstr ""
 
 #: src/backend.rs
 msgid "That runner isn't on this computer yet. Install it first."
-msgstr "Dieser Runner ist noch nicht auf diesem Computer. Installiere ihn zuerst."
+msgstr ""
 
 #: src/components/cancel_button.rs
 #: src/pages/downloads/mod.rs
@@ -378,7 +379,8 @@ msgstr "Deine Spiele, Freunde und dein Avatar stammen von deinem Roblox-Konto. D
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "You're already signed in to Roblox on this computer. This menu needs that session to show your games, friends and avatar. It's only ever sent to roblox.com."
-msgstr "Du bist auf diesem Computer bereits bei Roblox angemeldet. Dieses Menü benötigt diese Sitzung, um deine Spiele, Freunde und deinen Avatar anzuzeigen.\nDiese Sitzung wird NUR an roblox.com gesendet."
+msgstr "Du bist auf diesem Computer bereits bei Roblox angemeldet. Dieses Menü benötigt diese Sitzung, um deine Spiele, Freunde und deinen Avatar anzuzeigen.\n"
+"Diese Sitzung wird NUR an roblox.com gesendet."
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in again"
@@ -391,19 +393,19 @@ msgstr "Bei Roblox anmelden"
 #: src/components/custom_ui/sign_in_prompt.rs
 #: src/pages/roblox_menu/home.rs
 msgid "Continue"
-msgstr "Weiter"
+msgstr "weitermachen"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Asking Roblox…"
-msgstr "Roblox wird gefragt…"
+msgstr "Roblox wird angefragt..."
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Try again"
-msgstr "Noch mal versuchen"
+msgstr "Versuchen Sie es erneut"
 
 #: src/components/error_dialog.rs
 msgid "That didn't work"
-msgstr "Das hat nicht funktioniert."
+msgstr "Das hat nicht funktioniert. "
 
 #: src/components/error_dialog.rs
 msgid "{app} didn't open"
@@ -415,7 +417,7 @@ msgstr "Protokolle anzeigen"
 
 #: src/components/file_row.rs
 msgid "None selected"
-msgstr "Keine ausgewählt"
+msgstr "Keine ausgewählt "
 
 #: src/components/file_row.rs
 #: src/pages/settings/support.rs
@@ -424,15 +426,15 @@ msgstr "Leeren"
 
 #: src/components/file_row.rs
 msgid "Pick a file"
-msgstr "Datei auswählen"
+msgstr "Wählen Sie eine Datei aus."
 
 #: src/components/file_row.rs
 msgid "Pick a folder"
-msgstr "Ordner auswählen"
+msgstr "Wählen Sie ein Ordner aus."
 
 #: src/components/ignored_flag_icon.rs
 msgid "Not on Roblox's allowlist, so it does nothing"
-msgstr "Steht nicht auf der Zulassungsliste von Roblox, also bewirkt es nichts."
+msgstr "Steht nicht auf der Zulassungsliste von Roblox, also bewirkt es nichts. "
 
 #: src/components/launch_window.rs
 msgid "Starting {app}"
@@ -440,19 +442,19 @@ msgstr "{app} startet"
 
 #: src/components/logs_dialog.rs
 msgid "Nothing Here Yet"
-msgstr "Hier ist noch nichts."
+msgstr "Hier ist noch nichts. "
 
 #: src/components/logs_dialog.rs
 msgid "Start Roblox and its output appears here."
-msgstr "Starte Roblox und seine Ausgabe erscheint hier."
+msgstr "Starte Roblox und seine Ausgabe erscheint hier. "
 
 #: src/components/logs_dialog.rs
 msgid "Copy everything, without cookies and join tickets"
-msgstr "Alles kopieren, ohne Cookies und Beitrittstickets"
+msgstr "Alles kopieren, ohne Cookies und tritt die Tickets bei"
 
 #: src/components/logs_dialog.rs
 msgid "Logs copied"
-msgstr "Protokolle kopiert"
+msgstr "Protokolle kopiert "
 
 #: src/components/logs_dialog.rs
 msgid "Find in the logs"
@@ -460,7 +462,7 @@ msgstr "In den Protokollen suchen"
 
 #: src/components/logs_dialog.rs
 msgid "Find (Ctrl+F)"
-msgstr "Suche (Strg+F)"
+msgstr "Suche (Strg+F) "
 
 #: src/components/logs_dialog.rs
 #: src/pages/home/logs_button.rs
@@ -477,7 +479,7 @@ msgstr "Eine Website oder eine andere App möchte {destination} öffnen. Fahre n
 
 #: src/components/open_link_dialog.rs
 msgid "Ignore"
-msgstr "Ignorieren"
+msgstr "Ignorieren "
 
 #: src/components/open_link_dialog.rs
 #: src/pages/settings/account.rs
@@ -515,7 +517,7 @@ msgstr "Spielen"
 
 #: src/components/play_action.rs
 msgid "Opening…"
-msgstr "Wird geöffnet…"
+msgstr "Wird geöffnet..."
 
 #: src/components/play_action.rs
 msgid "Stop"
@@ -523,11 +525,11 @@ msgstr "Beenden"
 
 #: src/components/play_action.rs
 msgid "Stopping…"
-msgstr "Wird beendet…"
+msgstr "Wird beendet..."
 
 #: src/components/roblox_status.rs
 msgid "{app} is running"
-msgstr "{app} läuft"
+msgstr "{App} wird ausgeführt"
 
 #: src/components/roblox_status.rs
 msgid "Open the installed {app} application"
@@ -539,7 +541,7 @@ msgstr "Wird gestartet"
 
 #: src/components/roblox_status.rs
 msgid "Opening {app}…"
-msgstr "{app} wird geöffnet…"
+msgstr "{App} wird geöffnet..."
 
 #: src/components/roblox_status.rs
 msgid "Playing {game}"
@@ -551,7 +553,7 @@ msgstr "Spielt gerade ein Spiel"
 
 #: src/components/roblox_status.rs
 msgid "{app} isn't on this computer yet"
-msgstr "{app} ist noch nicht auf diesem Computer"
+msgstr "{App} ist auf diesem Computer noch nicht "
 
 #: src/components/settings_search.rs
 msgid "Find a setting"
@@ -571,7 +573,7 @@ msgstr "Expertenoptionen werden hier erst angezeigt, wenn sie unter „Allgemein
 
 #: src/components/switch_roblox_dialog.rs
 msgid "{running} is already open"
-msgstr "{running} ist schon offen"
+msgstr "{Running} ist bereits geöffnet."
 
 #: src/components/switch_roblox_dialog.rs
 msgid "XylarBlox can close it and open {destination} instead. Whatever you haven't saved is lost."
@@ -593,7 +595,7 @@ msgstr "Zuletzt gespielte Spiele"
 #: src/components/tray/windows.rs
 #: src/state/launch_mode.rs
 msgid "Show the launcher"
-msgstr "Launcher zeigen"
+msgstr "Der Launcher anzeigen"
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
@@ -611,23 +613,23 @@ msgstr "Beenden"
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/updates.rs
 msgid "Update"
-msgstr "Aktualisieren"
+msgstr " Aktualisieren"
 
 #: src/components/update_banner.rs
 msgid "XylarBlox {version} is out"
-msgstr "XylarBlox {version} ist da"
+msgstr "Xylarblox {version} ist erschienen"
 
 #: src/components/video_backdrop.rs
 msgid "This video is no longer there. Pick another one."
-msgstr "Dieses Video gibt es nicht mehr. Wähle ein anderes."
+msgstr ""
 
 #: src/components/video_backdrop.rs
 msgid "Your system's GTK can't play videos. The AppImage of XylarBlox can."
-msgstr "GTK auf deinem System kann keine Videos abspielen. Das AppImage von XylarBlox kann es."
+msgstr ""
 
 #: src/components/video_backdrop.rs
 msgid "This video can't be played here. Try an MP4 or WebM, or install GStreamer's video plugins (gst-plugins-good and gst-libav)."
-msgstr "Dieses Video lässt sich hier nicht abspielen. Nimm ein MP4 oder WebM, oder installiere die Video-Plugins von GStreamer (gst-plugins-good und gst-libav)."
+msgstr ""
 
 #: src/components/window_controls.rs
 #: src/pages/roblox_menu/mod.rs
@@ -644,838 +646,840 @@ msgstr "Systemsprache"
 
 #: src/pages/downloads/mod.rs
 msgid "Download"
-msgstr "Herunterladen"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Writing to disk"
-msgstr "Wird auf die Festplatte geschrieben"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Download speed"
-msgstr "Downloadtempo"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Storage"
-msgstr "Speicherplatz"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Nothing is downloading"
-msgstr "Gerade wird nichts geladen"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 #: src/xylarblox.rs
 msgid "Downloads"
-msgstr "Downloads"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Downloading  {percent}%  {time}"
-msgstr "Wird geladen  {percent}%  {time}"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Downloaded {done} of {size}"
-msgstr "{done} von {size} geladen"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "Written {size}"
-msgstr "{size} geschrieben"
+msgstr ""
 
 #: src/pages/downloads/mod.rs
 msgid "{free} free of {size}"
-msgstr "{free} von {size} frei"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Search a game or paste a link"
-msgstr "Spiel suchen oder Link einfügen"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 #: src/pages/roblox_menu/games.rs
 msgid "No games found."
-msgstr "Keine Spiele gefunden."
+msgstr ""
 
 #: src/pages/home/join_box.rs
 #: src/pages/roblox_menu/games.rs
 msgid "{players} playing"
-msgstr "{players} spielen gerade"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Roblox didn't answer. Check your connection."
-msgstr "Roblox hat nicht geantwortet. Prüf deine Verbindung."
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Jump back in"
-msgstr "Weiterspielen"
+msgstr ""
 
 #: src/pages/home/join_box.rs
 msgid "Roblox can't open this link."
-msgstr "Roblox kann diesen Link nicht öffnen."
+msgstr ""
 
 #: src/pages/home/playtime_label.rs
 msgid "{time} in game"
-msgstr "{time} im Spiel"
+msgstr "{Time} im Spiel"
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Played for {time}"
-msgstr "{time} gespielt"
+msgstr "{Time} lang gespielt"
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Games you play show up here."
-msgstr "Die Spiele, die du spielst, werden hier angezeigt."
+msgstr "Die Spiele, die du spielst, werden hier angezeigt. "
 
 #: src/pages/roblox_menu/activity.rs
 #: src/state/server_history.rs
 msgid "Place {number}"
-msgstr "Place {number}"
+msgstr "Platz {number}"
 
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
 msgid "Location unknown"
-msgstr "Ort unbekannt"
+msgstr "Ort unbekannt "
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Same server"
-msgstr "Derselbe Server"
+msgstr "Derselbe Server "
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Going back to that server…"
-msgstr "Zurück zu diesem Server…"
+msgstr ""
 
 #: src/pages/roblox_menu/avatar.rs
 msgid "Open Roblox's own editor"
-msgstr "Roblox' eigenen Editor öffnen"
+msgstr ""
 
 #: src/pages/roblox_menu/avatar.rs
 msgid "You don't have anything here yet."
-msgstr "Du hast hier noch nichts."
+msgstr ""
 
 #: src/pages/roblox_menu/captures.rs
 msgid "No captures yet. In a game, take one with Roblox's own capture button and it shows up here."
-msgstr "Noch keine Aufnahmen. Mach im Spiel eine mit dem Aufnahmeknopf von Roblox, dann erscheint sie hier."
+msgstr ""
 
 #: src/pages/roblox_menu/captures.rs
 msgid "Open this capture"
-msgstr "Diese Aufnahme öffnen"
+msgstr ""
 
 #: src/pages/roblox_menu/captures.rs
 msgid "The capture couldn't be opened: {error}"
-msgstr "Die Aufnahme konnte nicht geöffnet werden: {error}"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 #: src/pages/roblox_menu/mod.rs
 msgid "Friends"
-msgstr "Freunde"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Requests"
-msgstr "Anfragen"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Find people"
-msgstr "Leute finden"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Search by username"
-msgstr "Nach Benutzernamen suchen"
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "No friends yet."
-msgstr "Noch keine Freunde."
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "No friend requests waiting."
-msgstr "Keine offenen Freundschaftsanfragen."
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Type at least three letters of a username."
-msgstr "Gib mindestens drei Buchstaben eines Benutzernamens ein."
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Nobody found."
-msgstr "Niemand gefunden."
+msgstr ""
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Decline"
-msgstr "Ablehnen"
+msgstr ""
 
 #: src/pages/roblox_menu/games.rs
 msgid "Search games"
-msgstr "Spiele suchen"
+msgstr ""
 
 #: src/pages/roblox_menu/games.rs
 msgid "Starting the game…"
-msgstr "Das Spiel startet…"
+msgstr ""
 
 #: src/pages/roblox_menu/home.rs
 msgid "Friends online ({count})"
-msgstr "Freunde online ({count})"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Search the Marketplace"
-msgstr "Marktplatz durchsuchen"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Nothing found."
-msgstr "Nichts gefunden."
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
-msgid "{item}\nOpens on roblox.com, where you can buy it"
-msgstr "{item}\nÖffnet sich auf roblox.com, wo du es kaufen kannst"
+msgid "{item}\n"
+"Opens on roblox.com, where you can buy it"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Free"
-msgstr "Kostenlos"
+msgstr ""
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Not for sale"
-msgstr "Nicht zu kaufen"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 #: src/xylarblox.rs
 msgid "Home"
-msgstr "Start"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Games"
-msgstr "Spiele"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Marketplace"
-msgstr "Marktplatz"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Avatar"
-msgstr "Avatar"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Activity"
-msgstr "Aktivität"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Captures"
-msgstr "Aufnahmen"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Maximize"
-msgstr "Maximieren"
+msgstr ""
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Change the card size"
-msgstr "Kartengröße ändern"
+msgstr ""
 
 #: src/pages/roblox_menu/settings.rs
 msgid "XylarBlox settings"
-msgstr "XylarBlox-Einstellungen"
+msgstr ""
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Show or hide the names"
-msgstr "Namen ein- oder ausblenden"
+msgstr ""
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Your Robux"
-msgstr "Deine Robux"
+msgstr ""
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Friends online"
-msgstr "Freunde online"
+msgstr ""
 
 #: src/pages/roblox_menu/sign_in.rs
 msgid "Sign in first"
-msgstr "Melde dich zuerst an"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "More"
-msgstr "Mehr"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Unpin"
-msgstr "Lösen"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Pin to the top"
-msgstr "Oben anheften"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Copy link"
-msgstr "Link kopieren"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Add to the desktop"
-msgstr "Zum Schreibtisch hinzufügen"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Forget this game"
-msgstr "Dieses Spiel vergessen"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Remove from app menu"
-msgstr "Aus dem App-Menü entfernen"
+msgstr ""
 
 #: src/pages/servers/game_menu.rs
 msgid "Add to app menu"
-msgstr "Zum App-Menü hinzufügen"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Recent servers"
-msgstr "Letzte Server"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Go back to a server you've played on. If it's gone, Roblox puts you in another one."
-msgstr "Kehre zu einem Server zurück, auf dem du gespielt hast. Gibt es ihn nicht mehr, bringt Roblox dich auf einen anderen."
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Forget all"
-msgstr "Alle vergessen"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Pinned games stay, without their servers"
-msgstr "Angeheftete Spiele bleiben, aber ohne ihre Server"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "{time} played"
-msgstr "{time} gespielt"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Nothing here yet"
-msgstr "Noch nichts hier"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Servers appear once you join a game."
-msgstr "Server erscheinen, sobald du einem Spiel beitrittst."
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Pinned"
-msgstr "Angeheftet"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Back to the last server you were in"
-msgstr "Zurück zum letzten Server, auf dem du warst"
+msgstr ""
 
 #: src/pages/servers/history_group.rs
 msgid "Rejoin"
-msgstr "Wieder beitreten"
+msgstr ""
 
 #: src/pages/servers/join_by_link_row.rs
 msgid "Paste a game ID, game link or private server link"
-msgstr "Füge eine Spiel-ID, einen Spiellink oder einen Link zu einem privaten Server ein"
+msgstr ""
 
 #: src/pages/servers/mod.rs
 msgid "Joining"
-msgstr "Beitritt läuft"
+msgstr ""
 
 #: src/pages/servers/mod.rs
 msgid "Games you start here look for a server in your region through RoValra (apis.rovalra.com). It learns which game and region you want, never your account."
-msgstr "Spiele, die du hier startest, suchen über RoValra (apis.rovalra.com) einen Server in deiner Region. RoValra erfährt, welches Spiel und welche Region du willst, aber nie dein Konto."
+msgstr ""
 
 #: src/pages/servers/mod.rs
 msgid "Not available at the moment"
-msgstr "Gerade nicht verfügbar"
+msgstr ""
 
 #: src/pages/servers/region_row.rs
 msgid "Any"
-msgstr "Egal"
+msgstr ""
 
 #: src/pages/servers/region_row.rs
 msgid "Server region"
-msgstr "Serverregion"
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "{minutes} min ago"
-msgstr "vor {minutes} Min."
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "{hours} h ago"
-msgstr "vor {hours} Std."
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "1 day ago"
-msgstr "vor 1 Tag"
+msgstr ""
 
 #: src/pages/servers/time_since.rs
 msgid "{days} days ago"
-msgstr "vor {days} Tagen"
+msgstr ""
 
 #: src/pages/settings/about.rs
 msgid "A launcher for Roblox Player and Studio, with mods, FastFlags and server history."
-msgstr "Ein Launcher für Roblox Player und Studio, mit Mods, FastFlags und Serververlauf."
+msgstr ""
 
 #: src/pages/settings/about.rs
 msgid "Roblox Player and Studio for Linux, powered by the macOS client and Rosemary."
-msgstr "Roblox Player und Studio für Linux, mit dem macOS-Client und Rosemary."
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Sign out"
-msgstr "Abmelden"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Roblox account"
-msgstr "Roblox-Konto"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Account"
-msgstr "Konto"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Play side by side"
-msgstr "Nebeneinander spielen"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Start Roblox, then open your other accounts in windows of their own"
-msgstr "Starte Roblox und öffne dann deine anderen Konten in eigenen Fenstern"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Play as"
-msgstr "Spielen als"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Each account keeps its own sign-in"
-msgstr "Jedes Konto behält seine eigene Anmeldung"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Add another account, with a name only you see"
-msgstr "Weiteres Konto hinzufügen, mit einem Namen, den nur du siehst"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Remove {account}"
-msgstr "{account} entfernen"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Remove {account}?"
-msgstr "{account} entfernen?"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Its saved session is erased from this computer. The Roblox account itself stays."
-msgstr "Die gespeicherte Sitzung wird von diesem Computer gelöscht. Das Roblox-Konto selbst bleibt."
+msgstr ""
 
 #: src/pages/settings/account.rs
 #: src/pages/settings/integration.rs
 msgid "Remove"
-msgstr "Entfernen"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "You're signed in. The session never leaves this computer"
-msgstr "Du bist angemeldet. Die Sitzung verlässt diesen Computer nie"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Signed out"
-msgstr "Abgemeldet"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "Leave your Roblox account?"
-msgstr "Von deinem Roblox-Konto abmelden?"
+msgstr ""
 
 #: src/pages/settings/account.rs
 msgid "The saved session is erased, so Roblox asks you to sign in next time."
-msgstr "Die gespeicherte Sitzung wird gelöscht, deshalb musst du dich beim nächsten Mal wieder bei Roblox anmelden."
+msgstr ""
 
 #: src/pages/settings/advanced.rs
-msgid "⚠️ Expert options\nA wrong value here can stop Roblox or XylarBlox from working."
-msgstr "⚠️ Expertenoptionen\nEin falscher Wert kann Roblox oder XylarBlox lahmlegen."
+msgid "⚠️ Expert options\n"
+"A wrong value here can stop Roblox or XylarBlox from working."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Lets an AI tool see and change the place you have open in Studio. In Studio, open the Assistant, then its settings, and turn on Studio as an MCP server. Only connect tools you trust."
-msgstr "Damit kann ein KI-Tool den Place sehen und ändern, den du in Studio offen hast. Öffne in Studio den Assistant, dann seine Einstellungen, und schalte Studio als MCP-Server ein. Verbinde nur Tools, denen du vertraust."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "AI tools (MCP)"
-msgstr "KI-Tools (MCP)"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Install Roblox Studio first."
-msgstr "Installiere zuerst Roblox Studio."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 #: src/pages/settings/controller_access.rs
 msgid "This needs a newer Rosemary. Update it, then come back here."
-msgstr "Dafür brauchst du eine neuere Rosemary. Aktualisiere sie und komm dann zurück."
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Not found on this computer"
-msgstr "Auf diesem Computer nicht gefunden"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Not connected to Studio"
-msgstr "Nicht mit Studio verbunden"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Connected to Studio"
-msgstr "Mit Studio verbunden"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Disconnect"
-msgstr "Trennen"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Connect"
-msgstr "Verbinden"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Other tools"
-msgstr "Andere Tools"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Cursor, Gemini CLI, Windsurf and others that read MCP settings"
-msgstr "Cursor, Gemini CLI, Windsurf und andere, die MCP-Einstellungen lesen"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Show settings"
-msgstr "Einstellungen zeigen"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Settings for your AI tool"
-msgstr "Einstellungen für dein KI-Tool"
+msgstr ""
 
 #: src/pages/settings/ai_tools.rs
 msgid "Paste this into the tool's MCP settings, then restart it with Studio open:"
-msgstr "Füge das in die MCP-Einstellungen des Tools ein und starte es neu, während Studio offen ist:"
+msgstr ""
 
 #: src/pages/settings/bound_rows.rs
 msgid "None"
-msgstr "Keine"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Instructions"
-msgstr "Anleitung"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Using Butter?"
-msgstr "Nutzt du Butter?"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Flatpak keeps Butter's runners hidden until you grant access."
-msgstr "Flatpak versteckt Butters Runner, bis du den Zugriff erlaubst."
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Grant access to Butter's runners"
-msgstr "Zugriff auf Butters Runner erlauben"
+msgstr ""
 
 #: src/pages/settings/butter_access.rs
 msgid "Paste this into a terminal, then reopen XylarBlox to see Butter's runners:"
-msgstr "Füge das in ein Terminal ein und öffne XylarBlox dann neu, um Butters Runner zu sehen:"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Connected controllers"
-msgstr "Verbundene Controller"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "None right now. Plug one in or pair it before you start Roblox."
-msgstr "Gerade keine. Schließ einen an oder kopple ihn, bevor du Roblox startest."
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Stick deadzone (%)"
-msgstr "Totzone der Sticks (%)"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Raise it if your character walks by itself. 0 is off"
-msgstr "Erhöhe sie, wenn deine Figur von allein läuft. 0 ist aus"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Controllers"
-msgstr "Controller"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Flatpak hides controllers until you grant access."
-msgstr "Flatpak versteckt Controller, bis du den Zugriff erlaubst."
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Grant access to controllers"
-msgstr "Zugriff auf Controller erlauben"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Paste this into a terminal, then reopen XylarBlox to play with a controller:"
-msgstr "Füge das in ein Terminal ein und öffne XylarBlox dann neu, um mit einem Controller zu spielen:"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Revoke access to controllers"
-msgstr "Zugriff auf Controller entziehen"
+msgstr ""
 
 #: src/pages/settings/controller_access.rs
 msgid "Paste this into a terminal to hide your devices again, then reopen XylarBlox:"
-msgstr "Füge das in ein Terminal ein, um deine Geräte wieder zu verstecken, und öffne XylarBlox dann neu:"
+msgstr ""
 
 #: src/pages/settings/custom_flags/flag_rows.rs
 msgid "Delete flag"
-msgstr "Flag löschen"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Type any flag as NAME=value. Flags outside the allowlist do nothing."
-msgstr "Gib ein Flag als NAME=Wert ein. Flags, die nicht auf der Liste erlaubter Flags stehen, tun nichts."
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Type Studio flags as NAME=value."
-msgstr "Gib Studio-Flags als NAME=Wert ein."
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "New flag"
-msgstr "Neues Flag"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Load flags from JSON"
-msgstr "Flags aus JSON laden"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Import"
-msgstr "Importieren"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Share flags as JSON"
-msgstr "Flags als JSON teilen"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Export"
-msgstr "Exportieren"
+msgstr ""
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Your own flags"
-msgstr "Deine eigenen Flags"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Load FastFlags"
-msgstr "FastFlags laden"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Paste a list such as {\"FlagName\": value}. It's merged with the flags you have."
-msgstr "Füge eine Liste wie {\"FlagName\": value} ein. Sie wird mit deinen Flags zusammengeführt."
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Those flags couldn't be loaded: {error}"
-msgstr "Diese Flags konnten nicht geladen werden: {error}"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Share FastFlags"
-msgstr "FastFlags teilen"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Copy the list, or keep it as a file."
-msgstr "Kopiere die Liste oder behalte sie als Datei."
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Save as…"
-msgstr "Speichern unter…"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Save FastFlags"
-msgstr "FastFlags speichern"
+msgstr ""
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Saving to {file} failed: {error}"
-msgstr "Speichern in {file} ist fehlgeschlagen: {error}"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 #: src/pages/settings/macos.rs
 msgid "General"
-msgstr "Allgemein"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Privacy"
-msgstr "Privatsphäre"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Mods"
-msgstr "Mods"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Integration"
-msgstr "Integration"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Experimental Features"
-msgstr "Experimentelle Funktionen"
+msgstr ""
 
 #: src/pages/settings/desktop.rs
 msgid "Advanced"
-msgstr "Erweitert"
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "No Discord app is open, so the command covers all supported ones. Open yours and try again to cover just that one."
-msgstr "Keine Discord-App ist offen, deshalb gilt der Befehl für alle unterstützten. Öffne deine und versuch es noch mal, damit er nur für sie gilt."
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "{app} is open, but Flatpak blocks the connection."
-msgstr "{app} ist offen, aber Flatpak blockiert die Verbindung."
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid " and "
-msgstr " und "
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "Grant access to Discord"
-msgstr "Zugriff auf Discord erlauben"
+msgstr ""
 
 #: src/pages/settings/discord_access.rs
 msgid "{found} Paste this into a terminal, then reopen XylarBlox:"
-msgstr "{found} Füge das in ein Terminal ein und öffne XylarBlox dann neu:"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Show XylarBlox on Discord"
-msgstr "XylarBlox auf Discord zeigen"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Off unless you turn it on. Needs the Discord app, not the website"
-msgstr "Aus, bis du es einschaltest. Braucht die Discord-App, nicht die Website"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Game you're playing"
-msgstr "Spiel, das du spielst"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Its name, creator and picture. Off shows only \"Playing Roblox\""
-msgstr "Name, Entwickler und Bild. Aus zeigt nur „Playing Roblox“"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Hours played"
-msgstr "Spielzeit"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Your total time in Roblox through XylarBlox"
-msgstr "Deine gesamte Zeit in Roblox über XylarBlox"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "Link to the game"
-msgstr "Link zum Spiel"
+msgstr ""
 
 #: src/pages/settings/discord_status.rs
 msgid "A button that opens the game's page on Roblox"
-msgstr "Ein Knopf, der die Seite des Spiels auf Roblox öffnet"
+msgstr ""
 
 #: src/pages/settings/displays.rs
 msgid "Displays"
-msgstr "Bildschirme"
+msgstr ""
 
 #: src/pages/settings/displays.rs
 msgid "Display"
-msgstr "Bildschirm"
+msgstr ""
 
 #: src/pages/settings/displays.rs
 msgid "Refresh rate unavailable"
-msgstr "Bildwiederholrate nicht verfügbar"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "New variable"
-msgstr "Neue Variable"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Environment variables"
-msgstr "Umgebungsvariablen"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Handed to Rosemary at launch. Type them as NAME=value."
-msgstr "Werden beim Start an Rosemary übergeben. Gib sie als NAME=Wert ein."
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Use this variable"
-msgstr "Diese Variable nutzen"
+msgstr ""
 
 #: src/pages/settings/environment_variables.rs
 msgid "Delete variable"
-msgstr "Variable löschen"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Play opens a light menu made by XylarBlox instead of Roblox's own home. Roblox only starts when you pick a game. Nothing inside Roblox is changed."
-msgstr "Spielen öffnet ein schlankes Menü von XylarBlox statt der Startseite von Roblox. Roblox startet erst, wenn du ein Spiel wählst. In Roblox selbst wird nichts verändert."
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Restoring makes Play open Roblox again. Resetting also forgets every choice you made in the menu."
-msgstr "Nach dem Wiederherstellen öffnet Spielen wieder Roblox. Beim Zurücksetzen wird auch alles vergessen, was du im Menü eingestellt hast."
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Custom Roblox UI (BETA)"
-msgstr "Eigene Roblox-Oberfläche (BETA)"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Enable Custom UI"
-msgstr "Eigene Oberfläche einschalten"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Asks you to sign in to Roblox before it opens"
-msgstr "Bittet dich, dich bei Roblox anzumelden, bevor es sich öffnet"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Use my Roblox sign-in"
-msgstr "Meine Roblox-Anmeldung nutzen"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "The menu can't open without it. It's the session Roblox saved here, and it's only sent to roblox.com"
-msgstr "Ohne sie lässt sich das Menü nicht öffnen. Es ist die Sitzung, die Roblox hier gespeichert hat, und sie geht nur an roblox.com"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Restore Original UI"
-msgstr "Originaloberfläche wiederherstellen"
+msgstr ""
 
 #: src/pages/settings/experimental.rs
 msgid "Reset Configuration"
-msgstr "Konfiguration zurücksetzen"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Geometry"
-msgstr "Geometrie"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance"
-msgstr "Entfernung für Modelldetails"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 1 to 2"
-msgstr "Entfernung für Modelldetails, Stufe 1 zu 2"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 2 to 3"
-msgstr "Entfernung für Modelldetails, Stufe 2 zu 3"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 3 to 4"
-msgstr "Entfernung für Modelldetails, Stufe 3 zu 4"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Rendering"
-msgstr "Darstellung"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Let Roblox handle Alt+Enter"
-msgstr "Roblox Alt+Enter überlassen"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Use the texture quality below"
-msgstr "Die Texturqualität unten nutzen"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Texture level"
-msgstr "Texturstufe"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "MSAA samples"
-msgstr "MSAA-Samples"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Ignore DPI scaling"
-msgstr "DPI-Skalierung ignorieren"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Plain gray sky"
-msgstr "Schlichter grauer Himmel"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Freeze voxel lighting"
-msgstr "Voxel-Beleuchtung einfrieren"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Fixed graphics level"
-msgstr "Feste Grafikstufe"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass distance, maximum"
-msgstr "Grasentfernung, Maximum"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass distance, minimum"
-msgstr "Grasentfernung, Minimum"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "User interface"
-msgstr "Benutzeroberfläche"
+msgstr ""
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass sway with reduced motion"
-msgstr "Grasbewegung bei weniger Bewegung"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 #: src/pages/settings/roblox_settings/choices.rs
@@ -1483,599 +1487,600 @@ msgstr "Grasbewegung bei weniger Bewegung"
 #: src/state/mods.rs
 #: src/state/rosemary_options.rs
 msgid "Default"
-msgstr "Standard"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "On"
-msgstr "An"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "Off"
-msgstr "Aus"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "See the allowlist"
-msgstr "Liste erlaubter Flags ansehen"
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "Tweaks written to ClientAppSettings.json at every launch. Roblox accepts only the flags on its allowlist."
-msgstr "Anpassungen, die bei jedem Start in ClientAppSettings.json geschrieben werden. Roblox nimmt nur Flags von seiner eigenen Liste an."
+msgstr ""
 
 #: src/pages/settings/fast_flags.rs
 msgid "Use a whole number. Blank means default"
-msgstr "Nimm eine ganze Zahl. Leer heißt Standard"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Install GameMode first"
-msgstr "Installiere zuerst GameMode"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Asks the system for full speed while you play. Needs the gamemode package from your system"
-msgstr "Bittet das System beim Spielen um volle Leistung. Braucht das Paket gamemode aus deinem System"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Paste this into a terminal, restart the computer, then turn GameMode on here:"
-msgstr "Füge das in ein Terminal ein, starte den Computer neu und schalte GameMode dann hier ein:"
+msgstr ""
 
 #: src/pages/settings/game_mode.rs
 msgid "Install the gamemode package from your system's software source, then turn GameMode on here."
-msgstr "Installiere das Paket gamemode aus der Softwarequelle deines Systems und schalte GameMode dann hier ein."
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Runs Roblox in its own small display that you control. Not used for Studio or VR"
-msgstr "Lässt Roblox in einem eigenen kleinen Bildschirm laufen, den du steuerst. Gilt nicht für Studio oder VR"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Needs the gamescope package, which isn't installed"
-msgstr "Braucht das Paket gamescope, das nicht installiert ist"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Extra Gamescope options"
-msgstr "Weitere Gamescope-Optionen"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "My screen"
-msgstr "Mein Bildschirm"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Play inside Gamescope"
-msgstr "In Gamescope spielen"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Window type"
-msgstr "Fensterart"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Super+F switches while playing, unless your desktop uses it"
-msgstr "Super+F wechselt beim Spielen, außer dein Desktop nutzt es selbst"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscaling"
-msgstr "Hochskalieren"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Roblox draws at one size and Gamescope shows it at another"
-msgstr "Roblox zeichnet in einer Größe und Gamescope zeigt es in einer anderen"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscale method"
-msgstr "Methode zum Hochskalieren"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Sharpness"
-msgstr "Schärfe"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Game resolution"
-msgstr "Auflösung des Spiels"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "What Roblox draws. Lower is faster"
-msgstr "Was Roblox zeichnet. Niedriger ist schneller"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscale resolution"
-msgstr "Hochskalierte Auflösung"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "What you see. Empty follows your screen"
-msgstr "Was du siehst. Leer richtet sich nach deinem Bildschirm"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS limiter"
-msgstr "FPS-Begrenzung"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS while playing"
-msgstr "FPS beim Spielen"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Screen rate"
-msgstr "Bildschirmrate"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS in the background"
-msgstr "FPS im Hintergrund"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Same"
-msgstr "Gleich"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Let the mouse leave the game"
-msgstr "Maus darf das Spiel verlassen"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "For a second screen. The camera and shift lock can jump"
-msgstr "Für einen zweiten Bildschirm. Kamera und Shift Lock können springen"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Adaptive sync (VRR)"
-msgstr "Adaptive Sync (VRR)"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 msgid "Needs a screen and a desktop that support it"
-msgstr "Braucht einen Bildschirm und einen Desktop, die es unterstützen"
+msgstr ""
 
 #: src/pages/settings/gamescope.rs
 #: src/pages/settings/performance.rs
 #: src/pages/settings/privacy.rs
 msgid "Changes apply the next time Roblox starts."
-msgstr "Änderungen gelten ab dem nächsten Start von Roblox."
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "My presets"
-msgstr "Meine Voreinstellungen"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Name the settings below to bring them back in one click"
-msgstr "Gib den Einstellungen unten einen Namen, um sie mit einem Klick zurückzuholen"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Click one to use it"
-msgstr "Klick auf eine, um sie zu nutzen"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "In use"
-msgstr "In Benutzung"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Remove this preset"
-msgstr "Diese Voreinstellung entfernen"
+msgstr ""
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Save the current settings as"
-msgstr "Aktuelle Einstellungen speichern als"
+msgstr ""
 
 #: src/pages/settings/general.rs
 #: src/pages/settings/macos.rs
 msgid "App theme"
-msgstr "App-Design"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Font"
-msgstr "Schriftart"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Wide stretches titles and buttons. Works with every theme"
-msgstr "Breit streckt Titel und Knöpfe. Funktioniert mit jedem Design"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "On startup"
-msgstr "Beim Start"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "The tray icon always brings you back here"
-msgstr "Das Symbol in der Leiste bringt dich immer hierher zurück"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Stay in the tray"
-msgstr "In der Leiste bleiben"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Closing the window leaves XylarBlox running"
-msgstr "Wenn du das Fenster schließt, läuft XylarBlox weiter"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Expert options"
-msgstr "Expertenoptionen"
+msgstr ""
 
 #: src/pages/settings/general.rs
 msgid "Reveals settings that can break things."
-msgstr "Zeigt Einstellungen, die etwas kaputt machen können."
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Default app"
-msgstr "Standard-App"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Choose what your system hands over to XylarBlox."
-msgstr "Wähle, was dein System an XylarBlox übergibt."
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Shortcuts"
-msgstr "Verknüpfungen"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Put launchers in your app menu. The Roblox ones skip this window and go right into the game."
-msgstr "Lege Starter in dein App-Menü. Die von Roblox überspringen dieses Fenster und gehen direkt ins Spiel."
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Game shortcuts"
-msgstr "Spielverknüpfungen"
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Add one from a game's menu on the Servers page."
-msgstr "Füge eine über das Menü eines Spiels auf der Server-Seite hinzu."
+msgstr ""
 
 #: src/pages/settings/integration.rs
 msgid "Add"
-msgstr "Hinzufügen"
+msgstr ""
 
 #: src/pages/settings/language.rs
 msgid "Language"
-msgstr "Sprache"
+msgstr ""
 
 #: src/pages/settings/language.rs
 msgid "Changes the next time XylarBlox starts"
-msgstr "Ändert sich beim nächsten Start von XylarBlox"
+msgstr ""
 
 #: src/pages/settings/language.rs
 msgid "XylarBlox reopens in the new language"
-msgstr "XylarBlox öffnet sich in der neuen Sprache wieder"
+msgstr ""
 
 #: src/pages/settings/launch_wrapper.rs
 msgid "A command placed in front of Rosemary, such as gamemoderun or gamescope -f --. Combine as many as you like."
-msgstr "Ein Befehl vor Rosemary, zum Beispiel gamemoderun oder gamescope -f --. Du kannst beliebig viele kombinieren."
+msgstr ""
 
 #: src/pages/settings/launch_wrapper.rs
 msgid "Launch wrapper"
-msgstr "Startbefehl davor"
+msgstr ""
 
 #: src/pages/settings/mangohud.rs
 msgid "FPS, frame times and GPU load on top of the game"
-msgstr "FPS, Bildzeiten und GPU-Last über dem Spiel"
+msgstr ""
 
 #: src/pages/settings/mangohud.rs
 msgid "MangoHud needs a Flatpak extension"
-msgstr "MangoHud braucht eine Flatpak-Erweiterung"
+msgstr ""
 
 #: src/pages/settings/mangohud.rs
-msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n{command}"
-msgstr "Das MangoHud deines Systems ist aus einem Flatpak nicht erreichbar. Füge die Erweiterung hinzu und öffne XylarBlox dann neu:\n\n{command}"
+msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n"
+"{command}"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Pointer"
-msgstr "Mauszeiger"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Changes the in-game mouse pointer"
-msgstr "Ändert den Mauszeiger im Spiel"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Your pointer"
-msgstr "Dein Mauszeiger"
+msgstr ""
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Cursors"
-msgstr "Mauszeiger"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Load my files"
-msgstr "Meine Dateien laden"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Replaces Roblox's files with yours at launch"
-msgstr "Ersetzt beim Start die Dateien von Roblox durch deine"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Your files"
-msgstr "Deine Dateien"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Textures, sounds and models go in here"
-msgstr "Hier kommen Texturen, Sounds und Modelle rein"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "Your own mods"
-msgstr "Deine eigenen Mods"
+msgstr ""
 
 #: src/pages/settings/mods/folder.rs
 msgid "The modifications folder didn't open: {error}"
-msgstr "Der Ordner für Änderungen ließ sich nicht öffnen: {error}"
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Switched off after a crash"
-msgstr "Nach einem Absturz ausgeschaltet"
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Roblox stopped working right after you added these."
-msgstr "Roblox lief nicht mehr, gleich nachdem du das hier hinzugefügt hast."
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Re-enable"
-msgstr "Wieder einschalten"
+msgstr ""
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "{unit_name} couldn't be switched back on: {error}"
-msgstr "{unit_name} konnte nicht wieder eingeschaltet werden: {error}"
+msgstr ""
 
 #: src/pages/settings/mods/sounds.rs
 msgid "Sounds"
-msgstr "Sounds"
+msgstr ""
 
 #: src/pages/settings/mods/sounds.rs
 msgid "Old-school footsteps"
-msgstr "Schritte wie früher"
+msgstr ""
 
 #: src/pages/settings/mods/typography.rs
 msgid "Typography"
-msgstr "Schrift"
+msgstr ""
 
 #: src/pages/settings/mods/typography.rs
 msgid "Game font"
-msgstr "Schriftart im Spiel"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "NVIDIA's neural rendering redraws light and materials on the finished picture. It's about looks, not FPS: expect fewer frames and more delay. It works on Gamescope's picture, so nothing inside Roblox is changed."
-msgstr "NVIDIAs neuronales Rendering zeichnet Licht und Materialien im fertigen Bild neu. Es geht um das Aussehen, nicht um FPS: Rechne mit weniger Bildern und mehr Verzögerung. Es arbeitet mit dem Bild von Gamescope, in Roblox selbst wird also nichts verändert."
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "DLSS 5 (EXPERIMENTAL)"
-msgstr "DLSS 5 (EXPERIMENTELL)"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Use DLSS 5"
-msgstr "DLSS 5 nutzen"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Only for NVIDIA RTX graphics cards"
-msgstr "Nur für NVIDIA-RTX-Grafikkarten"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Not available in the Flatpak"
-msgstr "Im Flatpak nicht verfügbar"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Install DLSS5VKLayer first"
-msgstr "Installiere zuerst DLSS5VKLayer"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Turn on Play inside Gamescope first"
-msgstr "Schalte zuerst „In Gamescope spielen“ ein"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Start the DLSS5VKLayer helper before you play"
-msgstr "Starte den Helfer von DLSS5VKLayer, bevor du spielst"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Get DLSS5VKLayer"
-msgstr "DLSS5VKLayer holen"
+msgstr ""
 
 #: src/pages/settings/neural_rendering.rs
 msgid "Made by bmitch87, not by XylarBlox or NVIDIA. You also need NVIDIA's own files, which neither project includes"
-msgstr "Von bmitch87 gemacht, nicht von XylarBlox oder NVIDIA. Du brauchst auch NVIDIAs eigene Dateien, die in keinem der beiden Projekte enthalten sind"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on the fastest graphics card, unless you already chose one, and stops Windows from slowing it down to save power"
-msgstr "Lässt Roblox auf der schnellsten Grafikkarte laufen, außer du hast schon eine gewählt, und verhindert, dass Windows es zum Stromsparen bremst"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Performance"
-msgstr "Leistung"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Performance boost"
-msgstr "Leistungsschub"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on your separate graphics card, holds the fastest power profile and keeps Roblox's threads ready between frames"
-msgstr "Lässt Roblox auf deiner separaten Grafikkarte laufen, hält das schnellste Energieprofil und hält die Threads von Roblox zwischen den Bildern bereit"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on your separate graphics card and remembers more compiled shaders"
-msgstr "Lässt Roblox auf deiner separaten Grafikkarte laufen und merkt sich mehr kompilierte Shader"
+msgstr ""
 
 #: src/pages/settings/performance.rs
 msgid "Remembers more compiled shaders, so games you know stutter less. On built-in graphics don't expect more FPS"
-msgstr "Merkt sich mehr kompilierte Shader, damit Spiele, die du kennst, weniger ruckeln. Mit integrierter Grafik bringt es nicht mehr FPS"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox normally sees your whole disk. This leaves it only its own folders, so uploads from your PC won't find your files. Not used for Studio or VR"
-msgstr "Roblox sieht normalerweise deine ganze Festplatte. So bleiben ihm nur seine eigenen Ordner, beim Hochladen findet es deine Dateien also nicht. Gilt nicht für Studio oder VR"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Needs Bubblewrap (the bubblewrap package), which isn't working on this system"
-msgstr "Braucht Bubblewrap (Paket bubblewrap), das auf diesem System nicht funktioniert"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Protection"
-msgstr "Schutz"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Ask before opening links"
-msgstr "Vor dem Öffnen von Links fragen"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Websites can't start Roblox or Studio without your OK. Works for the links XylarBlox handles, under Integration"
-msgstr "Websites können Roblox oder Studio nicht ohne dein OK starten. Gilt für die Links, die XylarBlox öffnet, unter Integration"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Websites can't start Roblox or Studio without your OK"
-msgstr "Websites können Roblox oder Studio nicht ohne dein OK starten"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Hide my files from Roblox"
-msgstr "Meine Dateien vor Roblox verstecken"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Cut off desktop services"
-msgstr "Desktop-Dienste abschneiden"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Also hides keyrings, SSH keys and other apps from Roblox. Links to your browser stop opening"
-msgstr "Versteckt auch Schlüsselbunde, SSH-Schlüssel und andere Apps vor Roblox. Links zu deinem Browser öffnen sich nicht mehr"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Lock XylarBlox's folders"
-msgstr "Ordner von XylarBlox sperren"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Other accounts on this computer can't read your saved Roblox session"
-msgstr "Andere Konten auf diesem Computer können deine gespeicherte Roblox-Sitzung nicht lesen"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Encrypt my saved sign-in"
-msgstr "Meine gespeicherte Anmeldung verschlüsseln"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "A copied file can't be used to get into your Roblox account. Your system keeps the key"
-msgstr "Mit einer kopierten Datei kommt niemand in dein Roblox-Konto. Den Schlüssel behält dein System"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "No memory dumps"
-msgstr "Keine Speicherabbilder"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "A Roblox crash can't save its memory, which holds your session, to disk"
-msgstr "Stürzt Roblox ab, kann es seinen Speicher, in dem deine Sitzung steckt, nicht auf die Festplatte schreiben"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Everything here is optional."
-msgstr "Alles hier ist freiwillig."
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Turn on the recommended ones"
-msgstr "Empfohlene einschalten"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Also block these addresses, separated by commas"
-msgstr "Auch diese Adressen blockieren, durch Kommas getrennt"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Block my microphone"
-msgstr "Mein Mikrofon blockieren"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox is told this computer has no microphone"
-msgstr "Roblox bekommt gesagt, dass dieser Computer kein Mikrofon hat"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Tell me when the mic is on"
-msgstr "Sag mir, wenn das Mikro an ist"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Shows a notification for as long as Roblox is listening"
-msgstr "Zeigt eine Benachrichtigung, solange Roblox zuhört"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Keep my clipboard private"
-msgstr "Meine Zwischenablage privat halten"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox sees what you copied in other apps only when you press Ctrl+V. Not used for Studio"
-msgstr "Roblox sieht nur dann, was du in anderen Apps kopiert hast, wenn du Strg+V drückst. Gilt nicht für Studio"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Hide my computer's name"
-msgstr "Namen meines Computers verstecken"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox is told it's called Mac"
-msgstr "Roblox bekommt gesagt, er heißt Mac"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "What Roblox can see"
-msgstr "Was Roblox sehen kann"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Blocked this time"
-msgstr "Diesmal blockiert"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Stop telemetry"
-msgstr "Telemetrie stoppen"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Cuts off Roblox's tracking and crash-report servers"
-msgstr "Schneidet Roblox von seinen Servern für Tracking und Absturzberichte ab"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Turn off voice chat"
-msgstr "Sprachchat ausschalten"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox can't reach its voice service, so your microphone isn't sent to other players"
-msgstr "Roblox erreicht seinen Sprachdienst nicht, dein Mikrofon wird also nicht an andere Spieler geschickt"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Keep Roblox off my home network"
-msgstr "Roblox aus meinem Heimnetz raushalten"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Games can't reach your router, printers or other devices. Playing over your own network stops working"
-msgstr "Spiele erreichen weder Router noch Drucker oder andere Geräte. Spielen im eigenen Netzwerk geht dann nicht mehr"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Only play with my VPN on"
-msgstr "Nur mit eingeschaltetem VPN spielen"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox won't start without a WireGuard or OpenVPN connection, and closes if it drops"
-msgstr "Roblox startet nicht ohne WireGuard- oder OpenVPN-Verbindung und schließt sich, wenn sie abbricht"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Connections"
-msgstr "Verbindungen"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Don't remember servers"
-msgstr "Server nicht merken"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "New servers stay out of the Servers page. Forget all there erases the ones already saved"
-msgstr "Neue Server erscheinen nicht auf der Server-Seite. „Alle vergessen“ löscht dort die schon gespeicherten"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Clean up after playing"
-msgstr "Nach dem Spielen aufräumen"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Deletes Roblox's cache, logs and crash reports when it closes. The next launch downloads more"
-msgstr "Löscht Cache, Protokolle und Absturzberichte von Roblox, wenn es sich schließt. Der nächste Start lädt mehr herunter"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Delete old logs by itself"
-msgstr "Alte Protokolle von selbst löschen"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox's logs disappear after 7 days"
-msgstr "Protokolle von Roblox verschwinden nach 7 Tagen"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Sign out after playing"
-msgstr "Nach dem Spielen abmelden"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "For shared computers. Roblox asks you to sign in every time"
-msgstr "Für geteilte Computer. Roblox fragt jedes Mal nach der Anmeldung"
+msgstr ""
 
 #: src/pages/settings/privacy.rs
 msgid "Left on this computer"
-msgstr "Was auf diesem Computer bleibt"
+msgstr ""
 
 #: src/pages/settings/resolution_row.rs
 msgid "Width"
-msgstr "Breite"
+msgstr ""
 
 #: src/pages/settings/resolution_row.rs
 msgid "Height"
-msgstr "Höhe"
+msgstr ""
 
 #: src/pages/settings/resolution_row.rs
 msgid "Common sizes"
-msgstr "Übliche Größen"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/pages/settings/rosemary_options.rs
@@ -2083,983 +2088,984 @@ msgstr "Übliche Größen"
 #: src/state/rosemary_options.rs
 #: src/state.rs
 msgid "Automatic"
-msgstr "Automatisch"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Balanced"
-msgstr "Ausgewogen"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Quality"
-msgstr "Qualität"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Classic"
-msgstr "Klassisch"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Follow"
-msgstr "Folgen"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Orbital"
-msgstr "Orbital"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Camera toggle"
-msgstr "Kamera-Umschalter"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Keyboard and mouse"
-msgstr "Tastatur und Maus"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Click to move"
-msgstr "Klicken zum Bewegen"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Mouse lock switch"
-msgstr "Mausfixierung"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Card"
-msgstr "Karte"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "List"
-msgstr "Liste"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Medium"
-msgstr "Mittel"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Large"
-msgstr "Groß"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Larger"
-msgstr "Größer"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Largest"
-msgstr "Am größten"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Comfort"
-msgstr "Komfort"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/state/process_priority.rs
 msgid "Normal"
-msgstr "Normal"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Expert"
-msgstr "Experte"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Custom"
-msgstr "Eigene"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Enter confirms"
-msgstr "Enter bestätigt"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Use a whole number between 1 and 2147483647"
-msgstr "Nimm eine ganze Zahl zwischen 1 und 2147483647"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "FPS cap"
-msgstr "FPS-Limit"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Requested Player FPS. The client and presentation mode determine the achievable rate."
-msgstr "Gewünschte FPS im Player. Wie viel wirklich geht, hängt vom Client und vom Anzeigemodus ab."
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Your FPS cap"
-msgstr "Dein FPS-Limit"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Your screen ({fps})"
-msgstr "Dein Bildschirm ({fps})"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Adaptive sync ({fps})"
-msgstr "Adaptive Sync ({fps})"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "In-game settings"
-msgstr "Einstellungen im Spiel"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Nothing to show until you've played once."
-msgstr "Hier erscheint etwas, sobald du einmal gespielt hast."
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Roblox's settings file is unreadable: {reason}"
-msgstr "Die Einstellungsdatei von Roblox ist nicht lesbar: {reason}"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Locked while Roblox is open, because it would undo your changes."
-msgstr "Gesperrt, solange Roblox offen ist, weil es deine Änderungen rückgängig machen würde."
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "The same options as Roblox's own menu, read from GlobalBasicSettings. Not all of them work on every setup."
-msgstr "Dieselben Optionen wie im Menü von Roblox, gelesen aus GlobalBasicSettings. Nicht alle funktionieren auf jedem System."
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Picture"
-msgstr "Bild"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Graphics level"
-msgstr "Grafikstufe"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Used from the next launch"
-msgstr "Gilt ab dem nächsten Start"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Manual level"
-msgstr "Manuelle Stufe"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Ignored when the graphics level is automatic"
-msgstr "Wird ignoriert, wenn die Grafikstufe automatisch ist"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Level in use"
-msgstr "Benutzte Stufe"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Counted on a different scale from the graphics level"
-msgstr "Zählt auf einer anderen Skala als die Grafikstufe"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Fullscreen"
-msgstr "Vollbild"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Performance stats"
-msgstr "Leistungswerte"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Audio"
-msgstr "Ton"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Master volume (%)"
-msgstr "Gesamtlautstärke (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Voice volume (%)"
-msgstr "Sprachlautstärke (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Party volume (%)"
-msgstr "Party-Lautstärke (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Controls"
-msgstr "Steuerung"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Camera mode"
-msgstr "Kameramodus"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Extra camera mode"
-msgstr "Zusätzlicher Kameramodus"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Roblox saves this apart from the camera mode"
-msgstr "Roblox speichert das getrennt vom Kameramodus"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Movement"
-msgstr "Bewegung"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Mouse lock"
-msgstr "Mausfixierung"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Mouse lock switch adds a key that locks the pointer"
-msgstr "Mit der Mausfixierung bekommst du eine Taste, die den Zeiger festhält"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Flip camera up and down"
-msgstr "Kamera oben und unten umkehren"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Camera speed"
-msgstr "Kameratempo"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "First person, horizontal"
-msgstr "Egoperspektive, horizontal"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "First person, vertical"
-msgstr "Egoperspektive, vertikal"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person, horizontal"
-msgstr "Dritte Person, horizontal"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person, vertical"
-msgstr "Dritte Person, vertikal"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad"
-msgstr "Gamepad"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad camera speed"
-msgstr "Kameratempo mit Gamepad"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Rumble (%)"
-msgstr "Vibration (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Screen and chat"
-msgstr "Bildschirm und Chat"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Chat"
-msgstr "Chat"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Player list"
-msgstr "Spielerliste"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Player names"
-msgstr "Spielernamen"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Badge pop-ups"
-msgstr "Abzeichen-Meldungen"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "People page layout"
-msgstr "Aufbau der Personenseite"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Translate chat"
-msgstr "Chat übersetzen"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Translate button in chat"
-msgstr "Übersetzen-Knopf im Chat"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "UI navigation key"
-msgstr "Taste für UI-Navigation"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Skip tutorials"
-msgstr "Tutorials überspringen"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Accessibility"
-msgstr "Barrierefreiheit"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Font size"
-msgstr "Schriftgröße"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "See-through panels (%)"
-msgstr "Durchsichtige Flächen (%)"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "0 is fully solid, 100 is Roblox's default"
-msgstr "0 ist ganz undurchsichtig, 100 ist der Standard von Roblox"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Less motion"
-msgstr "Weniger Bewegung"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Screen reader"
-msgstr "Bildschirmleser"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "VR comfort"
-msgstr "VR-Komfort"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Comfort level"
-msgstr "Komfortstufe"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Pick Custom to tune each option yourself"
-msgstr "Wähle „Eigene“, um jede Option selbst einzustellen"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Vignette"
-msgstr "Vignette"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Smooth rotation"
-msgstr "Sanfte Drehung"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person follow camera"
-msgstr "Folgekamera in dritter Person"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: vignette"
-msgstr "Eigene Voreinstellung: Vignette"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: smooth rotation"
-msgstr "Eigene Voreinstellung: sanfte Drehung"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: third person follow camera"
-msgstr "Eigene Voreinstellung: Folgekamera in dritter Person"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Profiler overlay"
-msgstr "Profiler über dem Spiel"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Profiler in the browser"
-msgstr "Profiler im Browser"
+msgstr ""
 
 #: src/pages/settings/roblox_settings/rows.rs
 msgid "Other"
-msgstr "Sonstiges"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Renderer"
-msgstr "Renderer"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Which graphics card renders the game."
-msgstr "Welche Grafikkarte das Spiel berechnet."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Vulkan frame pacing"
-msgstr "Bildtaktung mit Vulkan"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Immediate gives the lowest delay without V-Sync."
-msgstr "Sofort hat ohne V-Sync die geringste Verzögerung."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "OpenGL frame pacing"
-msgstr "Bildtaktung mit OpenGL"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "The same choice for the OpenGL renderer."
-msgstr "Dieselbe Auswahl für den OpenGL-Renderer."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Graphics"
-msgstr "Grafik"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "How frames get from Roblox to your screen."
-msgstr "Wie die Bilder von Roblox auf deinen Bildschirm kommen."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "VR needs OpenGL. Turn off Play in VR to change this."
-msgstr "VR braucht OpenGL. Schalte „In VR spielen“ aus, um das zu ändern."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Automatic uses OpenGL on the built-in AMD graphics that run faster with it, and Metal elsewhere."
-msgstr "Automatisch nutzt OpenGL auf integrierter AMD-Grafik, die damit schneller läuft, und sonst Metal."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Title bar"
-msgstr "Titelleiste"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Mac-style puts Roblox's menus in the title bar."
-msgstr "Mac-Stil setzt die Menüs von Roblox in die Titelleiste."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Roblox menus"
-msgstr "Roblox-Menüs"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Roblox, Edit and Window. Shortcuts work even without them."
-msgstr "Roblox, Bearbeiten und Fenster. Tastenkürzel gehen auch ohne sie."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Command key"
-msgstr "Command-Taste"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Acts as ⌘ inside Roblox."
-msgstr "Wirkt in Roblox als ⌘."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Edit with Ctrl"
-msgstr "Bearbeiten mit Strg"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Copy, paste, cut, undo, redo and select all work as on Linux."
-msgstr "Kopieren, Einfügen, Ausschneiden, Rückgängig, Wiederholen und Alles auswählen funktionieren wie unter Linux."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Plain Ctrl+click"
-msgstr "Einfacher Strg+Klick"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Stops Ctrl+click from turning into a right click."
-msgstr "Verhindert, dass aus Strg+Klick ein Rechtsklick wird."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Keyboard, mouse &amp; window"
-msgstr "Tastatur, Maus &amp; Fenster"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "How Roblox reacts to your keys, mouse and desktop."
-msgstr "Wie Roblox auf deine Tasten, deine Maus und deinen Desktop reagiert."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Web pages in their own window"
-msgstr "Webseiten in eigenem Fenster"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Helps when pages inside Roblox freeze or stay empty. Needs XylarBlox's Rosemary."
-msgstr "Hilft, wenn Seiten in Roblox einfrieren oder leer bleiben. Braucht die Rosemary von XylarBlox."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Not part of this build of XylarBlox."
-msgstr "In dieser Version von XylarBlox nicht enthalten."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Composite web pages"
-msgstr "Webseiten zusammensetzen"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Helps when pages inside Roblox flicker or stay empty."
-msgstr "Hilft, wenn Seiten in Roblox flackern oder leer bleiben."
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Refresh rate (Hz)"
-msgstr "Bildwiederholrate (Hz)"
+msgstr ""
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Guest display rate. Automatic follows Player limits above 60 FPS. Studio, VR and lower limits use the monitor."
-msgstr "Bildrate im Gastsystem. Automatisch folgt Player-Limits über 60 FPS. Studio, VR und niedrigere Limits nutzen den Monitor."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Choose a runner file…"
-msgstr "Runner-Datei auswählen…"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/studio.rs
 msgid "Runner"
-msgstr "Runner"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Prefix"
-msgstr "Präfix"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "The Darwin filesystem Roblox runs in."
-msgstr "Das Darwin-Dateisystem, in dem Roblox läuft."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Which Rosemary runs Roblox, and where."
-msgstr "Welche Rosemary Roblox ausführt, und wo."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Install"
-msgstr "Installieren"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Repair"
-msgstr "Reparieren"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Prefix status"
-msgstr "Zustand des Präfixes"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "No Darwin base yet"
-msgstr "Noch keine Darwin-Basis"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Darwin base {version} is out and arrives at the next launch"
-msgstr "Darwin-Basis {version} ist da und kommt beim nächsten Start"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Darwin base ready"
-msgstr "Darwin-Basis bereit"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Rosemary is missing"
-msgstr "Rosemary fehlt"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Roblox needs it to run on Linux."
-msgstr "Roblox braucht es, um unter Linux zu laufen."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Rosemary update"
-msgstr "Rosemary-Update"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "{newer_version} arrives at the next launch, or right now if you like."
-msgstr "{newer_version} kommt beim nächsten Start, oder jetzt gleich, wenn du magst."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Pick a Rosemary runner"
-msgstr "Rosemary-Runner wählen"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Use this one"
-msgstr "Diesen nutzen"
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "The newest build is fetched at your next launch."
-msgstr "Beim nächsten Start wird die neueste Version geladen."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Compiled on this computer, for its own processor."
-msgstr "Auf diesem Computer kompiliert, für seinen eigenen Prozessor."
+msgstr ""
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Which Rosemary build starts Roblox."
-msgstr "Welche Rosemary Roblox startet."
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Get out of the way"
-msgstr "Aus dem Weg gehen"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "The window closes when Roblox opens, and XylarBlox ends with the game"
-msgstr "Das Fenster schließt sich, wenn Roblox aufgeht, und XylarBlox endet mit dem Spiel"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Come back after the game"
-msgstr "Nach dem Spiel zurückkommen"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Close Roblox when I leave a game"
-msgstr "Roblox schließen, wenn ich ein Spiel verlasse"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Instead of going back to Roblox's home. Teleports don't count"
-msgstr "Statt zur Startseite von Roblox zurückzugehen. Teleports zählen nicht"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Playtime counter"
-msgstr "Spielzeitzähler"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Your total time in Roblox, on the home page"
-msgstr "Deine gesamte Zeit in Roblox, auf der Startseite"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Tell me where the server is"
-msgstr "Sag mir, wo der Server steht"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "A notification with the server's city. ipinfo.io receives the server's address and sees yours too"
-msgstr "Eine Benachrichtigung mit der Stadt des Servers. ipinfo.io bekommt die Adresse des Servers und sieht auch deine"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "During the game"
-msgstr "Während des Spiels"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "CPU core limit"
-msgstr "Limit für CPU-Kerne"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Experimental. Takes the fastest cores first. 0 means no limit"
-msgstr "Experimentell. Nimmt zuerst die schnellsten Kerne. 0 heißt kein Limit"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Video memory (MB)"
-msgstr "Grafikspeicher (MB)"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "0 is automatic. A higher number can sharpen blurry textures on integrated graphics"
-msgstr "0 ist automatisch. Eine höhere Zahl kann unscharfe Texturen auf integrierter Grafik schärfer machen"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Memory limit (MB)"
-msgstr "Speicherlimit (MB)"
+msgstr ""
 
 #: src/pages/settings/session.rs
 msgid "Closes Roblox before it fills your memory and freezes the PC. 0 means no limit"
-msgstr "Schließt Roblox, bevor es deinen Speicher füllt und den PC einfriert. 0 heißt kein Limit"
+msgstr ""
 
 #: src/pages/settings/studio.rs
 msgid "Which Rosemary build starts Studio."
-msgstr "Welche Rosemary Studio startet."
+msgstr ""
 
 #: src/pages/settings/studio.rs
 msgid "Only for Studio. All other settings count for both."
-msgstr "Nur für Studio. Alle anderen Einstellungen gelten für beide."
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Frees space by dropping downloaded assets. You stay signed in, and Roblox fetches what it needs again"
-msgstr "Schafft Platz, indem heruntergeladene Inhalte gelöscht werden. Du bleibst angemeldet, und Roblox lädt neu, was es braucht"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Collect"
-msgstr "Sammeln"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Diagnostics"
-msgstr "Diagnose"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "One archive for bug reports, with settings, hardware and the latest log. Cookies and join tickets are left out"
-msgstr "Ein Archiv für Fehlerberichte, mit Einstellungen, Hardware und dem letzten Protokoll. Cookies und Beitrittstickets bleiben draußen"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Cached files"
-msgstr "Dateien im Cache"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "{megabytes} MB freed"
-msgstr "{megabytes} MB frei gemacht"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "About XylarBlox"
-msgstr "Über XylarBlox"
+msgstr ""
 
 #: src/pages/settings/support.rs
 msgid "Support"
-msgstr "Hilfe"
+msgstr ""
 
 #: src/pages/settings/updates.rs
 msgid "Look for updates"
-msgstr "Nach Updates suchen"
+msgstr ""
 
 #: src/pages/settings/updates.rs
 msgid "Version"
-msgstr "Version"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Your video"
-msgstr "Dein Video"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Get the video"
-msgstr "Video holen"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "{theme} needs its video once ({size} MB)"
-msgstr "{theme} braucht einmal sein Video ({size} MB)"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Waiting for the download. The theme starts by itself when it's done"
-msgstr "Warte auf den Download. Das Design startet von selbst, wenn er fertig ist"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Opens its page on MoeWalls. Press Download there and XylarBlox does the rest"
-msgstr "Öffnet die Seite auf MoeWalls. Drück dort auf Download, den Rest macht XylarBlox"
+msgstr ""
 
 #: src/pages/settings/video_theme.rs
 msgid "Opens its page on MoeWalls. Download the video there, then pick the file here"
-msgstr "Öffnet die Seite auf MoeWalls. Lade das Video dort herunter und wähle die Datei dann hier aus"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Sharpens and smooths the finished picture. It costs a few FPS. Scroll Lock turns it on and off while you play."
-msgstr "Macht das fertige Bild schärfer und glatter. Kostet ein paar FPS. Mit Rollen schaltest du es beim Spielen ein und aus."
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Use vkBasalt"
-msgstr "vkBasalt nutzen"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Sharpness (%)"
-msgstr "Schärfe (%)"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Smooth jagged edges"
-msgstr "Gezackte Kanten glätten"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "SMAA, before the sharpening"
-msgstr "SMAA, vor dem Schärfen"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Shaders"
-msgstr "Shader"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Using your own effects from {file}"
-msgstr "Nutzt deine eigenen Effekte aus {file}"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Works with the Metal renderer"
-msgstr "Funktioniert mit dem Metal-Renderer"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Install vkBasalt with your package manager first"
-msgstr "Installiere zuerst vkBasalt mit deiner Paketverwaltung"
+msgstr ""
 
 #: src/pages/settings/vkbasalt.rs
 msgid "Needs the Metal renderer, chosen under Graphics"
-msgstr "Braucht den Metal-Renderer, den du unter Grafik wählst"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Play in VR"
-msgstr "In VR spielen"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Show the game in its window too"
-msgstr "Das Spiel auch in seinem Fenster zeigen"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Copies the headset's picture about 30 times a second. Turn it off for the smoothest VR"
-msgstr "Kopiert das Bild des Headsets etwa 30-mal pro Sekunde. Schalte es aus, damit VR am flüssigsten läuft"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Headset refresh rate"
-msgstr "Bildwiederholrate des Headsets"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "A lower rate your PC can hold feels smoother than a higher one it misses"
-msgstr "Eine niedrigere Rate, die dein PC halten kann, fühlt sich flüssiger an als eine höhere, die er verfehlt"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "OpenGL on Vulkan (zink)"
-msgstr "OpenGL auf Vulkan (zink)"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Runs Roblox's OpenGL renderer on Mesa's Vulkan driver"
-msgstr "Lässt den OpenGL-Renderer von Roblox auf dem Vulkan-Treiber von Mesa laufen"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Plays Roblox on a headset through this computer's OpenXR runtime, like SteamVR, WiVRn or Monado. VR uses Roblox's OpenGL renderer."
-msgstr "Spielt Roblox auf einem Headset über die OpenXR-Laufzeit dieses Computers, zum Beispiel SteamVR, WiVRn oder Monado. VR nutzt den OpenGL-Renderer von Roblox."
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Render scale (%)"
-msgstr "Renderskalierung (%)"
+msgstr ""
 
 #: src/pages/settings/vr.rs
 msgid "Percent of the headset's recommended resolution. The setting that changes FPS the most"
-msgstr "Prozent der empfohlenen Auflösung des Headsets. Die Einstellung, die die FPS am stärksten ändert"
+msgstr ""
 
 #: src/pages/settings/vr_access.rs
 msgid "Let XylarBlox reach your headset"
-msgstr "XylarBlox Zugriff auf dein Headset geben"
+msgstr ""
 
 #: src/pages/settings/vr_access.rs
 msgid "XylarBlox runs as a Flatpak, so it can't reach this computer's OpenXR runtime yet. Run this in a terminal to let it read where Monado or WiVRn is installed and talk to it, then restart XylarBlox:"
-msgstr "XylarBlox läuft als Flatpak und erreicht die OpenXR-Laufzeit dieses Computers deshalb noch nicht. Führ das in einem Terminal aus, damit es lesen darf, wo Monado oder WiVRn installiert ist, und damit reden kann. Starte XylarBlox dann neu:"
+msgstr ""
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Worth a look in Windows"
-msgstr "Einen Blick wert in Windows"
+msgstr ""
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Settings that can cost you FPS. XylarBlox shows them and leaves them to you."
-msgstr "Einstellungen, die dich FPS kosten können. XylarBlox zeigt sie und überlässt sie dir."
+msgstr ""
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Nothing to improve here"
-msgstr "Hier gibt es nichts zu verbessern"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Graphics API"
-msgstr "Grafik-API"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Automatic suits most computers. If Roblox stutters, try Vulkan and compare"
-msgstr "Automatisch passt für die meisten Computer. Wenn Roblox ruckelt, probier Vulkan aus und vergleiche"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "High performance while playing"
-msgstr "Hohe Leistung beim Spielen"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Switches Windows to its High performance power plan and back afterwards. Uses more battery and makes more heat"
-msgstr "Schaltet Windows auf den Energiesparplan Höchstleistung und danach wieder zurück. Braucht mehr Akku und macht mehr Wärme"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Priority"
-msgstr "Priorität"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Helps when other programs are busy. High can make voice calls and recordings stutter"
-msgstr "Hilft, wenn andere Programme viel zu tun haben. Hoch kann Anrufe und Aufnahmen zum Stottern bringen"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Slow down in the background"
-msgstr "Im Hintergrund bremsen"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Roblox gives way to other programs while you're in another window"
-msgstr "Roblox lässt anderen Programmen den Vortritt, während du in einem anderen Fenster bist"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Compress Roblox's files"
-msgstr "Dateien von Roblox komprimieren"
+msgstr ""
 
 #: src/pages/settings/windows_performance.rs
 msgid "Takes less space on the disk with the compression built into Windows. Turning it off undoes it"
-msgstr "Braucht weniger Platz auf der Festplatte, mit der eingebauten Komprimierung von Windows. Ausschalten macht es rückgängig"
+msgstr ""
 
 #: src/state/app_font.rs
 msgid "Wide"
-msgstr "Breit"
+msgstr ""
 
 #: src/state/fast_flags.rs
 msgid "That isn't a JSON object with flags."
-msgstr "Das ist kein JSON-Objekt mit Flags."
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Linear (smooth)"
-msgstr "Linear (weich)"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Nearest (blocky)"
-msgstr "Nächster Pixel (klotzig)"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Pixel (clean edges)"
-msgstr "Pixel (saubere Kanten)"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Integer (whole steps)"
-msgstr "Ganzzahlig (ganze Schritte)"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Stretch to fill"
-msgstr "Auf volle Größe strecken"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Full screen"
-msgstr "Vollbild"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Borderless"
-msgstr "Randlos"
+msgstr ""
 
 #: src/state/gamescope.rs
 msgid "Window"
-msgstr "Fenster"
+msgstr ""
 
 #: src/state/gamescope_presets.rs
 msgid "Screen size"
-msgstr "Bildschirmgröße"
+msgstr ""
 
 #: src/state/gamescope_presets.rs
 msgid "No upscaling"
-msgstr "Kein Hochskalieren"
+msgstr ""
 
 #: src/state/launch_mode.rs
 msgid "Go straight into Roblox"
-msgstr "Direkt zu Roblox"
+msgstr ""
 
 #: src/state/mods.rs
 msgid "Purple crosshair"
-msgstr "Lila Fadenkreuz"
+msgstr ""
 
 #: src/state/mods.rs
 msgid "Dot"
-msgstr "Punkt"
+msgstr ""
 
 #: src/state/mods.rs
 msgid "My own file or folder"
-msgstr "Meine eigene Datei oder mein Ordner"
+msgstr ""
 
 #: src/state/process_priority.rs
 msgid "Above normal"
-msgstr "Höher als normal"
+msgstr ""
 
 #: src/state/process_priority.rs
 msgid "High"
-msgstr "Hoch"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Offline"
-msgstr "Offline"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Online"
-msgstr "Online"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "In Studio"
-msgstr "In Studio"
+msgstr ""
 
 #: src/state/roblox_people.rs
 msgid "Playing"
-msgstr "Spielt"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Metal (via Vulkan)"
-msgstr "Metal (über Vulkan)"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Immediate (no V-Sync)"
-msgstr "Sofort (kein V-Sync)"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "FIFO (V-Sync)"
-msgstr "FIFO (V-Sync)"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "FIFO relaxed (adaptive V-Sync)"
-msgstr "FIFO gelockert (adaptives V-Sync)"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Adaptive V-Sync"
-msgstr "Adaptives V-Sync"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Leave it to the headset"
-msgstr "Dem Headset überlassen"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "Mac-style"
-msgstr "Mac-Stil"
+msgstr ""
 
 #: src/state/rosemary_options.rs
 msgid "System"
-msgstr "System"
+msgstr ""
 
 #: src/state.rs
 msgid "Rosemary default"
-msgstr "Standard von Rosemary"
+msgstr ""
 
 #: src/state.rs
 msgid "Same as Player"
-msgstr "Wie beim Player"
+msgstr ""
 
 #: src/state.rs
 msgid "Your settings file was unreadable, so everything starts from the defaults."
-msgstr "Deine Einstellungsdatei war nicht lesbar, deshalb beginnt alles mit den Standardwerten."
+msgstr ""
 
 #: src/state.rs
 msgid "These settings had unknown values and went back to their defaults: {names}."
-msgstr "Diese Einstellungen hatten unbekannte Werte und stehen wieder auf Standard: {names}."
+msgstr ""
 
 #: src/state.rs
 msgid "{what_happened} The old file is kept at {path}."
-msgstr "{what_happened} Die alte Datei liegt unter {path}."
+msgstr ""
 
 #: src/state.rs
 msgid "{path} couldn't be opened ({error}), so everything starts from the defaults."
-msgstr "{path} ließ sich nicht öffnen ({error}), deshalb beginnt alles mit den Standardwerten."
+msgstr ""
 
 #: src/theme.rs
 msgid "Your own video"
-msgstr "Dein eigenes Video"
+msgstr ""
 
 #: src/xylarblox.rs
 msgid "Servers"
-msgstr "Server"
+msgstr ""
+
