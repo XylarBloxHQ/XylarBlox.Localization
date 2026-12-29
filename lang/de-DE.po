@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
-"PO-Revision-Date: 2026-12-28 20:49\n"
+"PO-Revision-Date: 2026-12-29 01:55\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -589,24 +589,24 @@ msgstr ""
 
 #: src/components/update_banner.rs
 msgid "XylarBlox {version} is out"
-msgstr ""
+msgstr "Xylarblox {version} ist erschienen"
 
 #: src/components/window_controls.rs
 #: src/pages/roblox_menu/mod.rs
 msgid "Minimize"
-msgstr ""
+msgstr "Minimieren"
 
 #: src/components/window_controls.rs
 msgid "Maximize or restore"
-msgstr ""
+msgstr "Maximieren oder wiederherstellen"
 
 #: src/localization.rs
 msgid "System language"
-msgstr ""
+msgstr "Systemsprache"
 
 #: src/pages/home/playtime_label.rs
 msgid "{time} in game"
-msgstr ""
+msgstr "{Time} im Spiel"
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Played for {time}"
