@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
-"PO-Revision-Date: 2026-12-28 20:49\n"
+"PO-Revision-Date: 2026-12-29 02:26\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -378,64 +378,64 @@ msgstr "Versuchen Sie es erneut"
 
 #: src/components/error_dialog.rs
 msgid "That didn't work"
-msgstr ""
+msgstr "Das hat nicht funktioniert. "
 
 #: src/components/error_dialog.rs
 msgid "{app} didn't open"
-msgstr ""
+msgstr "{app} wurde nicht geöffnet"
 
 #: src/components/error_dialog.rs
 msgid "Show logs"
-msgstr ""
+msgstr "Protokolle anzeigen"
 
 #: src/components/file_row.rs
 msgid "None selected"
-msgstr ""
+msgstr "Keine ausgewählt "
 
 #: src/components/file_row.rs
 #: src/pages/settings/support.rs
 msgid "Clear"
-msgstr ""
+msgstr "Leeren"
 
 #: src/components/file_row.rs
 msgid "Pick a file"
-msgstr ""
+msgstr "Wählen Sie eine Datei aus."
 
 #: src/components/file_row.rs
 msgid "Pick a folder"
-msgstr ""
+msgstr "Wählen Sie ein Ordner aus."
 
 #: src/components/ignored_flag_icon.rs
 msgid "Not on Roblox's allowlist, so it does nothing"
-msgstr ""
+msgstr "Steht nicht auf der Zulassungsliste von Roblox, also bewirkt es nichts. "
 
 #: src/components/launch_window.rs
 msgid "Starting {app}"
-msgstr ""
+msgstr "{app} startet"
 
 #: src/components/logs_dialog.rs
 msgid "Nothing Here Yet"
-msgstr ""
+msgstr "Hier ist noch nichts. "
 
 #: src/components/logs_dialog.rs
 msgid "Start Roblox and its output appears here."
-msgstr ""
+msgstr "Starte Roblox und seine Ausgabe erscheint hier. "
 
 #: src/components/logs_dialog.rs
 msgid "Copy everything, without cookies and join tickets"
-msgstr ""
+msgstr "Alles kopieren, ohne Cookies und tritt die Tickets bei"
 
 #: src/components/logs_dialog.rs
 msgid "Logs copied"
-msgstr ""
+msgstr "Protokolle kopiert "
 
 #: src/components/logs_dialog.rs
 msgid "Find in the logs"
-msgstr ""
+msgstr "In den Protokollen suchen"
 
 #: src/components/logs_dialog.rs
 msgid "Find (Ctrl+F)"
-msgstr ""
+msgstr "Suche (Strg+F) "
 
 #: src/components/logs_dialog.rs
 #: src/pages/home/logs_button.rs
@@ -444,191 +444,191 @@ msgstr "Protokolle"
 
 #: src/components/open_link_dialog.rs
 msgid "Open this Roblox link?"
-msgstr ""
+msgstr "Diesen Roblox Link öffnen?"
 
 #: src/components/open_link_dialog.rs
 msgid "A website or another app wants to open {destination}. Continue only if you just clicked it yourself."
-msgstr ""
+msgstr "Eine Website oder eine andere App möchte {destination} öffnen. Fahre nur fort, wenn du selbst gerade darauf geklickt hast."
 
 #: src/components/open_link_dialog.rs
 msgid "Ignore"
-msgstr ""
+msgstr "Ignorieren "
 
 #: src/components/open_link_dialog.rs
 #: src/pages/settings/mods/folder.rs
 #: src/pages/settings/windows_checkup.rs
 msgid "Open"
-msgstr ""
+msgstr "Öffnen"
 
 #: src/components/play_action.rs
 msgid "Roblox is already running."
-msgstr ""
+msgstr "Roblox läuft bereits."
 
 #: src/components/play_action.rs
 msgid "Roblox Studio is already running."
-msgstr ""
+msgstr "Roblox Studio läuft bereits."
 
 #: src/components/play_action.rs
 msgid "That runner isn't on this computer. Pick a different one in Settings."
-msgstr ""
+msgstr "Dieser Runner ist auf diesem Computer nicht vorhanden. Wähle in den Einstellungen einen anderen aus."
 
 #: src/components/play_action.rs
 msgid "Get Roblox"
-msgstr ""
+msgstr "Roblox herunterladen"
 
 #: src/components/play_action.rs
 msgid "Get Roblox Studio"
-msgstr ""
+msgstr "Roblox Studio herunterladen"
 
 #: src/components/play_action.rs
 #: src/pages/home/macos_play_button.rs
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
 msgid "Play"
-msgstr ""
+msgstr "Spielen"
 
 #: src/components/play_action.rs
 msgid "Opening…"
-msgstr ""
+msgstr "Wird geöffnet..."
 
 #: src/components/play_action.rs
 msgid "Stop"
-msgstr ""
+msgstr "Beenden"
 
 #: src/components/play_action.rs
 msgid "Stopping…"
-msgstr ""
+msgstr "Wird beendet..."
 
 #: src/components/roblox_status.rs
 msgid "{app} is running"
-msgstr ""
+msgstr "{App} wird ausgeführt"
 
 #: src/components/roblox_status.rs
 msgid "Open the installed {app} application"
-msgstr ""
+msgstr "Die installierte App {app} öffnen"
 
 #: src/components/roblox_status.rs
 msgid "Starting"
-msgstr ""
+msgstr "Wird gestartet"
 
 #: src/components/roblox_status.rs
 msgid "Opening {app}…"
-msgstr ""
+msgstr "{App} wird geöffnet..."
 
 #: src/components/roblox_status.rs
 msgid "Playing {game}"
-msgstr ""
+msgstr "Spielt {game}"
 
 #: src/components/roblox_status.rs
 msgid "Playing a game"
-msgstr ""
+msgstr "Spielt gerade ein Spiel"
 
 #: src/components/roblox_status.rs
 msgid "{app} isn't on this computer yet"
-msgstr ""
+msgstr "{App} ist auf diesem Computer noch nicht "
 
 #: src/components/settings_search.rs
 msgid "Find a setting"
-msgstr ""
+msgstr "Einstellungen suchen"
 
 #: src/components/settings_search.rs
 msgid "Ctrl+F"
-msgstr ""
+msgstr "Strg+F"
 
 #: src/components/settings_search.rs
 msgid "Nothing found"
-msgstr ""
+msgstr "Nichts gefunden"
 
 #: src/components/settings_search.rs
 msgid "Expert options only show up here once they're turned on in General."
-msgstr ""
+msgstr "Expertenoptionen werden hier erst angezeigt, wenn sie unter „Allgemein“ aktiviert wurden."
 
 #: src/components/switch_roblox_dialog.rs
 msgid "{running} is already open"
-msgstr ""
+msgstr "{Running} ist bereits geöffnet."
 
 #: src/components/switch_roblox_dialog.rs
 msgid "XylarBlox can close it and open {destination} instead. Whatever you haven't saved is lost."
-msgstr ""
+msgstr "XylarBlox kann es schließen und stattdessen {destination} öffnen. Alles, was du nicht gespeichert hast, geht verloren."
 
 #: src/components/switch_roblox_dialog.rs
 msgid "Stay here"
-msgstr ""
+msgstr "Hier bleiben"
 
 #: src/components/switch_roblox_dialog.rs
 msgid "Close and open"
-msgstr ""
+msgstr "Schließen und öffnen"
 
 #: src/components/tray/linux.rs
 msgid "Recent games"
-msgstr ""
+msgstr "Zuletzt gespielte Spiele"
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 #: src/state/launch_mode.rs
 msgid "Show the launcher"
-msgstr ""
+msgstr "Der Launcher anzeigen"
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 #: src/pages/roblox_menu/mod.rs
 #: src/xylarblox.rs
 msgid "Settings"
-msgstr ""
+msgstr "Einstellungen"
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 msgid "Quit"
-msgstr ""
+msgstr "Beenden"
 
 #: src/components/update_banner.rs
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/updates.rs
 msgid "Update"
-msgstr ""
+msgstr " Aktualisieren"
 
 #: src/components/update_banner.rs
 msgid "XylarBlox {version} is out"
-msgstr ""
+msgstr "Xylarblox {version} ist erschienen"
 
 #: src/components/window_controls.rs
 #: src/pages/roblox_menu/mod.rs
 msgid "Minimize"
-msgstr ""
+msgstr "Minimieren"
 
 #: src/components/window_controls.rs
 msgid "Maximize or restore"
-msgstr ""
+msgstr "Maximieren oder wiederherstellen"
 
 #: src/localization.rs
 msgid "System language"
-msgstr ""
+msgstr "Systemsprache"
 
 #: src/pages/home/playtime_label.rs
 msgid "{time} in game"
-msgstr ""
+msgstr "{Time} im Spiel"
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Played for {time}"
-msgstr ""
+msgstr "{Time} lang gespielt"
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Games you play show up here."
-msgstr ""
+msgstr "Die Spiele, die du spielst, werden hier angezeigt. "
 
 #: src/pages/roblox_menu/activity.rs
 #: src/state/server_history.rs
 msgid "Place {number}"
-msgstr ""
+msgstr "Platz {number}"
 
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
 msgid "Location unknown"
-msgstr ""
+msgstr "Ort unbekannt "
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Same server"
-msgstr ""
+msgstr "Derselbe Server "
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Going back to that server…"
