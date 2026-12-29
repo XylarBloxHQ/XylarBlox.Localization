@@ -32,4 +32,15 @@ Everything is in `lang/`, with one file per language:
 | :---: | :---: |
 | [<img src="https://github.com/mrmariixx.png?size=96" width="64" alt=""><br>**Mrmariix**](https://github.com/mrmariixx) | [<img src="https://github.com/KingAR1000.png?size=96" width="64" alt=""><br>**KingAR1000**](https://github.com/KingAR1000) |
 
+Translated by:
+
+| Who | Language |
+| --- | --- |
+| [Benja Notto Contrera (KrossStars)](https://crowdin.com/profile/KrossStars) | Spanish and Argentine Spanish |
+| [May&lt;3 (mayonezzexe)](https://crowdin.com/profile/mayonezzexe) | Polish |
+| [Ninjas Dibo (ItzMulti)](https://crowdin.com/profile/ItzMulti) | German |
+| [Lutz Müller (Horst12309)](https://crowdin.com/profile/Horst12309) | German |
+| [Miki ciaoSonoMichi2022 (michitaliano131l)](https://crowdin.com/profile/michitaliano131l) | Italian |
+| [Cloaker](https://crowdin.com/profile/Cloaker) | Turkish |
+
 Thanks to everyone who translates on [Crowdin](https://crowdin.com/project/xylarblox) too.

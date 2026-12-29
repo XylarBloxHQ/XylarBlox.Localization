@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: xylarblox\n"
+"Project-Id-Version: XylarBlox\n"
 "Report-Msgid-Bugs-To: https://github.com/XylarBloxHQ/XylarBlox/issues\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -13,7 +13,6 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: Spanish, Argentina\n"
 "Language: es_AR\n"
-"PO-Revision-Date: 2026-12-28 23:16\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
@@ -111,6 +110,10 @@ msgstr "El worker de Configuración paró inesperadamente"
 msgid "Invalid server identifier"
 msgstr "Identificador de server invalido"
 
+#: src/backend/memory_limit.rs
+msgid "Roblox went over your memory limit, so XylarBlox closed it."
+msgstr "Roblox se pasó de tu límite de memoria, así que XylarBlox lo cerró."
+
 #: src/backend/prefix.rs
 msgid "Refreshing the Darwin base to {newer_release}"
 msgstr "Refrescando la Darwin base a {newer_release}"
@@ -151,6 +154,31 @@ msgstr "Estás en"
 msgid "This server runs in {location}"
 msgstr "Este server corre en {location}"
 
+#: src/backend/side_windows.rs
+#: src/backend.rs
+msgid "Your runner is missing. Pick a different one in Settings."
+msgstr "No tenés un runner. Elegí otro en Ajustes."
+
+#: src/backend/side_windows.rs
+msgid "Preparing the other account"
+msgstr "Preparando la otra cuenta"
+
+#: src/backend/side_windows.rs
+msgid "Roblox was closed in the meantime, so the other account wasn't opened."
+msgstr "Roblox se cerró mientras tanto, así que la otra cuenta no se abrió."
+
+#: src/backend/side_windows.rs
+msgid "The other account's sign-in couldn't be unlocked. Unlock your keyring and try again."
+msgstr "No se pudo desbloquear la sesión de la otra cuenta. Desbloqueá tu llavero y probá otra vez."
+
+#: src/backend/side_windows.rs
+msgid "The window playing as {account} closed by itself."
+msgstr "La ventana que jugaba como {account} se cerró sola."
+
+#: src/backend/studio_mcp.rs
+msgid "Install Roblox Studio in XylarBlox first."
+msgstr "Instalá primero Roblox Studio en XylarBlox."
+
 #: src/backend/updater/appimage.rs
 msgid "Fetching XylarBlox {version}"
 msgstr "Consiguiendo la version {version} de XylarBlox"
@@ -162,10 +190,6 @@ msgstr "Verificando la descarga"
 #: src/backend/updater.rs
 msgid "Flatpak keeps this copy up to date"
 msgstr "Flatpak mantiene esta copia actualizada"
-
-#: src/backend/updater.rs
-msgid "Your package manager keeps this copy up to date"
-msgstr "Tu gestor de paquetes mantiene esta copia actualizada"
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
@@ -190,6 +214,10 @@ msgstr "El chequeo de la actualización falló"
 #: src/backend/updater.rs
 msgid "Updating has to wait until Roblox is closed and XylarBlox is idle."
 msgstr "Tenés que esperar para actualizar hasta que Roblox se cierre y XylarBlox no esté haciendo nada."
+
+#: src/backend/updater.rs
+msgid "XylarBlox couldn't restart ({error}). Close it and open it again to see the change."
+msgstr "XylarBlox no pudo reiniciarse ({error}). Cerralo y abrilo de nuevo para ver el cambio."
 
 #: src/backend/vpn_guard.rs
 msgid "Your VPN disconnected, so XylarBlox closed Roblox."
@@ -257,10 +285,6 @@ msgid "Looking up the newest {app} release"
 msgstr "Buscando la versión más nueva de {app}"
 
 #: src/backend.rs
-msgid "Your runner is missing. Pick a different one in Settings."
-msgstr "No tenés un runner. Elegí otro en Ajustes."
-
-#: src/backend.rs
 msgid "The Studio runner is missing. Pick a different one in Settings."
 msgstr "Falta un runner para Studio. Elegí otro en Ajustes."
 
@@ -269,6 +293,7 @@ msgid "That runner isn't on this computer yet. Install it first."
 msgstr "Ese runner no está en esta PC todavía. Instalalo primero, salame."
 
 #: src/components/cancel_button.rs
+#: src/pages/downloads/mod.rs
 #: src/pages/settings/account.rs
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Cancel"
@@ -294,6 +319,7 @@ msgstr "Salir de los dos"
 #: src/components/error_dialog.rs
 #: src/components/window_controls.rs
 #: src/pages/roblox_menu/mod.rs
+#: src/pages/settings/account.rs
 #: src/pages/settings/custom_flags/transfer.rs
 #: src/pages/settings/game_mode.rs
 #: src/pages/settings/mangohud.rs
@@ -454,6 +480,7 @@ msgid "Ignore"
 msgstr "Ignorar"
 
 #: src/components/open_link_dialog.rs
+#: src/pages/settings/account.rs
 #: src/pages/settings/mods/folder.rs
 #: src/pages/settings/windows_checkup.rs
 msgid "Open"
@@ -590,6 +617,18 @@ msgstr "Actualizar"
 msgid "XylarBlox {version} is out"
 msgstr "La versión {version} de XylarBlox acaba de salir"
 
+#: src/components/video_backdrop.rs
+msgid "This video is no longer there. Pick another one."
+msgstr "Este video ya no está ahí. Elegí otro."
+
+#: src/components/video_backdrop.rs
+msgid "Your system's GTK can't play videos. The AppImage of XylarBlox can."
+msgstr "El GTK de tu sistema no puede reproducir videos. La AppImage de XylarBlox sí puede."
+
+#: src/components/video_backdrop.rs
+msgid "This video can't be played here. Try an MP4 or WebM, or install GStreamer's video plugins (gst-plugins-good and gst-libav)."
+msgstr "Este video no se puede reproducir acá. Probá con un MP4 o WebM, o instalá los plugins de video de GStreamer (gst-plugins-good y gst-libav)."
+
 #: src/components/window_controls.rs
 #: src/pages/roblox_menu/mod.rs
 msgid "Minimize"
@@ -602,6 +641,73 @@ msgstr "Maximizar o restaurar"
 #: src/localization.rs
 msgid "System language"
 msgstr "Idioma del Sistema"
+
+#: src/pages/downloads/mod.rs
+msgid "Download"
+msgstr "Descargar"
+
+#: src/pages/downloads/mod.rs
+msgid "Writing to disk"
+msgstr "Escribiendo en el disco"
+
+#: src/pages/downloads/mod.rs
+msgid "Download speed"
+msgstr "Velocidad de descarga"
+
+#: src/pages/downloads/mod.rs
+msgid "Storage"
+msgstr "Almacenamiento"
+
+#: src/pages/downloads/mod.rs
+msgid "Nothing is downloading"
+msgstr "No se está descargando nada"
+
+#: src/pages/downloads/mod.rs
+#: src/xylarblox.rs
+msgid "Downloads"
+msgstr "Descargas"
+
+#: src/pages/downloads/mod.rs
+msgid "Downloading  {percent}%  {time}"
+msgstr "Descargando  {percent}%  {time}"
+
+#: src/pages/downloads/mod.rs
+msgid "Downloaded {done} of {size}"
+msgstr "{done} de {size} descargados"
+
+#: src/pages/downloads/mod.rs
+msgid "Written {size}"
+msgstr "{size} escritos"
+
+#: src/pages/downloads/mod.rs
+msgid "{free} free of {size}"
+msgstr "{free} libres de {size}"
+
+#: src/pages/home/join_box.rs
+msgid "Search a game or paste a link"
+msgstr "Buscá un juego o pegá un enlace"
+
+#: src/pages/home/join_box.rs
+#: src/pages/roblox_menu/games.rs
+msgid "No games found."
+msgstr "No se encontraron juegos."
+
+#: src/pages/home/join_box.rs
+#: src/pages/roblox_menu/games.rs
+msgid "{players} playing"
+msgstr "{players} jugando"
+
+#: src/pages/home/join_box.rs
+msgid "Roblox didn't answer. Check your connection."
+msgstr "Roblox no respondió. Revisá tu conexión."
+
+#: src/pages/home/join_box.rs
+msgid "Jump back in"
+msgstr "Volvé a jugar"
+
+#: src/pages/home/join_box.rs
+msgid "Roblox can't open this link."
+msgstr "Roblox no puede abrir este enlace."
 
 #: src/pages/home/playtime_label.rs
 msgid "{time} in game"
@@ -695,14 +801,6 @@ msgid "Search games"
 msgstr "Buscar juegos"
 
 #: src/pages/roblox_menu/games.rs
-msgid "No games found."
-msgstr "No se encontraron juegos."
-
-#: src/pages/roblox_menu/games.rs
-msgid "{players} playing"
-msgstr "{players} jugando"
-
-#: src/pages/roblox_menu/games.rs
 msgid "Starting the game…"
 msgstr "Arrancando el juego…"
 
@@ -719,10 +817,8 @@ msgid "Nothing found."
 msgstr "No se encontró nada."
 
 #: src/pages/roblox_menu/marketplace.rs
-msgid "{item}\n"
-"Opens on roblox.com, where you can buy it"
-msgstr "{item}\n"
-"Abre en roblox.com, donde podés comprarlo"
+msgid "{item}\nOpens on roblox.com, where you can buy it"
+msgstr "{item}\nAbre en roblox.com, donde podés comprarlo"
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Free"
@@ -918,6 +1014,14 @@ msgid "Account"
 msgstr "Cuenta"
 
 #: src/pages/settings/account.rs
+msgid "Play side by side"
+msgstr "Jugar en paralelo"
+
+#: src/pages/settings/account.rs
+msgid "Start Roblox, then open your other accounts in windows of their own"
+msgstr "Iniciá Roblox y después abrí tus otras cuentas en ventanas propias"
+
+#: src/pages/settings/account.rs
 msgid "Play as"
 msgstr "Jugar como"
 
@@ -963,10 +1067,65 @@ msgid "The saved session is erased, so Roblox asks you to sign in next time."
 msgstr "La sesión guardada se borra, así que Roblox te pide que inicies sesión la próxima vez."
 
 #: src/pages/settings/advanced.rs
-msgid "⚠️ Expert options\n"
-"A wrong value here can stop Roblox or XylarBlox from working."
-msgstr "⚠️ Opciones expertas\n"
-"Un valor mal puesto acá puede impedir que Roblox o XylarBlox funcionen."
+msgid "⚠️ Expert options\nA wrong value here can stop Roblox or XylarBlox from working."
+msgstr "⚠️ Opciones expertas\nUn valor mal puesto acá puede impedir que Roblox o XylarBlox funcionen."
+
+#: src/pages/settings/ai_tools.rs
+msgid "Lets an AI tool see and change the place you have open in Studio. In Studio, open the Assistant, then its settings, and turn on Studio as an MCP server. Only connect tools you trust."
+msgstr "Permite que una herramienta de IA vea y cambie el place que tenés abierto en Studio. En Studio, abrí el Assistant, después sus ajustes, y activá Studio como servidor MCP. Conectá solo herramientas en las que confíes."
+
+#: src/pages/settings/ai_tools.rs
+msgid "AI tools (MCP)"
+msgstr "Herramientas de IA (MCP)"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Install Roblox Studio first."
+msgstr "Instalá primero Roblox Studio."
+
+#: src/pages/settings/ai_tools.rs
+#: src/pages/settings/controller_access.rs
+msgid "This needs a newer Rosemary. Update it, then come back here."
+msgstr "Esto necesita un Rosemary más nuevo. Actualizalo y volvé acá."
+
+#: src/pages/settings/ai_tools.rs
+msgid "Not found on this computer"
+msgstr "No se encontró en esta computadora"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Not connected to Studio"
+msgstr "Sin conexión con Studio"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Connected to Studio"
+msgstr "Conectado a Studio"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Disconnect"
+msgstr "Desconectar"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Connect"
+msgstr "Conectar"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Other tools"
+msgstr "Otras herramientas"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Cursor, Gemini CLI, Windsurf and others that read MCP settings"
+msgstr "Cursor, Gemini CLI, Windsurf y otras que leen ajustes de MCP"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Show settings"
+msgstr "Mostrar ajustes"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Settings for your AI tool"
+msgstr "Ajustes para tu herramienta de IA"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Paste this into the tool's MCP settings, then restart it with Studio open:"
+msgstr "Pegá esto en los ajustes de MCP de la herramienta y reiniciala con Studio abierto:"
 
 #: src/pages/settings/bound_rows.rs
 msgid "None"
@@ -991,6 +1150,22 @@ msgstr "Conceder acceso a los runners de Butter"
 #: src/pages/settings/butter_access.rs
 msgid "Paste this into a terminal, then reopen XylarBlox to see Butter's runners:"
 msgstr "Pegá esto en una terminal, luego volvé a abrir XylarBlox para ver los runners de Butter:"
+
+#: src/pages/settings/controller_access.rs
+msgid "Connected controllers"
+msgstr "Joysticks conectados"
+
+#: src/pages/settings/controller_access.rs
+msgid "None right now. Plug one in or pair it before you start Roblox."
+msgstr "Ninguno por ahora. Conectá o emparejá uno antes de iniciar Roblox."
+
+#: src/pages/settings/controller_access.rs
+msgid "Stick deadzone (%)"
+msgstr "Zona muerta de los sticks (%)"
+
+#: src/pages/settings/controller_access.rs
+msgid "Raise it if your character walks by itself. 0 is off"
+msgstr "Subila si tu personaje camina solo. 0 la desactiva"
 
 #: src/pages/settings/controller_access.rs
 msgid "Controllers"
@@ -1427,12 +1602,12 @@ msgid "Same"
 msgstr "Mismo"
 
 #: src/pages/settings/gamescope.rs
-msgid "Always capture the mouse"
-msgstr "Capturar siempre el mouse"
+msgid "Let the mouse leave the game"
+msgstr "Dejar que el mouse salga del juego"
 
 #: src/pages/settings/gamescope.rs
-msgid "Try this if the camera stops at the edge of the screen"
-msgstr "Probá esto si la cámara se para en el borde de la pantalla"
+msgid "For a second screen. The camera and shift lock can jump"
+msgstr "Para una segunda pantalla. La cámara y el shift lock pueden saltar"
 
 #: src/pages/settings/gamescope.rs
 msgid "Adaptive sync (VRR)"
@@ -1545,6 +1720,10 @@ msgstr "Idioma"
 msgid "Changes the next time XylarBlox starts"
 msgstr "Cambia la próxima vez que XylarBlox arranca"
 
+#: src/pages/settings/language.rs
+msgid "XylarBlox reopens in the new language"
+msgstr "XylarBlox se vuelve a abrir en el nuevo idioma"
+
 #: src/pages/settings/launch_wrapper.rs
 msgid "A command placed in front of Rosemary, such as gamemoderun or gamescope -f --. Combine as many as you like."
 msgstr "Un comando puesto adelante de Rosemary, como gamemoderun o gamescope -f --. Combiná cuántos se te canten."
@@ -1562,10 +1741,8 @@ msgid "MangoHud needs a Flatpak extension"
 msgstr "MangoHud necesita una extensión de Flatpak"
 
 #: src/pages/settings/mangohud.rs
-msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n"
-"{command}"
-msgstr "El MangoHud de tu sistema no se puede alcanzar desde Flatpak. Añadí la extensión, después reabrí XylarBlox:\n\n"
-"{command}"
+msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n{command}"
+msgstr "El MangoHud de tu sistema no se puede alcanzar desde Flatpak. Añadí la extensión, después reabrí XylarBlox:\n\n{command}"
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Pointer"
@@ -1639,9 +1816,45 @@ msgstr "Tipografía"
 msgid "Game font"
 msgstr "Fuente del juego"
 
-#: src/pages/settings/performance.rs
-msgid "Keeps more compiled shaders. With a separate graphics card and six or more cores, also holds the fastest power profile and keeps Roblox's threads ready between frames"
-msgstr "Mantiene más shaders compilados. Con una tarjeta gráfica separada y seis o más núcleos, también tiene el perfil de máximo rendimiento y mantiene los hilos de Roblox listos entre frames"
+#: src/pages/settings/neural_rendering.rs
+msgid "NVIDIA's neural rendering redraws light and materials on the finished picture. It's about looks, not FPS: expect fewer frames and more delay. It works on Gamescope's picture, so nothing inside Roblox is changed."
+msgstr "El renderizado neuronal de NVIDIA redibuja la luz y los materiales sobre la imagen terminada. Es cuestión de aspecto, no de FPS: esperá menos cuadros y más retraso. Trabaja sobre la imagen de Gamescope, así que no se cambia nada adentro de Roblox."
+
+#: src/pages/settings/neural_rendering.rs
+msgid "DLSS 5 (EXPERIMENTAL)"
+msgstr "DLSS 5 (EXPERIMENTAL)"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Use DLSS 5"
+msgstr "Usar DLSS 5"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Only for NVIDIA RTX graphics cards"
+msgstr "Solo para placas de video NVIDIA RTX"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Not available in the Flatpak"
+msgstr "No disponible en el Flatpak"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Install DLSS5VKLayer first"
+msgstr "Instalá primero DLSS5VKLayer"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Turn on Play inside Gamescope first"
+msgstr "Activá primero Jugar dentro de Gamescope"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Start the DLSS5VKLayer helper before you play"
+msgstr "Iniciá el asistente de DLSS5VKLayer antes de jugar"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Get DLSS5VKLayer"
+msgstr "Conseguir DLSS5VKLayer"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Made by bmitch87, not by XylarBlox or NVIDIA. You also need NVIDIA's own files, which neither project includes"
+msgstr "Hecho por bmitch87, no por XylarBlox ni NVIDIA. También necesitás los archivos propios de NVIDIA, que ninguno de los dos proyectos incluye"
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on the fastest graphics card, unless you already chose one, and stops Windows from slowing it down to save power"
@@ -1657,20 +1870,16 @@ msgid "Performance boost"
 msgstr "Empujón de rendimiento"
 
 #: src/pages/settings/performance.rs
-msgid "Ultra Performance"
-msgstr "Ultra Rendimiento"
+msgid "Runs Roblox on your separate graphics card, holds the fastest power profile and keeps Roblox's threads ready between frames"
+msgstr "Ejecuta Roblox en tu placa de video dedicada, mantiene el perfil de energía más rápido y tiene listos los hilos de Roblox entre cuadros"
 
 #: src/pages/settings/performance.rs
-msgid "Simpler graphics that keep lights and shadows: low textures, simpler shapes, no grass and no antialiasing. Overrides conflicting FastFlags"
-msgstr "Gráficos más simples que mantienen luces y sombras: texturas bajas, formas simples, sin pasto y sin antialiasing. Sobreescribe las FastFlags actuales que conflictuen con el."
+msgid "Runs Roblox on your separate graphics card and remembers more compiled shaders"
+msgstr "Ejecuta Roblox en tu placa de video dedicada y recuerda más shaders compilados"
 
 #: src/pages/settings/performance.rs
-msgid "Low-end PC"
-msgstr "PC del Gobierno"
-
-#: src/pages/settings/performance.rs
-msgid "For laptops with little memory or built-in graphics: the lowest quality, a plain sky, no shadows and less memory used"
-msgstr "Para laptops que tienen poca memoria o gráficos integrados: la calidad más baja, un cielo plano, sin sombras y menos memoria usada"
+msgid "Remembers more compiled shaders, so games you know stutter less. On built-in graphics don't expect more FPS"
+msgstr "Recuerda más shaders compilados, así los juegos que conocés se traban menos. Con gráficos integrados no esperes más FPS"
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox normally sees your whole disk. This leaves it only its own folders, so uploads from your PC won't find your files. Not used for Studio or VR"
@@ -1973,6 +2182,14 @@ msgstr "FPS del Jugador solicitado. El cliente y el modo de presentación determ
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Your FPS cap"
 msgstr "Tu límite de FPS"
+
+#: src/pages/settings/roblox_settings/frame_rate.rs
+msgid "Your screen ({fps})"
+msgstr "Tu pantalla ({fps})"
+
+#: src/pages/settings/roblox_settings/frame_rate.rs
+msgid "Adaptive sync ({fps})"
+msgstr "Sincronización adaptativa ({fps})"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "In-game settings"
@@ -2432,6 +2649,14 @@ msgid "Come back after the game"
 msgstr "Volver después de la partida"
 
 #: src/pages/settings/session.rs
+msgid "Close Roblox when I leave a game"
+msgstr "Cerrar Roblox cuando salgo de un juego"
+
+#: src/pages/settings/session.rs
+msgid "Instead of going back to Roblox's home. Teleports don't count"
+msgstr "En vez de volver al inicio de Roblox. Los teletransportes no cuentan"
+
+#: src/pages/settings/session.rs
 msgid "Playtime counter"
 msgstr "Contador de tiempo de juego"
 
@@ -2456,8 +2681,8 @@ msgid "CPU core limit"
 msgstr "Límite del núcleo de CPU"
 
 #: src/pages/settings/session.rs
-msgid "Experimental. 0 means no limit"
-msgstr "Experimental. 0 significa sin límite"
+msgid "Experimental. Takes the fastest cores first. 0 means no limit"
+msgstr "Experimental. Usa primero los núcleos más rápidos. 0 significa sin límite"
 
 #: src/pages/settings/session.rs
 msgid "Video memory (MB)"
@@ -2466,6 +2691,14 @@ msgstr "Memoria de vídeo (MB)"
 #: src/pages/settings/session.rs
 msgid "0 is automatic. A higher number can sharpen blurry textures on integrated graphics"
 msgstr "0 es automático. Un número mayor puede afinar texturas borrosas en gráficos integrados"
+
+#: src/pages/settings/session.rs
+msgid "Memory limit (MB)"
+msgstr "Límite de memoria (MB)"
+
+#: src/pages/settings/session.rs
+msgid "Closes Roblox before it fills your memory and freezes the PC. 0 means no limit"
+msgstr "Cierra Roblox antes de que llene tu memoria y congele la PC. 0 significa sin límite"
 
 #: src/pages/settings/studio.rs
 msgid "Which Rosemary build starts Studio."
@@ -2514,6 +2747,70 @@ msgstr "Buscar actualizaciones"
 #: src/pages/settings/updates.rs
 msgid "Version"
 msgstr "Versión"
+
+#: src/pages/settings/video_theme.rs
+msgid "Your video"
+msgstr "Tu video"
+
+#: src/pages/settings/video_theme.rs
+msgid "Get the video"
+msgstr "Conseguir el video"
+
+#: src/pages/settings/video_theme.rs
+msgid "{theme} needs its video once ({size} MB)"
+msgstr "{theme} necesita su video una sola vez ({size} MB)"
+
+#: src/pages/settings/video_theme.rs
+msgid "Waiting for the download. The theme starts by itself when it's done"
+msgstr "Esperando la descarga. El tema arranca solo cuando termine"
+
+#: src/pages/settings/video_theme.rs
+msgid "Opens its page on MoeWalls. Press Download there and XylarBlox does the rest"
+msgstr "Abre su página en MoeWalls. Tocá Download ahí y XylarBlox hace el resto"
+
+#: src/pages/settings/video_theme.rs
+msgid "Opens its page on MoeWalls. Download the video there, then pick the file here"
+msgstr "Abre su página en MoeWalls. Descargá el video ahí y después elegí el archivo acá"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Sharpens and smooths the finished picture. It costs a few FPS. Scroll Lock turns it on and off while you play."
+msgstr "Le da nitidez y suaviza la imagen terminada. Cuesta unos pocos FPS. Bloq Despl lo prende y lo apaga mientras jugás."
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Use vkBasalt"
+msgstr "Usar vkBasalt"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Sharpness (%)"
+msgstr "Nitidez (%)"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Smooth jagged edges"
+msgstr "Suavizar bordes dentados"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "SMAA, before the sharpening"
+msgstr "SMAA, antes de la nitidez"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Shaders"
+msgstr "Shaders"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Using your own effects from {file}"
+msgstr "Usando tus propios efectos de {file}"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Works with the Metal renderer"
+msgstr "Funciona con el renderizador Metal"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Install vkBasalt with your package manager first"
+msgstr "Instalá primero vkBasalt con tu gestor de paquetes"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Needs the Metal renderer, chosen under Graphics"
+msgstr "Necesita el renderizador Metal, que se elige en Gráficos"
 
 #: src/pages/settings/vr.rs
 msgid "Play in VR"
@@ -2759,7 +3056,10 @@ msgstr "{what_happened} El archivo antiguo se mantiene en {path}."
 msgid "{path} couldn't be opened ({error}), so everything starts from the defaults."
 msgstr "{path} no se pudo abrir ({error}), así que todo arranca con lo que está por defecto."
 
+#: src/theme.rs
+msgid "Your own video"
+msgstr "Tu propio video"
+
 #: src/xylarblox.rs
 msgid "Servers"
 msgstr "Servidores"
-

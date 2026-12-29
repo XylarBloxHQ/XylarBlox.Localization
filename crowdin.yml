@@ -1,3 +1,7 @@
 files:
   - source: /lang/en-US.pot
     translation: /lang/%locale%.po
+    languages_mapping:
+      locale:
+        eg: en-gubby
+        uwu: en-uwu

@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: xylarblox\n"
+"Project-Id-Version: XylarBlox\n"
 "Report-Msgid-Bugs-To: https://github.com/XylarBloxHQ/XylarBlox/issues\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -13,87 +13,86 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
-"PO-Revision-Date: 2026-12-28 19:03\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
-msgstr ""
+msgstr "Türkçe"
 
 #: src/backend/account.rs
 msgid "Quit Roblox first. While it's open it would write the session back."
-msgstr ""
+msgstr "Önce Roblox'tan çıkın. Açık kaldığı sürece oturumu geri yazar."
 
 #: src/backend/account.rs
 msgid "Signing out only works for the prefix XylarBlox manages."
-msgstr ""
+msgstr "Oturum kapatma yalnızca XylarBlox'un yönettiği prefix ile çalışır."
 
 #: src/backend/accounts.rs
 msgid "Quit Roblox before you change accounts."
-msgstr ""
+msgstr "Hesap değiştirmeden önce Roblox'tan çıkın."
 
 #: src/backend/accounts.rs
 msgid "Accounts only work with the prefix XylarBlox manages."
-msgstr ""
+msgstr "Hesaplar yalnızca XylarBlox'un yönettiği prefix ile çalışır."
 
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Quit Roblox before you clear its cache."
-msgstr ""
+msgstr "Önbelleğini temizlemeden önce Roblox'tan çıkın."
 
 #: src/backend/cache.rs
 msgid "Only the cache of the prefix XylarBlox manages can be cleared."
-msgstr ""
+msgstr "Yalnızca XylarBlox'un yönettiği prefix'in önbelleği temizlenebilir."
 
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Emptying the Roblox cache"
-msgstr ""
+msgstr "Roblox önbelleği boşaltılıyor"
 
 #: src/backend/desktop_entries.rs
 msgid "Shows the XylarBlox window"
-msgstr ""
+msgstr "XylarBlox penceresini gösterir"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox"
-msgstr ""
+msgstr "Doğrudan Roblox'a girer"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox Studio"
-msgstr ""
+msgstr "Doğrudan Roblox Studio'ya girer"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into this Roblox game"
-msgstr ""
+msgstr "Doğrudan bu Roblox oyununa girer"
 
 #: src/backend/destination.rs
 msgid "Searching {region_label} for a server"
-msgstr ""
+msgstr "{region_label} bölgesinde sunucu aranıyor"
 
 #: src/backend/diagnostics.rs
 msgid "Gathering diagnostics"
-msgstr ""
+msgstr "Tanılama bilgileri toplanıyor"
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
 msgid "Handle Roblox links"
-msgstr ""
+msgstr "Roblox bağlantılarını aç"
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
 msgid "Handle Roblox Studio links"
-msgstr ""
+msgstr "Roblox Studio bağlantılarını aç"
 
 #: src/backend/handlers.rs
 msgid "Handle place files"
-msgstr ""
+msgstr "Place dosyalarını aç"
 
 #: src/backend/handlers.rs
 msgid "The Play button on roblox.com (roblox:// and roblox-player:)"
-msgstr ""
+msgstr "roblox.com'daki Oyna düğmesi (roblox:// ve roblox-player:)"
 
 #: src/backend/handlers.rs
 msgid "Edit in Studio and Studio sign-in (roblox-studio: and roblox-studio-auth:)"
-msgstr ""
+msgstr "Studio'da Düzenle ve Studio oturum açma (roblox-studio: ve roblox-studio-auth:)"
 
 #: src/backend/handlers.rs
 msgid "Double-clicking an .rbxl or .rbxlx file starts Roblox Studio"
@@ -101,107 +100,136 @@ msgstr ".rbxl veya .rbxlx dosyasına çift tıklamak Roblox Studio'yu başlatır
 
 #: src/backend/handlers.rs
 msgid "Sends Roblox links to XylarBlox"
-msgstr ""
+msgstr "Roblox bağlantılarını XylarBlox'a gönderir"
 
 #: src/backend/installed_settings.rs
 msgid "Settings worker stopped unexpectedly"
-msgstr ""
+msgstr "Ayar hizmeti beklenmedik şekilde durdu"
 
 #: src/backend/macos.rs
 msgid "Invalid server identifier"
-msgstr ""
+msgstr "Geçersiz sunucu kimliği"
+
+#: src/backend/memory_limit.rs
+msgid "Roblox went over your memory limit, so XylarBlox closed it."
+msgstr "Roblox bellek sınırınızı aştı, bu yüzden XylarBlox onu kapattı."
 
 #: src/backend/prefix.rs
 msgid "Refreshing the Darwin base to {newer_release}"
-msgstr ""
+msgstr "Darwin tabanı {newer_release} sürümüne yenileniyor"
 
 #: src/backend/roblox.rs
 msgid "Fetching the {name} {version} update"
-msgstr ""
+msgstr "{name} {version} güncellemesi indiriliyor"
 
 #: src/backend/roblox.rs
 msgid "Fetching {name} {version}"
-msgstr ""
+msgstr "{name} {version} indiriliyor"
 
 #: src/backend/roblox.rs
 msgid "Moving {name} up to {version}"
-msgstr ""
+msgstr "{name}, {version} sürümüne yükseltiliyor"
 
 #: src/backend/roblox.rs
 msgid "Setting up {name} {version}"
-msgstr ""
+msgstr "{name} {version} kuruluyor"
 
 #: src/backend/roblox.rs
 msgid "Looking for a newer {app}"
-msgstr ""
+msgstr "Daha yeni bir {app} aranıyor"
 
 #: src/backend/roblox_watch.rs
 msgid "Roblox is listening"
-msgstr ""
+msgstr "Roblox dinliyor"
 
 #: src/backend/roblox_watch.rs
 msgid "Your microphone is on"
-msgstr ""
+msgstr "Mikrofonunuz açık"
 
 #: src/backend/server_location.rs
 msgid "You're in"
-msgstr ""
+msgstr "İçeridesiniz"
 
 #: src/backend/server_location.rs
 msgid "This server runs in {location}"
-msgstr ""
+msgstr "Bu sunucu şurada çalışıyor: {location}"
+
+#: src/backend/side_windows.rs
+#: src/backend.rs
+msgid "Your runner is missing. Pick a different one in Settings."
+msgstr "Runner'ınız bulunamadı. Ayarlar'dan başka bir tane seçin."
+
+#: src/backend/side_windows.rs
+msgid "Preparing the other account"
+msgstr "Diğer hesap hazırlanıyor"
+
+#: src/backend/side_windows.rs
+msgid "Roblox was closed in the meantime, so the other account wasn't opened."
+msgstr "Bu sırada Roblox kapandı, bu yüzden diğer hesap açılmadı."
+
+#: src/backend/side_windows.rs
+msgid "The other account's sign-in couldn't be unlocked. Unlock your keyring and try again."
+msgstr "Diğer hesabın oturum bilgisinin kilidi açılamadı. Anahtarlığınızın kilidini açıp tekrar deneyin."
+
+#: src/backend/side_windows.rs
+msgid "The window playing as {account} closed by itself."
+msgstr "{account} olarak oynanan pencere kendiliğinden kapandı."
+
+#: src/backend/studio_mcp.rs
+msgid "Install Roblox Studio in XylarBlox first."
+msgstr "Önce XylarBlox'ta Roblox Studio'yu kurun."
 
 #: src/backend/updater/appimage.rs
 msgid "Fetching XylarBlox {version}"
-msgstr ""
+msgstr "XylarBlox {version} indiriliyor"
 
 #: src/backend/updater/appimage.rs
 msgid "Verifying the download"
-msgstr ""
+msgstr "İndirilen dosya doğrulanıyor"
 
 #: src/backend/updater.rs
 msgid "Flatpak keeps this copy up to date"
-msgstr ""
-
-#: src/backend/updater.rs
-msgid "Your package manager keeps this copy up to date"
-msgstr ""
+msgstr "Bu kopyayı Flatpak güncel tutuyor"
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "Looking for updates…"
-msgstr ""
+msgstr "Güncellemeler aranıyor…"
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "{version} is out"
-msgstr ""
+msgstr "{version} çıktı"
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "You have the newest version"
-msgstr ""
+msgstr "En yeni sürümü kullanıyorsunuz"
 
 #: src/backend/updater.rs
 #: src/backend/windows/updates.rs
 msgid "The update check failed"
-msgstr ""
+msgstr "Güncelleme denetimi başarısız oldu"
 
 #: src/backend/updater.rs
 msgid "Updating has to wait until Roblox is closed and XylarBlox is idle."
 msgstr "Güncelleme için Roblox'un kapanması ve XylarBlox'un boşta olması beklenmelidir."
 
+#: src/backend/updater.rs
+msgid "XylarBlox couldn't restart ({error}). Close it and open it again to see the change."
+msgstr "XylarBlox yeniden başlatılamadı ({error}). Değişikliği görmek için kapatıp yeniden açın."
+
 #: src/backend/vpn_guard.rs
 msgid "Your VPN disconnected, so XylarBlox closed Roblox."
-msgstr ""
+msgstr "VPN bağlantınız kesildi, bu yüzden XylarBlox Roblox'u kapattı."
 
 #: src/backend/vr.rs
 msgid "Choose an installed Rosemary to use VR."
-msgstr ""
+msgstr "VR kullanmak için kurulu bir Rosemary seçin."
 
 #: src/backend/vr.rs
 msgid "Uses {runtime}. Start it and connect the headset before playing."
-msgstr ""
+msgstr "{runtime} kullanılıyor. Oynamadan önce onu başlatın ve başlığı bağlayın."
 
 #: src/backend/vr.rs
 msgid "This build of XylarBlox has no VR library. It's built when clang and lld are installed."
@@ -217,11 +245,11 @@ msgstr "OpenXR yükleyicisi kurulu değil (openxr veya libopenxr-loader1 paketi)
 
 #: src/backend/vr.rs
 msgid "No VR runtime found. Install SteamVR, WiVRn or Monado."
-msgstr ""
+msgstr "VR çalışma ortamı bulunamadı. SteamVR, WiVRn veya Monado kurun."
 
 #: src/backend/windows/handlers.rs
 msgid "The Play button on roblox.com then uses your mods and settings"
-msgstr ""
+msgstr "roblox.com'daki Oyna düğmesi artık modlarınızı ve ayarlarınızı kullanır"
 
 #: src/backend/windows/handlers.rs
 msgid "Edit in Studio and Studio sign-in"
@@ -229,106 +257,104 @@ msgstr "Studio'da Düzenle ve Studio oturum açma"
 
 #: src/backend/windows.rs
 msgid "Preparing {app}"
-msgstr ""
+msgstr "{app} hazırlanıyor"
 
 #: src/backend/windows.rs
 #: src/backend.rs
 msgid "Putting mods in place"
-msgstr ""
+msgstr "Modlar yerleştiriliyor"
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Looking up the newest Rosemary"
-msgstr ""
+msgstr "En yeni Rosemary aranıyor"
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Fetching Rosemary {version}"
-msgstr ""
+msgstr "Rosemary {version} indiriliyor"
 
 #: src/backend/xylarblox_rosemary.rs
 msgid "Extracting Rosemary {version}"
-msgstr ""
+msgstr "Rosemary {version} çıkarılıyor"
 
 #: src/backend.rs
 msgid "Preparing the prefix"
-msgstr ""
+msgstr "Prefix hazırlanıyor"
 
 #: src/backend.rs
 msgid "Looking up the newest {app} release"
-msgstr ""
-
-#: src/backend.rs
-msgid "Your runner is missing. Pick a different one in Settings."
-msgstr ""
+msgstr "En yeni {app} sürümü aranıyor"
 
 #: src/backend.rs
 msgid "The Studio runner is missing. Pick a different one in Settings."
-msgstr ""
+msgstr "Studio runner'ı bulunamadı. Ayarlar'dan başka bir tane seçin."
 
 #: src/backend.rs
 msgid "That runner isn't on this computer yet. Install it first."
-msgstr ""
+msgstr "Bu runner henüz bu bilgisayarda yok. Önce onu kurun."
 
 #: src/components/cancel_button.rs
+#: src/pages/downloads/mod.rs
 #: src/pages/settings/account.rs
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Cancel"
-msgstr ""
+msgstr "İptal"
 
 #: src/components/close_roblox_dialog.rs
 msgid "Quit Roblox as well?"
-msgstr ""
+msgstr "Roblox da kapatılsın mı?"
 
 #: src/components/close_roblox_dialog.rs
 msgid "A game is still open, and it closes together with XylarBlox."
-msgstr ""
+msgstr "Bir oyun hâlâ açık ve XylarBlox ile birlikte kapanacak."
 
 #: src/components/close_roblox_dialog.rs
 msgid "Back to the game"
-msgstr ""
+msgstr "Oyuna dön"
 
 #: src/components/close_roblox_dialog.rs
 msgid "Quit both"
-msgstr ""
+msgstr "İkisini de kapat"
 
 #: src/components/command_dialog.rs
 #: src/components/error_dialog.rs
 #: src/components/window_controls.rs
 #: src/pages/roblox_menu/mod.rs
+#: src/pages/settings/account.rs
 #: src/pages/settings/custom_flags/transfer.rs
 #: src/pages/settings/game_mode.rs
 #: src/pages/settings/mangohud.rs
 msgid "Close"
-msgstr ""
+msgstr "Kapat"
 
 #: src/components/command_dialog.rs
 #: src/pages/settings/custom_flags/transfer.rs
 #: src/pages/settings/mangohud.rs
 msgid "Copy"
-msgstr ""
+msgstr "Kopyala"
 
 #: src/components/custom_ui/mod.rs
 msgid "The page couldn't be opened: {error}"
-msgstr ""
+msgstr "Sayfa açılamadı: {error}"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Join"
-msgstr ""
+msgstr "Katıl"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Close the game you're in first"
-msgstr ""
+msgstr "Önce içinde olduğunuz oyunu kapatın"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Open profile"
-msgstr ""
+msgstr "Profili aç"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Remove {friend} from your friends?"
-msgstr ""
+msgstr "{friend} arkadaşlarınızdan çıkarılsın mı?"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Remove friend"
-msgstr ""
+msgstr "Arkadaşlıktan çıkar"
 
 #: src/components/custom_ui/person_details.rs
 msgid "Friended"
@@ -348,7 +374,7 @@ msgstr "Arkadaşlık İsteği Gönder"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Your games, friends and avatar come from your Roblox account, so this menu needs you to sign in first. Roblox's own sign-in page opens, and this menu comes back when you're done. XylarBlox never sees your password, and your session is only sent to roblox.com."
-msgstr ""
+msgstr "Oyunlarınız, arkadaşlarınız ve avatarınız Roblox hesabınızdan gelir, bu yüzden bu menü için önce oturum açmanız gerekir. Roblox'un kendi oturum açma sayfası açılır, işiniz bitince bu menü geri gelir. XylarBlox parolanızı asla görmez ve oturumunuz yalnızca roblox.com'a gönderilir."
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "You're already signed in to Roblox on this computer. This menu needs that session to show your games, friends and avatar. It's only ever sent to roblox.com."
@@ -360,77 +386,77 @@ msgstr "Tekrar oturum aç"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in to Roblox"
-msgstr ""
+msgstr "Roblox'ta oturum aç"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 #: src/pages/roblox_menu/home.rs
 msgid "Continue"
-msgstr ""
+msgstr "Devam"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Asking Roblox…"
-msgstr ""
+msgstr "Roblox'a soruluyor…"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Try again"
-msgstr ""
+msgstr "Tekrar dene"
 
 #: src/components/error_dialog.rs
 msgid "That didn't work"
-msgstr ""
+msgstr "Olmadı"
 
 #: src/components/error_dialog.rs
 msgid "{app} didn't open"
-msgstr ""
+msgstr "{app} açılmadı"
 
 #: src/components/error_dialog.rs
 msgid "Show logs"
-msgstr ""
+msgstr "Günlükleri göster"
 
 #: src/components/file_row.rs
 msgid "None selected"
-msgstr ""
+msgstr "Seçim yok"
 
 #: src/components/file_row.rs
 #: src/pages/settings/support.rs
 msgid "Clear"
-msgstr ""
+msgstr "Temizle"
 
 #: src/components/file_row.rs
 msgid "Pick a file"
-msgstr ""
+msgstr "Dosya seç"
 
 #: src/components/file_row.rs
 msgid "Pick a folder"
-msgstr ""
+msgstr "Klasör seç"
 
 #: src/components/ignored_flag_icon.rs
 msgid "Not on Roblox's allowlist, so it does nothing"
-msgstr ""
+msgstr "Roblox'un izin listesinde değil, bu yüzden hiçbir şey yapmaz"
 
 #: src/components/launch_window.rs
 msgid "Starting {app}"
-msgstr ""
+msgstr "{app} başlatılıyor"
 
 #: src/components/logs_dialog.rs
 msgid "Nothing Here Yet"
-msgstr ""
+msgstr "Burada Henüz Bir Şey Yok"
 
 #: src/components/logs_dialog.rs
 msgid "Start Roblox and its output appears here."
-msgstr ""
+msgstr "Roblox'u başlatın, çıktısı burada görünür."
 
 #: src/components/logs_dialog.rs
 msgid "Copy everything, without cookies and join tickets"
-msgstr ""
+msgstr "Çerezler ve katılım biletleri hariç her şeyi kopyala"
 
 #: src/components/logs_dialog.rs
 msgid "Logs copied"
-msgstr ""
+msgstr "Günlükler kopyalandı"
 
 #: src/components/logs_dialog.rs
 msgid "Find in the logs"
-msgstr ""
+msgstr "Günlüklerde ara"
 
 #: src/components/logs_dialog.rs
 msgid "Find (Ctrl+F)"
@@ -439,25 +465,26 @@ msgstr "Ara (Ctrl+F)"
 #: src/components/logs_dialog.rs
 #: src/pages/home/logs_button.rs
 msgid "Logs"
-msgstr ""
+msgstr "Günlükler"
 
 #: src/components/open_link_dialog.rs
 msgid "Open this Roblox link?"
-msgstr ""
+msgstr "Bu Roblox bağlantısı açılsın mı?"
 
 #: src/components/open_link_dialog.rs
 msgid "A website or another app wants to open {destination}. Continue only if you just clicked it yourself."
-msgstr ""
+msgstr "Bir web sitesi veya başka bir uygulama {destination} açmak istiyor. Yalnızca az önce kendiniz tıkladıysanız devam edin."
 
 #: src/components/open_link_dialog.rs
 msgid "Ignore"
-msgstr ""
+msgstr "Yok say"
 
 #: src/components/open_link_dialog.rs
+#: src/pages/settings/account.rs
 #: src/pages/settings/mods/folder.rs
 #: src/pages/settings/windows_checkup.rs
 msgid "Open"
-msgstr ""
+msgstr "Aç"
 
 #: src/components/play_action.rs
 msgid "Roblox is already running."
@@ -465,30 +492,30 @@ msgstr "Roblox zaten çalışıyor."
 
 #: src/components/play_action.rs
 msgid "Roblox Studio is already running."
-msgstr ""
+msgstr "Roblox Studio zaten çalışıyor."
 
 #: src/components/play_action.rs
 msgid "That runner isn't on this computer. Pick a different one in Settings."
-msgstr ""
+msgstr "Bu runner bu bilgisayarda yok. Ayarlar'dan başka bir tane seçin."
 
 #: src/components/play_action.rs
 msgid "Get Roblox"
-msgstr ""
+msgstr "Roblox'u indir"
 
 #: src/components/play_action.rs
 msgid "Get Roblox Studio"
-msgstr ""
+msgstr "Roblox Studio'yu indir"
 
 #: src/components/play_action.rs
 #: src/pages/home/macos_play_button.rs
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
 msgid "Play"
-msgstr ""
+msgstr "Oyna"
 
 #: src/components/play_action.rs
 msgid "Opening…"
-msgstr ""
+msgstr "Açılıyor…"
 
 #: src/components/play_action.rs
 msgid "Stop"
@@ -496,7 +523,7 @@ msgstr "Durdur"
 
 #: src/components/play_action.rs
 msgid "Stopping…"
-msgstr ""
+msgstr "Durduruluyor…"
 
 #: src/components/roblox_status.rs
 msgid "{app} is running"
@@ -504,11 +531,11 @@ msgstr "{app} çalışıyor"
 
 #: src/components/roblox_status.rs
 msgid "Open the installed {app} application"
-msgstr ""
+msgstr "Kurulu {app} uygulamasını aç"
 
 #: src/components/roblox_status.rs
 msgid "Starting"
-msgstr ""
+msgstr "Başlatılıyor"
 
 #: src/components/roblox_status.rs
 msgid "Opening {app}…"
@@ -516,789 +543,939 @@ msgstr "{app} açılıyor..."
 
 #: src/components/roblox_status.rs
 msgid "Playing {game}"
-msgstr ""
+msgstr "{game} oynuyor"
 
 #: src/components/roblox_status.rs
 msgid "Playing a game"
-msgstr ""
+msgstr "Bir oyun oynuyor"
 
 #: src/components/roblox_status.rs
 msgid "{app} isn't on this computer yet"
-msgstr ""
+msgstr "{app} henüz bu bilgisayarda yok"
 
 #: src/components/settings_search.rs
 msgid "Find a setting"
-msgstr ""
+msgstr "Ayar ara"
 
 #: src/components/settings_search.rs
 msgid "Ctrl+F"
-msgstr ""
+msgstr "Ctrl+F"
 
 #: src/components/settings_search.rs
 msgid "Nothing found"
-msgstr ""
+msgstr "Hiçbir şey bulunamadı"
 
 #: src/components/settings_search.rs
 msgid "Expert options only show up here once they're turned on in General."
-msgstr ""
+msgstr "Uzman seçenekleri burada yalnızca Genel bölümünden açılınca görünür."
 
 #: src/components/switch_roblox_dialog.rs
 msgid "{running} is already open"
-msgstr ""
+msgstr "{running} zaten açık"
 
 #: src/components/switch_roblox_dialog.rs
 msgid "XylarBlox can close it and open {destination} instead. Whatever you haven't saved is lost."
-msgstr ""
+msgstr "XylarBlox onu kapatıp yerine {destination} açabilir. Kaydetmediğiniz her şey kaybolur."
 
 #: src/components/switch_roblox_dialog.rs
 msgid "Stay here"
-msgstr ""
+msgstr "Burada kal"
 
 #: src/components/switch_roblox_dialog.rs
 msgid "Close and open"
-msgstr ""
+msgstr "Kapat ve aç"
 
 #: src/components/tray/linux.rs
 msgid "Recent games"
-msgstr ""
+msgstr "Son oyunlar"
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 #: src/state/launch_mode.rs
 msgid "Show the launcher"
-msgstr ""
+msgstr "Başlatıcıyı göster"
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 #: src/pages/roblox_menu/mod.rs
 #: src/xylarblox.rs
 msgid "Settings"
-msgstr ""
+msgstr "Ayarlar"
 
 #: src/components/tray/linux.rs
 #: src/components/tray/windows.rs
 msgid "Quit"
-msgstr ""
+msgstr "Çık"
 
 #: src/components/update_banner.rs
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/updates.rs
 msgid "Update"
-msgstr ""
+msgstr "Güncelle"
 
 #: src/components/update_banner.rs
 msgid "XylarBlox {version} is out"
-msgstr ""
+msgstr "XylarBlox {version} çıktı"
+
+#: src/components/video_backdrop.rs
+msgid "This video is no longer there. Pick another one."
+msgstr "Bu video artık yok. Başka bir tane seçin."
+
+#: src/components/video_backdrop.rs
+msgid "Your system's GTK can't play videos. The AppImage of XylarBlox can."
+msgstr "Sisteminizdeki GTK video oynatamıyor. XylarBlox'un AppImage sürümü oynatabilir."
+
+#: src/components/video_backdrop.rs
+msgid "This video can't be played here. Try an MP4 or WebM, or install GStreamer's video plugins (gst-plugins-good and gst-libav)."
+msgstr "Bu video burada oynatılamıyor. MP4 veya WebM deneyin ya da GStreamer'ın video eklentilerini kurun (gst-plugins-good ve gst-libav)."
 
 #: src/components/window_controls.rs
 #: src/pages/roblox_menu/mod.rs
 msgid "Minimize"
-msgstr ""
+msgstr "Simge durumuna küçült"
 
 #: src/components/window_controls.rs
 msgid "Maximize or restore"
-msgstr ""
+msgstr "Büyüt veya geri yükle"
 
 #: src/localization.rs
 msgid "System language"
-msgstr ""
+msgstr "Sistem dili"
+
+#: src/pages/downloads/mod.rs
+msgid "Download"
+msgstr "İndir"
+
+#: src/pages/downloads/mod.rs
+msgid "Writing to disk"
+msgstr "Diske yazılıyor"
+
+#: src/pages/downloads/mod.rs
+msgid "Download speed"
+msgstr "İndirme hızı"
+
+#: src/pages/downloads/mod.rs
+msgid "Storage"
+msgstr "Depolama"
+
+#: src/pages/downloads/mod.rs
+msgid "Nothing is downloading"
+msgstr "Şu anda inen bir şey yok"
+
+#: src/pages/downloads/mod.rs
+#: src/xylarblox.rs
+msgid "Downloads"
+msgstr "İndirmeler"
+
+#: src/pages/downloads/mod.rs
+msgid "Downloading  {percent}%  {time}"
+msgstr "İndiriliyor  %{percent}  {time}"
+
+#: src/pages/downloads/mod.rs
+msgid "Downloaded {done} of {size}"
+msgstr "{done} / {size} indirildi"
+
+#: src/pages/downloads/mod.rs
+msgid "Written {size}"
+msgstr "{size} yazıldı"
+
+#: src/pages/downloads/mod.rs
+msgid "{free} free of {size}"
+msgstr "{size} alanın {free} kadarı boş"
+
+#: src/pages/home/join_box.rs
+msgid "Search a game or paste a link"
+msgstr "Oyun arayın veya bağlantı yapıştırın"
+
+#: src/pages/home/join_box.rs
+#: src/pages/roblox_menu/games.rs
+msgid "No games found."
+msgstr "Oyun bulunamadı."
+
+#: src/pages/home/join_box.rs
+#: src/pages/roblox_menu/games.rs
+msgid "{players} playing"
+msgstr "{players} kişi oynuyor"
+
+#: src/pages/home/join_box.rs
+msgid "Roblox didn't answer. Check your connection."
+msgstr "Roblox yanıt vermedi. Bağlantınızı kontrol edin."
+
+#: src/pages/home/join_box.rs
+msgid "Jump back in"
+msgstr "Kaldığınız yerden devam edin"
+
+#: src/pages/home/join_box.rs
+msgid "Roblox can't open this link."
+msgstr "Roblox bu bağlantıyı açamıyor."
 
 #: src/pages/home/playtime_label.rs
 msgid "{time} in game"
-msgstr ""
+msgstr "Oyunda {time}"
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Played for {time}"
-msgstr ""
+msgstr "{time} oynandı"
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Games you play show up here."
-msgstr ""
+msgstr "Oynadığınız oyunlar burada görünür."
 
 #: src/pages/roblox_menu/activity.rs
 #: src/state/server_history.rs
 msgid "Place {number}"
-msgstr ""
+msgstr "Place {number}"
 
 #: src/pages/roblox_menu/activity.rs
 #: src/pages/servers/history_group.rs
 msgid "Location unknown"
-msgstr ""
+msgstr "Konum bilinmiyor"
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Same server"
-msgstr ""
+msgstr "Aynı sunucu"
 
 #: src/pages/roblox_menu/activity.rs
 msgid "Going back to that server…"
-msgstr ""
+msgstr "O sunucuya dönülüyor…"
 
 #: src/pages/roblox_menu/avatar.rs
 msgid "Open Roblox's own editor"
-msgstr ""
+msgstr "Roblox'un kendi düzenleyicisini aç"
 
 #: src/pages/roblox_menu/avatar.rs
 msgid "You don't have anything here yet."
-msgstr ""
+msgstr "Burada henüz bir şeyiniz yok."
 
 #: src/pages/roblox_menu/captures.rs
 msgid "No captures yet. In a game, take one with Roblox's own capture button and it shows up here."
-msgstr ""
+msgstr "Henüz yakalama yok. Oyunda Roblox'un kendi yakalama düğmesiyle bir tane alın, burada görünür."
 
 #: src/pages/roblox_menu/captures.rs
 msgid "Open this capture"
-msgstr ""
+msgstr "Bu yakalamayı aç"
 
 #: src/pages/roblox_menu/captures.rs
 msgid "The capture couldn't be opened: {error}"
-msgstr ""
+msgstr "Yakalama açılamadı: {error}"
 
 #: src/pages/roblox_menu/friends.rs
 #: src/pages/roblox_menu/mod.rs
 msgid "Friends"
-msgstr ""
+msgstr "Arkadaşlar"
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Requests"
-msgstr ""
+msgstr "İstekler"
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Find people"
-msgstr ""
+msgstr "Kişi bul"
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Search by username"
-msgstr ""
+msgstr "Kullanıcı adına göre ara"
 
 #: src/pages/roblox_menu/friends.rs
 msgid "No friends yet."
-msgstr ""
+msgstr "Henüz arkadaş yok."
 
 #: src/pages/roblox_menu/friends.rs
 msgid "No friend requests waiting."
-msgstr ""
+msgstr "Bekleyen arkadaşlık isteği yok."
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Type at least three letters of a username."
-msgstr ""
+msgstr "Kullanıcı adının en az üç harfini yazın."
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Nobody found."
-msgstr ""
+msgstr "Kimse bulunamadı."
 
 #: src/pages/roblox_menu/friends.rs
 msgid "Decline"
-msgstr ""
+msgstr "Reddet"
 
 #: src/pages/roblox_menu/games.rs
 msgid "Search games"
-msgstr ""
-
-#: src/pages/roblox_menu/games.rs
-msgid "No games found."
-msgstr ""
-
-#: src/pages/roblox_menu/games.rs
-msgid "{players} playing"
-msgstr ""
+msgstr "Oyun ara"
 
 #: src/pages/roblox_menu/games.rs
 msgid "Starting the game…"
-msgstr ""
+msgstr "Oyun başlatılıyor…"
 
 #: src/pages/roblox_menu/home.rs
 msgid "Friends online ({count})"
-msgstr ""
+msgstr "Çevrimiçi arkadaşlar ({count})"
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Search the Marketplace"
-msgstr ""
+msgstr "Pazar'da ara"
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Nothing found."
-msgstr ""
+msgstr "Hiçbir şey bulunamadı."
 
 #: src/pages/roblox_menu/marketplace.rs
-msgid "{item}\n"
-"Opens on roblox.com, where you can buy it"
-msgstr ""
+msgid "{item}\nOpens on roblox.com, where you can buy it"
+msgstr "{item}\nroblox.com'da açılır, oradan satın alabilirsiniz"
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Free"
-msgstr ""
+msgstr "Ücretsiz"
 
 #: src/pages/roblox_menu/marketplace.rs
 msgid "Not for sale"
-msgstr ""
+msgstr "Satılık değil"
 
 #: src/pages/roblox_menu/mod.rs
 #: src/xylarblox.rs
 msgid "Home"
-msgstr ""
+msgstr "Ana sayfa"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Games"
-msgstr ""
+msgstr "Oyunlar"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Marketplace"
-msgstr ""
+msgstr "Pazar"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Avatar"
-msgstr ""
+msgstr "Avatar"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Activity"
-msgstr ""
+msgstr "Etkinlik"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Captures"
-msgstr ""
+msgstr "Yakalamalar"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Maximize"
-msgstr ""
+msgstr "Büyüt"
 
 #: src/pages/roblox_menu/mod.rs
 msgid "Change the card size"
-msgstr ""
+msgstr "Kart boyutunu değiştir"
 
 #: src/pages/roblox_menu/settings.rs
 msgid "XylarBlox settings"
-msgstr ""
+msgstr "XylarBlox ayarları"
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Show or hide the names"
-msgstr ""
+msgstr "Adları göster veya gizle"
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Your Robux"
-msgstr ""
+msgstr "Robux'larınız"
 
 #: src/pages/roblox_menu/sidebar.rs
 msgid "Friends online"
-msgstr ""
+msgstr "Çevrimiçi arkadaşlar"
 
 #: src/pages/roblox_menu/sign_in.rs
 msgid "Sign in first"
-msgstr ""
+msgstr "Önce oturum açın"
 
 #: src/pages/servers/game_menu.rs
 msgid "More"
-msgstr ""
+msgstr "Daha fazla"
 
 #: src/pages/servers/game_menu.rs
 msgid "Unpin"
-msgstr ""
+msgstr "Sabitlemeyi kaldır"
 
 #: src/pages/servers/game_menu.rs
 msgid "Pin to the top"
-msgstr ""
+msgstr "Üste sabitle"
 
 #: src/pages/servers/game_menu.rs
 msgid "Copy link"
-msgstr ""
+msgstr "Bağlantıyı kopyala"
 
 #: src/pages/servers/game_menu.rs
 msgid "Add to the desktop"
-msgstr ""
+msgstr "Masaüstüne ekle"
 
 #: src/pages/servers/game_menu.rs
 msgid "Forget this game"
-msgstr ""
+msgstr "Bu oyunu unut"
 
 #: src/pages/servers/game_menu.rs
 msgid "Remove from app menu"
-msgstr ""
+msgstr "Uygulama menüsünden kaldır"
 
 #: src/pages/servers/game_menu.rs
 msgid "Add to app menu"
-msgstr ""
+msgstr "Uygulama menüsüne ekle"
 
 #: src/pages/servers/history_group.rs
 msgid "Recent servers"
-msgstr ""
+msgstr "Son sunucular"
 
 #: src/pages/servers/history_group.rs
 msgid "Go back to a server you've played on. If it's gone, Roblox puts you in another one."
-msgstr ""
+msgstr "Oynadığınız bir sunucuya geri dönün. Artık yoksa Roblox sizi başka birine yerleştirir."
 
 #: src/pages/servers/history_group.rs
 msgid "Forget all"
-msgstr ""
+msgstr "Hepsini unut"
 
 #: src/pages/servers/history_group.rs
 msgid "Pinned games stay, without their servers"
-msgstr ""
+msgstr "Sabitlenen oyunlar kalır, sunucuları silinir"
 
 #: src/pages/servers/history_group.rs
 msgid "{time} played"
-msgstr ""
+msgstr "{time} oynandı"
 
 #: src/pages/servers/history_group.rs
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Burada henüz bir şey yok"
 
 #: src/pages/servers/history_group.rs
 msgid "Servers appear once you join a game."
-msgstr ""
+msgstr "Bir oyuna katıldığınızda sunucular burada görünür."
 
 #: src/pages/servers/history_group.rs
 msgid "Pinned"
-msgstr ""
+msgstr "Sabitlendi"
 
 #: src/pages/servers/history_group.rs
 msgid "Back to the last server you were in"
-msgstr ""
+msgstr "Bulunduğunuz son sunucuya dönün"
 
 #: src/pages/servers/history_group.rs
 msgid "Rejoin"
-msgstr ""
+msgstr "Yeniden katıl"
 
 #: src/pages/servers/join_by_link_row.rs
 msgid "Paste a game ID, game link or private server link"
-msgstr ""
+msgstr "Oyun kimliği, oyun bağlantısı veya özel sunucu bağlantısı yapıştırın"
 
 #: src/pages/servers/mod.rs
 msgid "Joining"
-msgstr ""
+msgstr "Katılınıyor"
 
 #: src/pages/servers/mod.rs
 msgid "Games you start here look for a server in your region through RoValra (apis.rovalra.com). It learns which game and region you want, never your account."
-msgstr ""
+msgstr "Buradan başlattığınız oyunlar, RoValra (apis.rovalra.com) üzerinden bölgenizde sunucu arar. RoValra hangi oyunu ve bölgeyi istediğinizi öğrenir, hesabınızı asla öğrenmez."
 
 #: src/pages/servers/mod.rs
 msgid "Not available at the moment"
-msgstr ""
+msgstr "Şu anda kullanılamıyor"
 
 #: src/pages/servers/region_row.rs
 msgid "Any"
-msgstr ""
+msgstr "Herhangi biri"
 
 #: src/pages/servers/region_row.rs
 msgid "Server region"
-msgstr ""
+msgstr "Sunucu bölgesi"
 
 #: src/pages/servers/time_since.rs
 msgid "{minutes} min ago"
-msgstr ""
+msgstr "{minutes} dk önce"
 
 #: src/pages/servers/time_since.rs
 msgid "{hours} h ago"
-msgstr ""
+msgstr "{hours} sa önce"
 
 #: src/pages/servers/time_since.rs
 msgid "1 day ago"
-msgstr ""
+msgstr "1 gün önce"
 
 #: src/pages/servers/time_since.rs
 msgid "{days} days ago"
-msgstr ""
+msgstr "{days} gün önce"
 
 #: src/pages/settings/about.rs
 msgid "A launcher for Roblox Player and Studio, with mods, FastFlags and server history."
-msgstr ""
+msgstr "Roblox Player ve Studio için modlu, FastFlag'li ve sunucu geçmişli bir başlatıcı."
 
 #: src/pages/settings/about.rs
 msgid "Roblox Player and Studio for Linux, powered by the macOS client and Rosemary."
-msgstr ""
+msgstr "Linux için Roblox Player ve Studio, macOS istemcisi ve Rosemary ile."
 
 #: src/pages/settings/account.rs
 msgid "Sign out"
-msgstr ""
+msgstr "Oturumu kapat"
 
 #: src/pages/settings/account.rs
 msgid "Roblox account"
-msgstr ""
+msgstr "Roblox hesabı"
 
 #: src/pages/settings/account.rs
 msgid "Account"
-msgstr ""
+msgstr "Hesap"
+
+#: src/pages/settings/account.rs
+msgid "Play side by side"
+msgstr "Yan yana oyna"
+
+#: src/pages/settings/account.rs
+msgid "Start Roblox, then open your other accounts in windows of their own"
+msgstr "Roblox'u başlatın, sonra diğer hesaplarınızı kendi pencerelerinde açın"
 
 #: src/pages/settings/account.rs
 msgid "Play as"
-msgstr ""
+msgstr "Şu hesapla oyna:"
 
 #: src/pages/settings/account.rs
 msgid "Each account keeps its own sign-in"
-msgstr ""
+msgstr "Her hesap kendi oturumunu korur"
 
 #: src/pages/settings/account.rs
 msgid "Add another account, with a name only you see"
-msgstr ""
+msgstr "Yalnızca sizin göreceğiniz bir adla başka bir hesap ekleyin"
 
 #: src/pages/settings/account.rs
 msgid "Remove {account}"
-msgstr ""
+msgstr "{account} hesabını kaldır"
 
 #: src/pages/settings/account.rs
 msgid "Remove {account}?"
-msgstr ""
+msgstr "{account} kaldırılsın mı?"
 
 #: src/pages/settings/account.rs
 msgid "Its saved session is erased from this computer. The Roblox account itself stays."
-msgstr ""
+msgstr "Kayıtlı oturumu bu bilgisayardan silinir. Roblox hesabının kendisi kalır."
 
 #: src/pages/settings/account.rs
 #: src/pages/settings/integration.rs
 msgid "Remove"
-msgstr ""
+msgstr "Kaldır"
 
 #: src/pages/settings/account.rs
 msgid "You're signed in. The session never leaves this computer"
-msgstr ""
+msgstr "Oturumunuz açık. Oturum bilgisi bu bilgisayardan hiç çıkmaz"
 
 #: src/pages/settings/account.rs
 msgid "Signed out"
-msgstr ""
+msgstr "Oturum kapalı"
 
 #: src/pages/settings/account.rs
 msgid "Leave your Roblox account?"
-msgstr ""
+msgstr "Roblox hesabınızdan çıkılsın mı?"
 
 #: src/pages/settings/account.rs
 msgid "The saved session is erased, so Roblox asks you to sign in next time."
-msgstr ""
+msgstr "Kayıtlı oturum silinir, bu yüzden Roblox bir dahaki sefere oturum açmanızı ister."
 
 #: src/pages/settings/advanced.rs
-msgid "⚠️ Expert options\n"
-"A wrong value here can stop Roblox or XylarBlox from working."
-msgstr ""
+msgid "⚠️ Expert options\nA wrong value here can stop Roblox or XylarBlox from working."
+msgstr "⚠️ Uzman seçenekleri\nBuradaki yanlış bir değer Roblox'u veya XylarBlox'u bozabilir."
+
+#: src/pages/settings/ai_tools.rs
+msgid "Lets an AI tool see and change the place you have open in Studio. In Studio, open the Assistant, then its settings, and turn on Studio as an MCP server. Only connect tools you trust."
+msgstr "Bir yapay zekâ aracının Studio'da açık olan place'i görmesini ve değiştirmesini sağlar. Studio'da Assistant'ı, sonra ayarlarını açın ve Studio'yu MCP sunucusu olarak etkinleştirin. Yalnızca güvendiğiniz araçları bağlayın."
+
+#: src/pages/settings/ai_tools.rs
+msgid "AI tools (MCP)"
+msgstr "Yapay zekâ araçları (MCP)"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Install Roblox Studio first."
+msgstr "Önce Roblox Studio'yu kurun."
+
+#: src/pages/settings/ai_tools.rs
+#: src/pages/settings/controller_access.rs
+msgid "This needs a newer Rosemary. Update it, then come back here."
+msgstr "Bunun için daha yeni bir Rosemary gerekir. Güncelleyip buraya geri dönün."
+
+#: src/pages/settings/ai_tools.rs
+msgid "Not found on this computer"
+msgstr "Bu bilgisayarda bulunamadı"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Not connected to Studio"
+msgstr "Studio'ya bağlı değil"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Connected to Studio"
+msgstr "Studio'ya bağlı"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Disconnect"
+msgstr "Bağlantıyı kes"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Connect"
+msgstr "Bağlan"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Other tools"
+msgstr "Diğer araçlar"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Cursor, Gemini CLI, Windsurf and others that read MCP settings"
+msgstr "Cursor, Gemini CLI, Windsurf ve MCP ayarlarını okuyan diğerleri"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Show settings"
+msgstr "Ayarları göster"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Settings for your AI tool"
+msgstr "Yapay zekâ aracınız için ayarlar"
+
+#: src/pages/settings/ai_tools.rs
+msgid "Paste this into the tool's MCP settings, then restart it with Studio open:"
+msgstr "Bunu aracın MCP ayarlarına yapıştırın, sonra Studio açıkken aracı yeniden başlatın:"
 
 #: src/pages/settings/bound_rows.rs
 msgid "None"
-msgstr ""
+msgstr "Yok"
 
 #: src/pages/settings/butter_access.rs
 msgid "Instructions"
-msgstr ""
+msgstr "Yönergeler"
 
 #: src/pages/settings/butter_access.rs
 msgid "Using Butter?"
-msgstr ""
+msgstr "Butter mı kullanıyorsunuz?"
 
 #: src/pages/settings/butter_access.rs
 msgid "Flatpak keeps Butter's runners hidden until you grant access."
-msgstr ""
+msgstr "Siz izin verene kadar Flatpak, Butter'ın runner'larını gizler."
 
 #: src/pages/settings/butter_access.rs
 msgid "Grant access to Butter's runners"
-msgstr ""
+msgstr "Butter'ın runner'larına erişim ver"
 
 #: src/pages/settings/butter_access.rs
 msgid "Paste this into a terminal, then reopen XylarBlox to see Butter's runners:"
-msgstr ""
+msgstr "Bunu bir terminale yapıştırın, sonra Butter'ın runner'larını görmek için XylarBlox'u yeniden açın:"
+
+#: src/pages/settings/controller_access.rs
+msgid "Connected controllers"
+msgstr "Bağlı oyun kolları"
+
+#: src/pages/settings/controller_access.rs
+msgid "None right now. Plug one in or pair it before you start Roblox."
+msgstr "Şu anda yok. Roblox'u başlatmadan önce bir tane takın veya eşleştirin."
+
+#: src/pages/settings/controller_access.rs
+msgid "Stick deadzone (%)"
+msgstr "Çubuk ölü bölgesi (%)"
+
+#: src/pages/settings/controller_access.rs
+msgid "Raise it if your character walks by itself. 0 is off"
+msgstr "Karakteriniz kendi kendine yürüyorsa artırın. 0 kapalı demektir"
 
 #: src/pages/settings/controller_access.rs
 msgid "Controllers"
-msgstr ""
+msgstr "Oyun kolları"
 
 #: src/pages/settings/controller_access.rs
 msgid "Flatpak hides controllers until you grant access."
-msgstr ""
+msgstr "Siz izin verene kadar Flatpak oyun kollarını gizler."
 
 #: src/pages/settings/controller_access.rs
 msgid "Grant access to controllers"
-msgstr ""
+msgstr "Oyun kollarına erişim ver"
 
 #: src/pages/settings/controller_access.rs
 msgid "Paste this into a terminal, then reopen XylarBlox to play with a controller:"
-msgstr ""
+msgstr "Bunu bir terminale yapıştırın, sonra oyun koluyla oynamak için XylarBlox'u yeniden açın:"
 
 #: src/pages/settings/controller_access.rs
 msgid "Revoke access to controllers"
-msgstr ""
+msgstr "Oyun kollarına erişimi kaldır"
 
 #: src/pages/settings/controller_access.rs
 msgid "Paste this into a terminal to hide your devices again, then reopen XylarBlox:"
-msgstr ""
+msgstr "Aygıtlarınızı tekrar gizlemek için bunu bir terminale yapıştırın, sonra XylarBlox'u yeniden açın:"
 
 #: src/pages/settings/custom_flags/flag_rows.rs
 msgid "Delete flag"
-msgstr ""
+msgstr "Flag'i sil"
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Type any flag as NAME=value. Flags outside the allowlist do nothing."
-msgstr ""
+msgstr "İstediğiniz flag'i AD=değer olarak yazın. İzin listesinde olmayan flag'ler hiçbir şey yapmaz."
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Type Studio flags as NAME=value."
-msgstr ""
+msgstr "Studio flag'lerini AD=değer olarak yazın."
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "New flag"
-msgstr ""
+msgstr "Yeni flag"
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Load flags from JSON"
-msgstr ""
+msgstr "Flag'leri JSON'dan yükle"
 
 #: src/pages/settings/custom_flags/mod.rs
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Import"
-msgstr ""
+msgstr "İçe aktar"
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Share flags as JSON"
-msgstr ""
+msgstr "Flag'leri JSON olarak paylaş"
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Export"
-msgstr ""
+msgstr "Dışa aktar"
 
 #: src/pages/settings/custom_flags/mod.rs
 msgid "Your own flags"
-msgstr ""
+msgstr "Kendi flag'leriniz"
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Load FastFlags"
-msgstr ""
+msgstr "FastFlag yükle"
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Paste a list such as {\"FlagName\": value}. It's merged with the flags you have."
-msgstr ""
+msgstr "{\"FlagName\": value} gibi bir liste yapıştırın. Mevcut flag'lerinizle birleştirilir."
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Those flags couldn't be loaded: {error}"
-msgstr ""
+msgstr "Bu flag'ler yüklenemedi: {error}"
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Share FastFlags"
-msgstr ""
+msgstr "FastFlag paylaş"
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Copy the list, or keep it as a file."
-msgstr ""
+msgstr "Listeyi kopyalayın veya dosya olarak saklayın."
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Save as…"
-msgstr ""
+msgstr "Farklı kaydet…"
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Save FastFlags"
-msgstr ""
+msgstr "FastFlag'leri kaydet"
 
 #: src/pages/settings/custom_flags/transfer.rs
 msgid "Saving to {file} failed: {error}"
-msgstr ""
+msgstr "{file} dosyasına kaydedilemedi: {error}"
 
 #: src/pages/settings/desktop.rs
 #: src/pages/settings/macos.rs
 msgid "General"
-msgstr ""
+msgstr "Genel"
 
 #: src/pages/settings/desktop.rs
 msgid "Privacy"
-msgstr ""
+msgstr "Gizlilik"
 
 #: src/pages/settings/desktop.rs
 msgid "Mods"
-msgstr ""
+msgstr "Modlar"
 
 #: src/pages/settings/desktop.rs
 msgid "Integration"
-msgstr ""
+msgstr "Entegrasyon"
 
 #: src/pages/settings/desktop.rs
 msgid "Experimental Features"
-msgstr ""
+msgstr "Deneysel Özellikler"
 
 #: src/pages/settings/desktop.rs
 msgid "Advanced"
-msgstr ""
+msgstr "Gelişmiş"
 
 #: src/pages/settings/discord_access.rs
 msgid "No Discord app is open, so the command covers all supported ones. Open yours and try again to cover just that one."
-msgstr ""
+msgstr "Açık bir Discord uygulaması yok, bu yüzden komut desteklenenlerin hepsini kapsıyor. Yalnızca birini kapsaması için kendinizinkini açıp tekrar deneyin."
 
 #: src/pages/settings/discord_access.rs
 msgid "{app} is open, but Flatpak blocks the connection."
-msgstr ""
+msgstr "{app} açık, ama Flatpak bağlantıyı engelliyor."
 
 #: src/pages/settings/discord_access.rs
 msgid " and "
-msgstr ""
+msgstr " ve "
 
 #: src/pages/settings/discord_access.rs
 msgid "Grant access to Discord"
-msgstr ""
+msgstr "Discord'a erişim ver"
 
 #: src/pages/settings/discord_access.rs
 msgid "{found} Paste this into a terminal, then reopen XylarBlox:"
-msgstr ""
+msgstr "{found} Bunu bir terminale yapıştırın, sonra XylarBlox'u yeniden açın:"
 
 #: src/pages/settings/discord_status.rs
 msgid "Show XylarBlox on Discord"
-msgstr ""
+msgstr "XylarBlox'u Discord'da göster"
 
 #: src/pages/settings/discord_status.rs
 msgid "Off unless you turn it on. Needs the Discord app, not the website"
-msgstr ""
+msgstr "Siz açana kadar kapalıdır. Web sitesi değil, Discord uygulaması gerekir"
 
 #: src/pages/settings/discord_status.rs
 msgid "Game you're playing"
-msgstr ""
+msgstr "Oynadığınız oyun"
 
 #: src/pages/settings/discord_status.rs
 msgid "Its name, creator and picture. Off shows only \"Playing Roblox\""
-msgstr ""
+msgstr "Adı, yapımcısı ve resmi. Kapalıyken yalnızca \"Playing Roblox\" görünür"
 
 #: src/pages/settings/discord_status.rs
 msgid "Hours played"
-msgstr ""
+msgstr "Oynama süresi"
 
 #: src/pages/settings/discord_status.rs
 msgid "Your total time in Roblox through XylarBlox"
-msgstr ""
+msgstr "XylarBlox üzerinden Roblox'ta geçirdiğiniz toplam süre"
 
 #: src/pages/settings/discord_status.rs
 msgid "Link to the game"
-msgstr ""
+msgstr "Oyunun bağlantısı"
 
 #: src/pages/settings/discord_status.rs
 msgid "A button that opens the game's page on Roblox"
-msgstr ""
+msgstr "Oyunun Roblox'taki sayfasını açan bir düğme"
 
 #: src/pages/settings/displays.rs
 msgid "Displays"
-msgstr ""
+msgstr "Ekranlar"
 
 #: src/pages/settings/displays.rs
 msgid "Display"
-msgstr ""
+msgstr "Ekran"
 
 #: src/pages/settings/displays.rs
 msgid "Refresh rate unavailable"
-msgstr ""
+msgstr "Yenileme hızı alınamıyor"
 
 #: src/pages/settings/environment_variables.rs
 msgid "New variable"
-msgstr ""
+msgstr "Yeni değişken"
 
 #: src/pages/settings/environment_variables.rs
 msgid "Environment variables"
-msgstr ""
+msgstr "Ortam değişkenleri"
 
 #: src/pages/settings/environment_variables.rs
 msgid "Handed to Rosemary at launch. Type them as NAME=value."
-msgstr ""
+msgstr "Başlatırken Rosemary'ye verilir. AD=değer olarak yazın."
 
 #: src/pages/settings/environment_variables.rs
 msgid "Use this variable"
-msgstr ""
+msgstr "Bu değişkeni kullan"
 
 #: src/pages/settings/environment_variables.rs
 msgid "Delete variable"
-msgstr ""
+msgstr "Değişkeni sil"
 
 #: src/pages/settings/experimental.rs
 msgid "Play opens a light menu made by XylarBlox instead of Roblox's own home. Roblox only starts when you pick a game. Nothing inside Roblox is changed."
-msgstr ""
+msgstr "Oyna, Roblox'un kendi ana sayfası yerine XylarBlox'un hazırladığı hafif bir menü açar. Roblox yalnızca bir oyun seçtiğinizde başlar. Roblox'un içinde hiçbir şey değişmez."
 
 #: src/pages/settings/experimental.rs
 msgid "Restoring makes Play open Roblox again. Resetting also forgets every choice you made in the menu."
-msgstr ""
+msgstr "Geri yükleyince Oyna yeniden Roblox'u açar. Sıfırlayınca menüde yaptığınız tüm seçimler de unutulur."
 
 #: src/pages/settings/experimental.rs
 msgid "Custom Roblox UI (BETA)"
-msgstr ""
+msgstr "Özel Roblox Arayüzü (BETA)"
 
 #: src/pages/settings/experimental.rs
 msgid "Enable Custom UI"
-msgstr ""
+msgstr "Özel Arayüzü Etkinleştir"
 
 #: src/pages/settings/experimental.rs
 msgid "Asks you to sign in to Roblox before it opens"
-msgstr ""
+msgstr "Açılmadan önce Roblox'ta oturum açmanızı ister"
 
 #: src/pages/settings/experimental.rs
 msgid "Use my Roblox sign-in"
-msgstr ""
+msgstr "Roblox oturumumu kullan"
 
 #: src/pages/settings/experimental.rs
 msgid "The menu can't open without it. It's the session Roblox saved here, and it's only sent to roblox.com"
-msgstr ""
+msgstr "Menü bu olmadan açılamaz. Roblox'un burada kaydettiği oturumdur ve yalnızca roblox.com'a gönderilir"
 
 #: src/pages/settings/experimental.rs
 msgid "Restore Original UI"
-msgstr ""
+msgstr "Özgün Arayüzü Geri Yükle"
 
 #: src/pages/settings/experimental.rs
 msgid "Reset Configuration"
-msgstr ""
+msgstr "Yapılandırmayı Sıfırla"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Geometry"
-msgstr ""
+msgstr "Geometri"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance"
-msgstr ""
+msgstr "Model ayrıntı mesafesi"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 1 to 2"
-msgstr ""
+msgstr "Model ayrıntı mesafesi, düzey 1'den 2'ye"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 2 to 3"
-msgstr ""
+msgstr "Model ayrıntı mesafesi, düzey 2'den 3'e"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Model detail distance, level 3 to 4"
-msgstr ""
+msgstr "Model ayrıntı mesafesi, düzey 3'ten 4'e"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Rendering"
-msgstr ""
+msgstr "Görüntü oluşturma"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Let Roblox handle Alt+Enter"
-msgstr ""
+msgstr "Alt+Enter'ı Roblox yönetsin"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Use the texture quality below"
-msgstr ""
+msgstr "Aşağıdaki doku kalitesini kullan"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Texture level"
-msgstr ""
+msgstr "Doku düzeyi"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "MSAA samples"
-msgstr ""
+msgstr "MSAA örnekleri"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Ignore DPI scaling"
-msgstr ""
+msgstr "DPI ölçeklemesini yok say"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Plain gray sky"
-msgstr ""
+msgstr "Düz gri gökyüzü"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Freeze voxel lighting"
-msgstr ""
+msgstr "Voxel ışıklandırmasını dondur"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Fixed graphics level"
-msgstr ""
+msgstr "Sabit grafik düzeyi"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass distance, maximum"
-msgstr ""
+msgstr "Çim mesafesi, en fazla"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass distance, minimum"
-msgstr ""
+msgstr "Çim mesafesi, en az"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "User interface"
-msgstr ""
+msgstr "Kullanıcı arayüzü"
 
 #: src/pages/settings/fast_flag_allowlist.rs
 msgid "Grass sway with reduced motion"
-msgstr ""
+msgstr "Azaltılmış harekette çim sallanması"
 
 #: src/pages/settings/fast_flags.rs
 #: src/pages/settings/roblox_settings/choices.rs
@@ -1306,564 +1483,599 @@ msgstr ""
 #: src/state/mods.rs
 #: src/state/rosemary_options.rs
 msgid "Default"
-msgstr ""
+msgstr "Varsayılan"
 
 #: src/pages/settings/fast_flags.rs
 msgid "On"
-msgstr ""
+msgstr "Açık"
 
 #: src/pages/settings/fast_flags.rs
 msgid "Off"
-msgstr ""
+msgstr "Kapalı"
 
 #: src/pages/settings/fast_flags.rs
 msgid "See the allowlist"
-msgstr ""
+msgstr "İzin listesine bak"
 
 #: src/pages/settings/fast_flags.rs
 msgid "Tweaks written to ClientAppSettings.json at every launch. Roblox accepts only the flags on its allowlist."
-msgstr ""
+msgstr "Her başlatmada ClientAppSettings.json dosyasına yazılan ince ayarlar. Roblox yalnızca izin listesindeki flag'leri kabul eder."
 
 #: src/pages/settings/fast_flags.rs
 msgid "Use a whole number. Blank means default"
-msgstr ""
+msgstr "Tam sayı kullanın. Boş bırakmak varsayılan demektir"
 
 #: src/pages/settings/game_mode.rs
 msgid "Install GameMode first"
-msgstr ""
+msgstr "Önce GameMode'u kurun"
 
 #: src/pages/settings/game_mode.rs
 msgid "Asks the system for full speed while you play. Needs the gamemode package from your system"
-msgstr ""
+msgstr "Siz oynarken sistemden tam hız ister. Sisteminizdeki gamemode paketi gerekir"
 
 #: src/pages/settings/game_mode.rs
 msgid "Paste this into a terminal, restart the computer, then turn GameMode on here:"
-msgstr ""
+msgstr "Bunu bir terminale yapıştırın, bilgisayarı yeniden başlatın, sonra GameMode'u buradan açın:"
 
 #: src/pages/settings/game_mode.rs
 msgid "Install the gamemode package from your system's software source, then turn GameMode on here."
-msgstr ""
+msgstr "gamemode paketini sisteminizin yazılım kaynağından kurun, sonra GameMode'u buradan açın."
 
 #: src/pages/settings/gamescope.rs
 msgid "Runs Roblox in its own small display that you control. Not used for Studio or VR"
-msgstr ""
+msgstr "Roblox'u sizin denetlediğiniz küçük bir ekranın içinde çalıştırır. Studio veya VR için kullanılmaz"
 
 #: src/pages/settings/gamescope.rs
 msgid "Needs the gamescope package, which isn't installed"
-msgstr ""
+msgstr "Kurulu olmayan gamescope paketi gerekir"
 
 #: src/pages/settings/gamescope.rs
 msgid "Extra Gamescope options"
-msgstr ""
+msgstr "Ek Gamescope seçenekleri"
 
 #: src/pages/settings/gamescope.rs
 msgid "My screen"
-msgstr ""
+msgstr "Ekranım"
 
 #: src/pages/settings/gamescope.rs
 msgid "Play inside Gamescope"
-msgstr ""
+msgstr "Gamescope içinde oyna"
 
 #: src/pages/settings/gamescope.rs
 msgid "Window type"
-msgstr ""
+msgstr "Pencere türü"
 
 #: src/pages/settings/gamescope.rs
 msgid "Super+F switches while playing, unless your desktop uses it"
-msgstr ""
+msgstr "Masaüstünüz kullanmıyorsa oynarken Super+F ile değişir"
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscaling"
-msgstr ""
+msgstr "Ölçek yükseltme"
 
 #: src/pages/settings/gamescope.rs
 msgid "Roblox draws at one size and Gamescope shows it at another"
-msgstr ""
+msgstr "Roblox bir boyutta çizer, Gamescope başka bir boyutta gösterir"
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscale method"
-msgstr ""
+msgstr "Ölçek yükseltme yöntemi"
 
 #: src/pages/settings/gamescope.rs
 msgid "Sharpness"
-msgstr ""
+msgstr "Keskinlik"
 
 #: src/pages/settings/gamescope.rs
 msgid "Game resolution"
-msgstr ""
+msgstr "Oyun çözünürlüğü"
 
 #: src/pages/settings/gamescope.rs
 msgid "What Roblox draws. Lower is faster"
-msgstr ""
+msgstr "Roblox'un çizdiği boyut. Düşük olan daha hızlıdır"
 
 #: src/pages/settings/gamescope.rs
 msgid "Upscale resolution"
-msgstr ""
+msgstr "Yükseltilmiş çözünürlük"
 
 #: src/pages/settings/gamescope.rs
 msgid "What you see. Empty follows your screen"
-msgstr ""
+msgstr "Gördüğünüz boyut. Boşsa ekranınızı izler"
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS limiter"
-msgstr ""
+msgstr "FPS sınırlayıcı"
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS while playing"
-msgstr ""
+msgstr "Oynarken FPS"
 
 #: src/pages/settings/gamescope.rs
 msgid "Screen rate"
-msgstr ""
+msgstr "Ekran hızı"
 
 #: src/pages/settings/gamescope.rs
 msgid "FPS in the background"
-msgstr ""
+msgstr "Arka planda FPS"
 
 #: src/pages/settings/gamescope.rs
 msgid "Same"
-msgstr ""
+msgstr "Aynı"
 
 #: src/pages/settings/gamescope.rs
-msgid "Always capture the mouse"
-msgstr ""
+msgid "Let the mouse leave the game"
+msgstr "Fare oyundan çıkabilsin"
 
 #: src/pages/settings/gamescope.rs
-msgid "Try this if the camera stops at the edge of the screen"
-msgstr ""
+msgid "For a second screen. The camera and shift lock can jump"
+msgstr "İkinci ekranı olanlar için. Kamera ve shift lock sıçrayabilir"
 
 #: src/pages/settings/gamescope.rs
 msgid "Adaptive sync (VRR)"
-msgstr ""
+msgstr "Uyarlanabilir eşitleme (VRR)"
 
 #: src/pages/settings/gamescope.rs
 msgid "Needs a screen and a desktop that support it"
-msgstr ""
+msgstr "Bunu destekleyen bir ekran ve masaüstü gerekir"
 
 #: src/pages/settings/gamescope.rs
 #: src/pages/settings/performance.rs
 #: src/pages/settings/privacy.rs
 msgid "Changes apply the next time Roblox starts."
-msgstr ""
+msgstr "Değişiklikler Roblox bir sonraki açılışında geçerli olur."
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "My presets"
-msgstr ""
+msgstr "Ön ayarlarım"
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Name the settings below to bring them back in one click"
-msgstr ""
+msgstr "Aşağıdaki ayarlara bir ad verin, tek tıkla geri getirin"
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Click one to use it"
-msgstr ""
+msgstr "Kullanmak için birine tıklayın"
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "In use"
-msgstr ""
+msgstr "Kullanımda"
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Remove this preset"
-msgstr ""
+msgstr "Bu ön ayarı kaldır"
 
 #: src/pages/settings/gamescope_presets.rs
 msgid "Save the current settings as"
-msgstr ""
+msgstr "Geçerli ayarları şu adla kaydet"
 
 #: src/pages/settings/general.rs
 #: src/pages/settings/macos.rs
 msgid "App theme"
-msgstr ""
+msgstr "Uygulama teması"
 
 #: src/pages/settings/general.rs
 msgid "Font"
-msgstr ""
+msgstr "Yazı tipi"
 
 #: src/pages/settings/general.rs
 msgid "Wide stretches titles and buttons. Works with every theme"
-msgstr ""
+msgstr "Geniş, başlıkları ve düğmeleri uzatır. Her temayla çalışır"
 
 #: src/pages/settings/general.rs
 msgid "On startup"
-msgstr ""
+msgstr "Başlangıçta"
 
 #: src/pages/settings/general.rs
 msgid "The tray icon always brings you back here"
-msgstr ""
+msgstr "Tepsi simgesi sizi her zaman buraya getirir"
 
 #: src/pages/settings/general.rs
 msgid "Stay in the tray"
-msgstr ""
+msgstr "Tepside kal"
 
 #: src/pages/settings/general.rs
 msgid "Closing the window leaves XylarBlox running"
-msgstr ""
+msgstr "Pencereyi kapatınca XylarBlox çalışmaya devam eder"
 
 #: src/pages/settings/general.rs
 msgid "Expert options"
-msgstr ""
+msgstr "Uzman seçenekleri"
 
 #: src/pages/settings/general.rs
 msgid "Reveals settings that can break things."
-msgstr ""
+msgstr "Bir şeyleri bozabilecek ayarları gösterir."
 
 #: src/pages/settings/integration.rs
 msgid "Default app"
-msgstr ""
+msgstr "Varsayılan uygulama"
 
 #: src/pages/settings/integration.rs
 msgid "Choose what your system hands over to XylarBlox."
-msgstr ""
+msgstr "Sisteminizin XylarBlox'a neleri devredeceğini seçin."
 
 #: src/pages/settings/integration.rs
 msgid "Shortcuts"
-msgstr ""
+msgstr "Kısayollar"
 
 #: src/pages/settings/integration.rs
 msgid "Put launchers in your app menu. The Roblox ones skip this window and go right into the game."
-msgstr ""
+msgstr "Uygulama menünüze başlatıcılar koyun. Roblox olanlar bu pencereyi atlayıp doğrudan oyuna girer."
 
 #: src/pages/settings/integration.rs
 msgid "Game shortcuts"
-msgstr ""
+msgstr "Oyun kısayolları"
 
 #: src/pages/settings/integration.rs
 msgid "Add one from a game's menu on the Servers page."
-msgstr ""
+msgstr "Sunucular sayfasında bir oyunun menüsünden ekleyin."
 
 #: src/pages/settings/integration.rs
 msgid "Add"
-msgstr ""
+msgstr "Ekle"
 
 #: src/pages/settings/language.rs
 msgid "Language"
-msgstr ""
+msgstr "Dil"
 
 #: src/pages/settings/language.rs
 msgid "Changes the next time XylarBlox starts"
-msgstr ""
+msgstr "XylarBlox'un bir sonraki açılışında değişir"
+
+#: src/pages/settings/language.rs
+msgid "XylarBlox reopens in the new language"
+msgstr "XylarBlox yeni dilde yeniden açılır"
 
 #: src/pages/settings/launch_wrapper.rs
 msgid "A command placed in front of Rosemary, such as gamemoderun or gamescope -f --. Combine as many as you like."
-msgstr ""
+msgstr "Rosemary'nin önüne konan bir komut, örneğin gamemoderun veya gamescope -f --. İstediğiniz kadarını birleştirin."
 
 #: src/pages/settings/launch_wrapper.rs
 msgid "Launch wrapper"
-msgstr ""
+msgstr "Başlatma sarmalayıcısı"
 
 #: src/pages/settings/mangohud.rs
 msgid "FPS, frame times and GPU load on top of the game"
-msgstr ""
+msgstr "Oyunun üstünde FPS, kare süreleri ve GPU yükü"
 
 #: src/pages/settings/mangohud.rs
 msgid "MangoHud needs a Flatpak extension"
-msgstr ""
+msgstr "MangoHud bir Flatpak uzantısı gerektirir"
 
 #: src/pages/settings/mangohud.rs
-msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n"
-"{command}"
-msgstr ""
+msgid "Your system's MangoHud isn't reachable from a Flatpak. Add the extension, then reopen XylarBlox:\n\n{command}"
+msgstr "Sisteminizdeki MangoHud'a Flatpak içinden erişilemez. Uzantıyı ekleyin, sonra XylarBlox'u yeniden açın:\n\n{command}"
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Pointer"
-msgstr ""
+msgstr "İmleç"
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Changes the in-game mouse pointer"
-msgstr ""
+msgstr "Oyun içindeki fare imlecini değiştirir"
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Your pointer"
-msgstr ""
+msgstr "İmleciniz"
 
 #: src/pages/settings/mods/cursors.rs
 msgid "Cursors"
-msgstr ""
+msgstr "İmleçler"
 
 #: src/pages/settings/mods/folder.rs
 msgid "Load my files"
-msgstr ""
+msgstr "Dosyalarımı yükle"
 
 #: src/pages/settings/mods/folder.rs
 msgid "Replaces Roblox's files with yours at launch"
-msgstr ""
+msgstr "Başlatırken Roblox'un dosyalarını sizinkilerle değiştirir"
 
 #: src/pages/settings/mods/folder.rs
 msgid "Your files"
-msgstr ""
+msgstr "Dosyalarınız"
 
 #: src/pages/settings/mods/folder.rs
 msgid "Textures, sounds and models go in here"
-msgstr ""
+msgstr "Dokular, sesler ve modeller buraya konur"
 
 #: src/pages/settings/mods/folder.rs
 msgid "Your own mods"
-msgstr ""
+msgstr "Kendi modlarınız"
 
 #: src/pages/settings/mods/folder.rs
 msgid "The modifications folder didn't open: {error}"
-msgstr ""
+msgstr "Değişiklikler klasörü açılmadı: {error}"
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Switched off after a crash"
-msgstr ""
+msgstr "Bir çökmeden sonra kapatıldı"
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Roblox stopped working right after you added these."
-msgstr ""
+msgstr "Bunları ekledikten hemen sonra Roblox çalışmayı bıraktı."
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "Re-enable"
-msgstr ""
+msgstr "Yeniden etkinleştir"
 
 #: src/pages/settings/mods/set_aside.rs
 msgid "{unit_name} couldn't be switched back on: {error}"
-msgstr ""
+msgstr "{unit_name} yeniden açılamadı: {error}"
 
 #: src/pages/settings/mods/sounds.rs
 msgid "Sounds"
-msgstr ""
+msgstr "Sesler"
 
 #: src/pages/settings/mods/sounds.rs
 msgid "Old-school footsteps"
-msgstr ""
+msgstr "Eski usul ayak sesleri"
 
 #: src/pages/settings/mods/typography.rs
 msgid "Typography"
-msgstr ""
+msgstr "Yazı"
 
 #: src/pages/settings/mods/typography.rs
 msgid "Game font"
-msgstr ""
+msgstr "Oyun yazı tipi"
 
-#: src/pages/settings/performance.rs
-msgid "Keeps more compiled shaders. With a separate graphics card and six or more cores, also holds the fastest power profile and keeps Roblox's threads ready between frames"
-msgstr ""
+#: src/pages/settings/neural_rendering.rs
+msgid "NVIDIA's neural rendering redraws light and materials on the finished picture. It's about looks, not FPS: expect fewer frames and more delay. It works on Gamescope's picture, so nothing inside Roblox is changed."
+msgstr "NVIDIA'nın sinirsel görüntü oluşturması, bitmiş görüntüdeki ışığı ve malzemeleri yeniden çizer. FPS için değil görünüm içindir: daha az kare ve daha çok gecikme bekleyin. Gamescope'un görüntüsü üzerinde çalışır, yani Roblox'un içinde hiçbir şey değişmez."
+
+#: src/pages/settings/neural_rendering.rs
+msgid "DLSS 5 (EXPERIMENTAL)"
+msgstr "DLSS 5 (DENEYSEL)"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Use DLSS 5"
+msgstr "DLSS 5 kullan"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Only for NVIDIA RTX graphics cards"
+msgstr "Yalnızca NVIDIA RTX ekran kartları için"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Not available in the Flatpak"
+msgstr "Flatpak'te kullanılamaz"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Install DLSS5VKLayer first"
+msgstr "Önce DLSS5VKLayer'ı kurun"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Turn on Play inside Gamescope first"
+msgstr "Önce Gamescope içinde oyna seçeneğini açın"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Start the DLSS5VKLayer helper before you play"
+msgstr "Oynamadan önce DLSS5VKLayer yardımcısını başlatın"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Get DLSS5VKLayer"
+msgstr "DLSS5VKLayer'ı edin"
+
+#: src/pages/settings/neural_rendering.rs
+msgid "Made by bmitch87, not by XylarBlox or NVIDIA. You also need NVIDIA's own files, which neither project includes"
+msgstr "XylarBlox veya NVIDIA değil, bmitch87 yaptı. NVIDIA'nın kendi dosyaları da gerekir, iki proje de bunları içermez"
 
 #: src/pages/settings/performance.rs
 msgid "Runs Roblox on the fastest graphics card, unless you already chose one, and stops Windows from slowing it down to save power"
-msgstr ""
+msgstr "Siz zaten seçmediyseniz Roblox'u en hızlı ekran kartında çalıştırır ve Windows'un güç tasarrufu için onu yavaşlatmasını önler"
 
 #: src/pages/settings/performance.rs
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Performance"
-msgstr ""
+msgstr "Performans"
 
 #: src/pages/settings/performance.rs
 msgid "Performance boost"
-msgstr ""
+msgstr "Performans artışı"
 
 #: src/pages/settings/performance.rs
-msgid "Ultra Performance"
-msgstr ""
+msgid "Runs Roblox on your separate graphics card, holds the fastest power profile and keeps Roblox's threads ready between frames"
+msgstr "Roblox'u ayrı ekran kartınızda çalıştırır, en hızlı güç profilini korur ve kareler arasında Roblox'un iş parçacıklarını hazır tutar"
 
 #: src/pages/settings/performance.rs
-msgid "Simpler graphics that keep lights and shadows: low textures, simpler shapes, no grass and no antialiasing. Overrides conflicting FastFlags"
-msgstr ""
+msgid "Runs Roblox on your separate graphics card and remembers more compiled shaders"
+msgstr "Roblox'u ayrı ekran kartınızda çalıştırır ve daha çok derlenmiş gölgelendirici hatırlar"
 
 #: src/pages/settings/performance.rs
-msgid "Low-end PC"
-msgstr ""
-
-#: src/pages/settings/performance.rs
-msgid "For laptops with little memory or built-in graphics: the lowest quality, a plain sky, no shadows and less memory used"
-msgstr ""
+msgid "Remembers more compiled shaders, so games you know stutter less. On built-in graphics don't expect more FPS"
+msgstr "Daha çok derlenmiş gölgelendirici hatırlar, böylece bildiğiniz oyunlar daha az takılır. Tümleşik grafikte daha fazla FPS beklemeyin"
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox normally sees your whole disk. This leaves it only its own folders, so uploads from your PC won't find your files. Not used for Studio or VR"
-msgstr ""
+msgstr "Roblox normalde tüm diskinizi görür. Bu ayar ona yalnızca kendi klasörlerini bırakır, bu yüzden bilgisayarınızdan yükleme yaparken dosyalarınız bulunmaz. Studio veya VR için kullanılmaz"
 
 #: src/pages/settings/privacy.rs
 msgid "Needs Bubblewrap (the bubblewrap package), which isn't working on this system"
-msgstr ""
+msgstr "Bu sistemde çalışmayan Bubblewrap (bubblewrap paketi) gerekir"
 
 #: src/pages/settings/privacy.rs
 msgid "Protection"
-msgstr ""
+msgstr "Koruma"
 
 #: src/pages/settings/privacy.rs
 msgid "Ask before opening links"
-msgstr ""
+msgstr "Bağlantıları açmadan önce sor"
 
 #: src/pages/settings/privacy.rs
 msgid "Websites can't start Roblox or Studio without your OK. Works for the links XylarBlox handles, under Integration"
-msgstr ""
+msgstr "Web siteleri onayınız olmadan Roblox veya Studio'yu başlatamaz. Entegrasyon bölümünde XylarBlox'un açtığı bağlantılar için geçerlidir"
 
 #: src/pages/settings/privacy.rs
 msgid "Websites can't start Roblox or Studio without your OK"
-msgstr ""
+msgstr "Web siteleri onayınız olmadan Roblox veya Studio'yu başlatamaz"
 
 #: src/pages/settings/privacy.rs
 msgid "Hide my files from Roblox"
-msgstr ""
+msgstr "Dosyalarımı Roblox'tan gizle"
 
 #: src/pages/settings/privacy.rs
 msgid "Cut off desktop services"
-msgstr ""
+msgstr "Masaüstü hizmetlerini kes"
 
 #: src/pages/settings/privacy.rs
 msgid "Also hides keyrings, SSH keys and other apps from Roblox. Links to your browser stop opening"
-msgstr ""
+msgstr "Anahtarlıkları, SSH anahtarlarını ve diğer uygulamaları da Roblox'tan gizler. Tarayıcınıza giden bağlantılar açılmaz olur"
 
 #: src/pages/settings/privacy.rs
 msgid "Lock XylarBlox's folders"
-msgstr ""
+msgstr "XylarBlox'un klasörlerini kilitle"
 
 #: src/pages/settings/privacy.rs
 msgid "Other accounts on this computer can't read your saved Roblox session"
-msgstr ""
+msgstr "Bu bilgisayardaki diğer hesaplar kayıtlı Roblox oturumunuzu okuyamaz"
 
 #: src/pages/settings/privacy.rs
 msgid "Encrypt my saved sign-in"
-msgstr ""
+msgstr "Kayıtlı oturumumu şifrele"
 
 #: src/pages/settings/privacy.rs
 msgid "A copied file can't be used to get into your Roblox account. Your system keeps the key"
-msgstr ""
+msgstr "Kopyalanan bir dosya Roblox hesabınıza girmek için kullanılamaz. Anahtarı sisteminiz saklar"
 
 #: src/pages/settings/privacy.rs
 msgid "No memory dumps"
-msgstr ""
+msgstr "Bellek dökümü yok"
 
 #: src/pages/settings/privacy.rs
 msgid "A Roblox crash can't save its memory, which holds your session, to disk"
-msgstr ""
+msgstr "Roblox çökerse, oturumunuzu da içeren belleğini diske kaydedemez"
 
 #: src/pages/settings/privacy.rs
 msgid "Everything here is optional."
-msgstr ""
+msgstr "Buradaki her şey isteğe bağlıdır."
 
 #: src/pages/settings/privacy.rs
 msgid "Turn on the recommended ones"
-msgstr ""
+msgstr "Önerilenleri aç"
 
 #: src/pages/settings/privacy.rs
 msgid "Also block these addresses, separated by commas"
-msgstr ""
+msgstr "Şu adresleri de engelle, virgülle ayırın"
 
 #: src/pages/settings/privacy.rs
 msgid "Block my microphone"
-msgstr ""
+msgstr "Mikrofonumu engelle"
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox is told this computer has no microphone"
-msgstr ""
+msgstr "Roblox'a bu bilgisayarda mikrofon olmadığı söylenir"
 
 #: src/pages/settings/privacy.rs
 msgid "Tell me when the mic is on"
-msgstr ""
+msgstr "Mikrofon açıkken bana haber ver"
 
 #: src/pages/settings/privacy.rs
 msgid "Shows a notification for as long as Roblox is listening"
-msgstr ""
+msgstr "Roblox dinlediği sürece bir bildirim gösterir"
 
 #: src/pages/settings/privacy.rs
 msgid "Keep my clipboard private"
-msgstr ""
+msgstr "Panomu gizli tut"
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox sees what you copied in other apps only when you press Ctrl+V. Not used for Studio"
-msgstr ""
+msgstr "Roblox, başka uygulamalarda kopyaladıklarınızı yalnızca Ctrl+V'ye bastığınızda görür. Studio için kullanılmaz"
 
 #: src/pages/settings/privacy.rs
 msgid "Hide my computer's name"
-msgstr ""
+msgstr "Bilgisayarımın adını gizle"
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox is told it's called Mac"
-msgstr ""
+msgstr "Roblox'a adının Mac olduğu söylenir"
 
 #: src/pages/settings/privacy.rs
 msgid "What Roblox can see"
-msgstr ""
+msgstr "Roblox'un görebildikleri"
 
 #: src/pages/settings/privacy.rs
 msgid "Blocked this time"
-msgstr ""
+msgstr "Bu sefer engellendi"
 
 #: src/pages/settings/privacy.rs
 msgid "Stop telemetry"
-msgstr ""
+msgstr "Telemetriyi durdur"
 
 #: src/pages/settings/privacy.rs
 msgid "Cuts off Roblox's tracking and crash-report servers"
-msgstr ""
+msgstr "Roblox'un izleme ve çökme raporu sunucularını keser"
 
 #: src/pages/settings/privacy.rs
 msgid "Turn off voice chat"
-msgstr ""
+msgstr "Sesli sohbeti kapat"
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox can't reach its voice service, so your microphone isn't sent to other players"
-msgstr ""
+msgstr "Roblox ses hizmetine ulaşamaz, bu yüzden mikrofonunuz diğer oyunculara gönderilmez"
 
 #: src/pages/settings/privacy.rs
 msgid "Keep Roblox off my home network"
-msgstr ""
+msgstr "Roblox'u ev ağımdan uzak tut"
 
 #: src/pages/settings/privacy.rs
 msgid "Games can't reach your router, printers or other devices. Playing over your own network stops working"
-msgstr ""
+msgstr "Oyunlar yönlendiricinize, yazıcılarınıza veya diğer aygıtlarınıza ulaşamaz. Kendi ağınız üzerinden oynamak çalışmaz olur"
 
 #: src/pages/settings/privacy.rs
 msgid "Only play with my VPN on"
-msgstr ""
+msgstr "Yalnızca VPN'im açıkken oyna"
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox won't start without a WireGuard or OpenVPN connection, and closes if it drops"
-msgstr ""
+msgstr "Roblox, WireGuard veya OpenVPN bağlantısı olmadan başlamaz ve bağlantı koparsa kapanır"
 
 #: src/pages/settings/privacy.rs
 msgid "Connections"
-msgstr ""
+msgstr "Bağlantılar"
 
 #: src/pages/settings/privacy.rs
 msgid "Don't remember servers"
-msgstr ""
+msgstr "Sunucuları hatırlama"
 
 #: src/pages/settings/privacy.rs
 msgid "New servers stay out of the Servers page. Forget all there erases the ones already saved"
-msgstr ""
+msgstr "Yeni sunucular Sunucular sayfasına eklenmez. Oradaki Hepsini unut, kayıtlı olanları siler"
 
 #: src/pages/settings/privacy.rs
 msgid "Clean up after playing"
-msgstr ""
+msgstr "Oynadıktan sonra temizle"
 
 #: src/pages/settings/privacy.rs
 msgid "Deletes Roblox's cache, logs and crash reports when it closes. The next launch downloads more"
-msgstr ""
+msgstr "Roblox kapanınca önbelleğini, günlüklerini ve çökme raporlarını siler. Bir sonraki açılışta daha çok indirme yapılır"
 
 #: src/pages/settings/privacy.rs
 msgid "Delete old logs by itself"
-msgstr ""
+msgstr "Eski günlükleri kendiliğinden sil"
 
 #: src/pages/settings/privacy.rs
 msgid "Roblox's logs disappear after 7 days"
-msgstr ""
+msgstr "Roblox'un günlükleri 7 gün sonra silinir"
 
 #: src/pages/settings/privacy.rs
 msgid "Sign out after playing"
-msgstr ""
+msgstr "Oynadıktan sonra oturumu kapat"
 
 #: src/pages/settings/privacy.rs
 msgid "For shared computers. Roblox asks you to sign in every time"
-msgstr ""
+msgstr "Ortak kullanılan bilgisayarlar için. Roblox her seferinde oturum açmanızı ister"
 
 #: src/pages/settings/privacy.rs
 msgid "Left on this computer"
-msgstr ""
+msgstr "Bu bilgisayarda kalanlar"
 
 #: src/pages/settings/resolution_row.rs
 msgid "Width"
-msgstr ""
+msgstr "Genişlik"
 
 #: src/pages/settings/resolution_row.rs
 msgid "Height"
-msgstr ""
+msgstr "Yükseklik"
 
 #: src/pages/settings/resolution_row.rs
 msgid "Common sizes"
-msgstr ""
+msgstr "Yaygın boyutlar"
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/pages/settings/rosemary_options.rs
@@ -1871,892 +2083,983 @@ msgstr ""
 #: src/state/rosemary_options.rs
 #: src/state.rs
 msgid "Automatic"
-msgstr ""
+msgstr "Otomatik"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Balanced"
-msgstr ""
+msgstr "Dengeli"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Quality"
-msgstr ""
+msgstr "Kalite"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Classic"
-msgstr ""
+msgstr "Klasik"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Follow"
-msgstr ""
+msgstr "Takip"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Orbital"
-msgstr ""
+msgstr "Yörünge"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Camera toggle"
-msgstr ""
+msgstr "Kamera geçişi"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Keyboard and mouse"
-msgstr ""
+msgstr "Klavye ve fare"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Click to move"
-msgstr ""
+msgstr "Tıklayarak hareket et"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Mouse lock switch"
-msgstr ""
+msgstr "Fare kilidi anahtarı"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Card"
-msgstr ""
+msgstr "Kart"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "List"
-msgstr ""
+msgstr "Liste"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Medium"
-msgstr ""
+msgstr "Orta"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Large"
-msgstr ""
+msgstr "Büyük"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Larger"
-msgstr ""
+msgstr "Daha büyük"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Largest"
-msgstr ""
+msgstr "En büyük"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Comfort"
-msgstr ""
+msgstr "Konfor"
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/state/process_priority.rs
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #: src/pages/settings/roblox_settings/choices.rs
 msgid "Expert"
-msgstr ""
+msgstr "Uzman"
 
 #: src/pages/settings/roblox_settings/choices.rs
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Custom"
-msgstr ""
+msgstr "Özel"
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Enter confirms"
-msgstr ""
+msgstr "Enter onaylar"
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Use a whole number between 1 and 2147483647"
-msgstr ""
+msgstr "1 ile 2147483647 arasında bir tam sayı kullanın"
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "FPS cap"
-msgstr ""
+msgstr "FPS sınırı"
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Requested Player FPS. The client and presentation mode determine the achievable rate."
-msgstr ""
+msgstr "İstenen Player FPS değeri. Ulaşılabilecek hızı istemci ve sunum modu belirler."
 
 #: src/pages/settings/roblox_settings/frame_rate.rs
 msgid "Your FPS cap"
-msgstr ""
+msgstr "FPS sınırınız"
+
+#: src/pages/settings/roblox_settings/frame_rate.rs
+msgid "Your screen ({fps})"
+msgstr "Ekranınız ({fps})"
+
+#: src/pages/settings/roblox_settings/frame_rate.rs
+msgid "Adaptive sync ({fps})"
+msgstr "Uyarlanabilir eşitleme ({fps})"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "In-game settings"
-msgstr ""
+msgstr "Oyun içi ayarlar"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Nothing to show until you've played once."
-msgstr ""
+msgstr "Bir kez oynayana kadar gösterilecek bir şey yok."
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Roblox's settings file is unreadable: {reason}"
-msgstr ""
+msgstr "Roblox'un ayar dosyası okunamıyor: {reason}"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Locked while Roblox is open, because it would undo your changes."
-msgstr ""
+msgstr "Değişikliklerinizi geri alacağı için Roblox açıkken kilitlidir."
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "The same options as Roblox's own menu, read from GlobalBasicSettings. Not all of them work on every setup."
-msgstr ""
+msgstr "Roblox'un kendi menüsündeki seçeneklerin aynısı, GlobalBasicSettings'ten okunur. Hepsi her sistemde çalışmaz."
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Picture"
-msgstr ""
+msgstr "Görüntü"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Graphics level"
-msgstr ""
+msgstr "Grafik düzeyi"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Used from the next launch"
-msgstr ""
+msgstr "Bir sonraki açılıştan itibaren kullanılır"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Manual level"
-msgstr ""
+msgstr "Elle ayarlanan düzey"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Ignored when the graphics level is automatic"
-msgstr ""
+msgstr "Grafik düzeyi otomatikken yok sayılır"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Level in use"
-msgstr ""
+msgstr "Kullanılan düzey"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Counted on a different scale from the graphics level"
-msgstr ""
+msgstr "Grafik düzeyinden farklı bir ölçekle sayılır"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Fullscreen"
-msgstr ""
+msgstr "Tam ekran"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Performance stats"
-msgstr ""
+msgstr "Performans istatistikleri"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Audio"
-msgstr ""
+msgstr "Ses"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Master volume (%)"
-msgstr ""
+msgstr "Ana ses düzeyi (%)"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Voice volume (%)"
-msgstr ""
+msgstr "Konuşma ses düzeyi (%)"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Party volume (%)"
-msgstr ""
+msgstr "Parti ses düzeyi (%)"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Controls"
-msgstr ""
+msgstr "Kontroller"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Camera mode"
-msgstr ""
+msgstr "Kamera modu"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Extra camera mode"
-msgstr ""
+msgstr "Ek kamera modu"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Roblox saves this apart from the camera mode"
-msgstr ""
+msgstr "Roblox bunu kamera modundan ayrı kaydeder"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Movement"
-msgstr ""
+msgstr "Hareket"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Mouse lock"
-msgstr ""
+msgstr "Fare kilidi"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Mouse lock switch adds a key that locks the pointer"
-msgstr ""
+msgstr "Fare kilidi anahtarı, imleci kilitleyen bir tuş ekler"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Flip camera up and down"
-msgstr ""
+msgstr "Kamerayı yukarı aşağı ters çevir"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Camera speed"
-msgstr ""
+msgstr "Kamera hızı"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "First person, horizontal"
-msgstr ""
+msgstr "Birinci şahıs, yatay"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "First person, vertical"
-msgstr ""
+msgstr "Birinci şahıs, dikey"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person, horizontal"
-msgstr ""
+msgstr "Üçüncü şahıs, yatay"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person, vertical"
-msgstr ""
+msgstr "Üçüncü şahıs, dikey"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad"
-msgstr ""
+msgstr "Oyun kolu"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Gamepad camera speed"
-msgstr ""
+msgstr "Oyun kolu kamera hızı"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Rumble (%)"
-msgstr ""
+msgstr "Titreşim (%)"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Screen and chat"
-msgstr ""
+msgstr "Ekran ve sohbet"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Chat"
-msgstr ""
+msgstr "Sohbet"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Player list"
-msgstr ""
+msgstr "Oyuncu listesi"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Player names"
-msgstr ""
+msgstr "Oyuncu adları"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Badge pop-ups"
-msgstr ""
+msgstr "Rozet bildirimleri"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "People page layout"
-msgstr ""
+msgstr "Kişiler sayfası düzeni"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Translate chat"
-msgstr ""
+msgstr "Sohbeti çevir"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Translate button in chat"
-msgstr ""
+msgstr "Sohbette çeviri düğmesi"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "UI navigation key"
-msgstr ""
+msgstr "Arayüzde gezinme tuşu"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Skip tutorials"
-msgstr ""
+msgstr "Eğitimleri atla"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Accessibility"
-msgstr ""
+msgstr "Erişilebilirlik"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Font size"
-msgstr ""
+msgstr "Yazı boyutu"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "See-through panels (%)"
-msgstr ""
+msgstr "Saydam paneller (%)"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "0 is fully solid, 100 is Roblox's default"
-msgstr ""
+msgstr "0 tamamen opaktır, 100 Roblox'un varsayılanıdır"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Less motion"
-msgstr ""
+msgstr "Daha az hareket"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Screen reader"
-msgstr ""
+msgstr "Ekran okuyucu"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "VR comfort"
-msgstr ""
+msgstr "VR konforu"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Comfort level"
-msgstr ""
+msgstr "Konfor düzeyi"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Pick Custom to tune each option yourself"
-msgstr ""
+msgstr "Her seçeneği kendiniz ayarlamak için Özel'i seçin"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Vignette"
-msgstr ""
+msgstr "Kenar karartma"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Smooth rotation"
-msgstr ""
+msgstr "Yumuşak dönüş"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Third person follow camera"
-msgstr ""
+msgstr "Üçüncü şahıs takip kamerası"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: vignette"
-msgstr ""
+msgstr "Özel ön ayar: kenar karartma"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: smooth rotation"
-msgstr ""
+msgstr "Özel ön ayar: yumuşak dönüş"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Custom preset: third person follow camera"
-msgstr ""
+msgstr "Özel ön ayar: üçüncü şahıs takip kamerası"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Profiler overlay"
-msgstr ""
+msgstr "Oyun üstünde profil aracı"
 
 #: src/pages/settings/roblox_settings/mod.rs
 msgid "Profiler in the browser"
-msgstr ""
+msgstr "Tarayıcıda profil aracı"
 
 #: src/pages/settings/roblox_settings/rows.rs
 msgid "Other"
-msgstr ""
+msgstr "Diğer"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Renderer"
-msgstr ""
+msgstr "Görüntü oluşturucu"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Which graphics card renders the game."
-msgstr ""
+msgstr "Oyunu hangi ekran kartının işleyeceği."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Vulkan frame pacing"
-msgstr ""
+msgstr "Vulkan kare zamanlaması"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Immediate gives the lowest delay without V-Sync."
-msgstr ""
+msgstr "Anında, V-Sync olmadan en düşük gecikmeyi verir."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "OpenGL frame pacing"
-msgstr ""
+msgstr "OpenGL kare zamanlaması"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "The same choice for the OpenGL renderer."
-msgstr ""
+msgstr "OpenGL görüntü oluşturucusu için aynı seçim."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Graphics"
-msgstr ""
+msgstr "Grafik"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "How frames get from Roblox to your screen."
-msgstr ""
+msgstr "Karelerin Roblox'tan ekranınıza nasıl geldiği."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "VR needs OpenGL. Turn off Play in VR to change this."
-msgstr ""
+msgstr "VR için OpenGL gerekir. Bunu değiştirmek için VR'da oyna seçeneğini kapatın."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Automatic uses OpenGL on the built-in AMD graphics that run faster with it, and Metal elsewhere."
-msgstr ""
+msgstr "Otomatik, onunla daha hızlı çalışan tümleşik AMD grafiklerinde OpenGL, diğerlerinde Metal kullanır."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Title bar"
-msgstr ""
+msgstr "Başlık çubuğu"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Mac-style puts Roblox's menus in the title bar."
-msgstr ""
+msgstr "Mac tarzı, Roblox'un menülerini başlık çubuğuna koyar."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Roblox menus"
-msgstr ""
+msgstr "Roblox menüleri"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Roblox, Edit and Window. Shortcuts work even without them."
-msgstr ""
+msgstr "Roblox, Düzenle ve Pencere. Kısayollar onlarsız da çalışır."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Command key"
-msgstr ""
+msgstr "Command tuşu"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Acts as ⌘ inside Roblox."
-msgstr ""
+msgstr "Roblox içinde ⌘ gibi davranır."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Edit with Ctrl"
-msgstr ""
+msgstr "Ctrl ile düzenle"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Copy, paste, cut, undo, redo and select all work as on Linux."
-msgstr ""
+msgstr "Kopyala, yapıştır, kes, geri al, yinele ve tümünü seç Linux'taki gibi çalışır."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Plain Ctrl+click"
-msgstr ""
+msgstr "Sade Ctrl+tıklama"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Stops Ctrl+click from turning into a right click."
-msgstr ""
+msgstr "Ctrl+tıklamanın sağ tıklamaya dönüşmesini önler."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Keyboard, mouse &amp; window"
-msgstr ""
+msgstr "Klavye, fare &amp; pencere"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "How Roblox reacts to your keys, mouse and desktop."
-msgstr ""
+msgstr "Roblox'un tuşlarınıza, farenize ve masaüstünüze nasıl tepki verdiği."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Web pages in their own window"
-msgstr ""
+msgstr "Web sayfaları kendi penceresinde"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Helps when pages inside Roblox freeze or stay empty. Needs XylarBlox's Rosemary."
-msgstr ""
+msgstr "Roblox içindeki sayfalar donduğunda veya boş kaldığında işe yarar. XylarBlox'un Rosemary'si gerekir."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Not part of this build of XylarBlox."
-msgstr ""
+msgstr "XylarBlox'un bu derlemesinde yok."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Composite web pages"
-msgstr ""
+msgstr "Web sayfalarını birleştirerek çiz"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Helps when pages inside Roblox flicker or stay empty."
-msgstr ""
+msgstr "Roblox içindeki sayfalar titrediğinde veya boş kaldığında işe yarar."
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Refresh rate (Hz)"
-msgstr ""
+msgstr "Yenileme hızı (Hz)"
 
 #: src/pages/settings/rosemary_options.rs
 msgid "Guest display rate. Automatic follows Player limits above 60 FPS. Studio, VR and lower limits use the monitor."
-msgstr ""
+msgstr "Konuk ekran hızı. Otomatik, 60 FPS üzerindeki Player sınırlarını izler. Studio, VR ve daha düşük sınırlar monitörü kullanır."
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Choose a runner file…"
-msgstr ""
+msgstr "Runner dosyası seç…"
 
 #: src/pages/settings/rosemary_runtime.rs
 #: src/pages/settings/studio.rs
 msgid "Runner"
-msgstr ""
+msgstr "Runner"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Prefix"
-msgstr ""
+msgstr "Prefix"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "The Darwin filesystem Roblox runs in."
-msgstr ""
+msgstr "Roblox'un içinde çalıştığı Darwin dosya sistemi."
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Which Rosemary runs Roblox, and where."
-msgstr ""
+msgstr "Roblox'u hangi Rosemary'nin ve nerede çalıştıracağı."
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Install"
-msgstr ""
+msgstr "Kur"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Repair"
-msgstr ""
+msgstr "Onar"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Prefix status"
-msgstr ""
+msgstr "Prefix durumu"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "No Darwin base yet"
-msgstr ""
+msgstr "Henüz Darwin tabanı yok"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Darwin base {version} is out and arrives at the next launch"
-msgstr ""
+msgstr "Darwin tabanı {version} çıktı ve bir sonraki açılışta gelecek"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Darwin base ready"
-msgstr ""
+msgstr "Darwin tabanı hazır"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Rosemary is missing"
-msgstr ""
+msgstr "Rosemary eksik"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Roblox needs it to run on Linux."
-msgstr ""
+msgstr "Roblox'un Linux'ta çalışması için gerekir."
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Rosemary update"
-msgstr ""
+msgstr "Rosemary güncellemesi"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "{newer_version} arrives at the next launch, or right now if you like."
-msgstr ""
+msgstr "{newer_version} bir sonraki açılışta gelir, isterseniz hemen şimdi."
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Pick a Rosemary runner"
-msgstr ""
+msgstr "Bir Rosemary runner'ı seçin"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Use this one"
-msgstr ""
+msgstr "Bunu kullan"
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "The newest build is fetched at your next launch."
-msgstr ""
+msgstr "En yeni derleme bir sonraki açılışta indirilir."
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Compiled on this computer, for its own processor."
-msgstr ""
+msgstr "Bu bilgisayarda, kendi işlemcisi için derlendi."
 
 #: src/pages/settings/rosemary_runtime.rs
 msgid "Which Rosemary build starts Roblox."
-msgstr ""
+msgstr "Roblox'u hangi Rosemary derlemesinin başlatacağı."
 
 #: src/pages/settings/session.rs
 msgid "Get out of the way"
-msgstr ""
+msgstr "Kenara çekil"
 
 #: src/pages/settings/session.rs
 msgid "The window closes when Roblox opens, and XylarBlox ends with the game"
-msgstr ""
+msgstr "Roblox açılınca pencere kapanır ve XylarBlox oyunla birlikte sona erer"
 
 #: src/pages/settings/session.rs
 msgid "Come back after the game"
-msgstr ""
+msgstr "Oyundan sonra geri gel"
+
+#: src/pages/settings/session.rs
+msgid "Close Roblox when I leave a game"
+msgstr "Oyundan ayrılınca Roblox'u kapat"
+
+#: src/pages/settings/session.rs
+msgid "Instead of going back to Roblox's home. Teleports don't count"
+msgstr "Roblox'un ana sayfasına dönmek yerine. Işınlanmalar sayılmaz"
 
 #: src/pages/settings/session.rs
 msgid "Playtime counter"
-msgstr ""
+msgstr "Oynama süresi sayacı"
 
 #: src/pages/settings/session.rs
 msgid "Your total time in Roblox, on the home page"
-msgstr ""
+msgstr "Ana sayfada, Roblox'ta geçirdiğiniz toplam süre"
 
 #: src/pages/settings/session.rs
 msgid "Tell me where the server is"
-msgstr ""
+msgstr "Sunucunun nerede olduğunu söyle"
 
 #: src/pages/settings/session.rs
 msgid "A notification with the server's city. ipinfo.io receives the server's address and sees yours too"
-msgstr ""
+msgstr "Sunucunun şehrini gösteren bir bildirim. ipinfo.io sunucunun adresini alır, sizinkini de görür"
 
 #: src/pages/settings/session.rs
 msgid "During the game"
-msgstr ""
+msgstr "Oyun sırasında"
 
 #: src/pages/settings/session.rs
 msgid "CPU core limit"
-msgstr ""
+msgstr "CPU çekirdek sınırı"
 
 #: src/pages/settings/session.rs
-msgid "Experimental. 0 means no limit"
-msgstr ""
+msgid "Experimental. Takes the fastest cores first. 0 means no limit"
+msgstr "Deneysel. Önce en hızlı çekirdekleri alır. 0 sınır yok demektir"
 
 #: src/pages/settings/session.rs
 msgid "Video memory (MB)"
-msgstr ""
+msgstr "Ekran kartı belleği (MB)"
 
 #: src/pages/settings/session.rs
 msgid "0 is automatic. A higher number can sharpen blurry textures on integrated graphics"
-msgstr ""
+msgstr "0 otomatiktir. Daha yüksek bir sayı, tümleşik grafikte bulanık dokuları keskinleştirebilir"
+
+#: src/pages/settings/session.rs
+msgid "Memory limit (MB)"
+msgstr "Bellek sınırı (MB)"
+
+#: src/pages/settings/session.rs
+msgid "Closes Roblox before it fills your memory and freezes the PC. 0 means no limit"
+msgstr "Roblox belleğinizi doldurup bilgisayarı dondurmadan önce onu kapatır. 0 sınır yok demektir"
 
 #: src/pages/settings/studio.rs
 msgid "Which Rosemary build starts Studio."
-msgstr ""
+msgstr "Studio'yu hangi Rosemary derlemesinin başlatacağı."
 
 #: src/pages/settings/studio.rs
 msgid "Only for Studio. All other settings count for both."
-msgstr ""
+msgstr "Yalnızca Studio için. Diğer tüm ayarlar ikisi için de geçerlidir."
 
 #: src/pages/settings/support.rs
 msgid "Frees space by dropping downloaded assets. You stay signed in, and Roblox fetches what it needs again"
-msgstr ""
+msgstr "İndirilen içerikleri silerek yer açar. Oturumunuz açık kalır, Roblox ihtiyacı olanı yeniden indirir"
 
 #: src/pages/settings/support.rs
 msgid "Collect"
-msgstr ""
+msgstr "Topla"
 
 #: src/pages/settings/support.rs
 msgid "Diagnostics"
-msgstr ""
+msgstr "Tanılama"
 
 #: src/pages/settings/support.rs
 msgid "One archive for bug reports, with settings, hardware and the latest log. Cookies and join tickets are left out"
-msgstr ""
+msgstr "Hata raporları için ayarları, donanımı ve son günlüğü içeren tek bir arşiv. Çerezler ve katılım biletleri dışarıda bırakılır"
 
 #: src/pages/settings/support.rs
 msgid "Cached files"
-msgstr ""
+msgstr "Önbellekteki dosyalar"
 
 #: src/pages/settings/support.rs
 msgid "{megabytes} MB freed"
-msgstr ""
+msgstr "{megabytes} MB boşaltıldı"
 
 #: src/pages/settings/support.rs
 msgid "About XylarBlox"
-msgstr ""
+msgstr "XylarBlox hakkında"
 
 #: src/pages/settings/support.rs
 msgid "Support"
-msgstr ""
+msgstr "Destek"
 
 #: src/pages/settings/updates.rs
 msgid "Look for updates"
-msgstr ""
+msgstr "Güncelleme ara"
 
 #: src/pages/settings/updates.rs
 msgid "Version"
-msgstr ""
+msgstr "Sürüm"
+
+#: src/pages/settings/video_theme.rs
+msgid "Your video"
+msgstr "Videonuz"
+
+#: src/pages/settings/video_theme.rs
+msgid "Get the video"
+msgstr "Videoyu al"
+
+#: src/pages/settings/video_theme.rs
+msgid "{theme} needs its video once ({size} MB)"
+msgstr "{theme} için videosu bir kez gerekir ({size} MB)"
+
+#: src/pages/settings/video_theme.rs
+msgid "Waiting for the download. The theme starts by itself when it's done"
+msgstr "İndirme bekleniyor. Bitince tema kendiliğinden başlar"
+
+#: src/pages/settings/video_theme.rs
+msgid "Opens its page on MoeWalls. Press Download there and XylarBlox does the rest"
+msgstr "MoeWalls'taki sayfasını açar. Orada Download'a basın, gerisini XylarBlox yapar"
+
+#: src/pages/settings/video_theme.rs
+msgid "Opens its page on MoeWalls. Download the video there, then pick the file here"
+msgstr "MoeWalls'taki sayfasını açar. Videoyu oradan indirin, sonra dosyayı buradan seçin"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Sharpens and smooths the finished picture. It costs a few FPS. Scroll Lock turns it on and off while you play."
+msgstr "Bitmiş görüntüyü keskinleştirir ve yumuşatır. Birkaç FPS'e mal olur. Oynarken Scroll Lock ile açıp kapatabilirsiniz."
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Use vkBasalt"
+msgstr "vkBasalt kullan"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Sharpness (%)"
+msgstr "Keskinlik (%)"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Smooth jagged edges"
+msgstr "Tırtıklı kenarları yumuşat"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "SMAA, before the sharpening"
+msgstr "SMAA, keskinleştirmeden önce"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Shaders"
+msgstr "Gölgelendiriciler"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Using your own effects from {file}"
+msgstr "{file} dosyasındaki kendi efektleriniz kullanılıyor"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Works with the Metal renderer"
+msgstr "Metal görüntü oluşturucusuyla çalışır"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Install vkBasalt with your package manager first"
+msgstr "Önce paket yöneticinizle vkBasalt'ı kurun"
+
+#: src/pages/settings/vkbasalt.rs
+msgid "Needs the Metal renderer, chosen under Graphics"
+msgstr "Grafik bölümünden seçilen Metal görüntü oluşturucusu gerekir"
 
 #: src/pages/settings/vr.rs
 msgid "Play in VR"
-msgstr ""
+msgstr "VR'da oyna"
 
 #: src/pages/settings/vr.rs
 msgid "Show the game in its window too"
-msgstr ""
+msgstr "Oyunu penceresinde de göster"
 
 #: src/pages/settings/vr.rs
 msgid "Copies the headset's picture about 30 times a second. Turn it off for the smoothest VR"
-msgstr ""
+msgstr "Başlığın görüntüsünü saniyede yaklaşık 30 kez kopyalar. En akıcı VR için kapatın"
 
 #: src/pages/settings/vr.rs
 msgid "Headset refresh rate"
-msgstr ""
+msgstr "Başlık yenileme hızı"
 
 #: src/pages/settings/vr.rs
 msgid "A lower rate your PC can hold feels smoother than a higher one it misses"
-msgstr ""
+msgstr "Bilgisayarınızın koruyabildiği düşük bir hız, yetişemediği yüksek bir hızdan daha akıcı hissettirir"
 
 #: src/pages/settings/vr.rs
 msgid "OpenGL on Vulkan (zink)"
-msgstr ""
+msgstr "Vulkan üzerinde OpenGL (zink)"
 
 #: src/pages/settings/vr.rs
 msgid "Runs Roblox's OpenGL renderer on Mesa's Vulkan driver"
-msgstr ""
+msgstr "Roblox'un OpenGL görüntü oluşturucusunu Mesa'nın Vulkan sürücüsünde çalıştırır"
 
 #: src/pages/settings/vr.rs
 msgid "Plays Roblox on a headset through this computer's OpenXR runtime, like SteamVR, WiVRn or Monado. VR uses Roblox's OpenGL renderer."
-msgstr ""
+msgstr "Roblox'u bu bilgisayarın SteamVR, WiVRn veya Monado gibi OpenXR çalışma ortamı üzerinden başlıkta oynatır. VR, Roblox'un OpenGL görüntü oluşturucusunu kullanır."
 
 #: src/pages/settings/vr.rs
 msgid "Render scale (%)"
-msgstr ""
+msgstr "Görüntü ölçeği (%)"
 
 #: src/pages/settings/vr.rs
 msgid "Percent of the headset's recommended resolution. The setting that changes FPS the most"
-msgstr ""
+msgstr "Başlığın önerilen çözünürlüğünün yüzdesi. FPS'i en çok değiştiren ayar"
 
 #: src/pages/settings/vr_access.rs
 msgid "Let XylarBlox reach your headset"
-msgstr ""
+msgstr "XylarBlox'un başlığınıza ulaşmasına izin ver"
 
 #: src/pages/settings/vr_access.rs
 msgid "XylarBlox runs as a Flatpak, so it can't reach this computer's OpenXR runtime yet. Run this in a terminal to let it read where Monado or WiVRn is installed and talk to it, then restart XylarBlox:"
-msgstr ""
+msgstr "XylarBlox bir Flatpak olarak çalışıyor, bu yüzden bu bilgisayarın OpenXR çalışma ortamına henüz ulaşamıyor. Monado veya WiVRn'in kurulu olduğu yeri okuyup onunla konuşabilmesi için bunu bir terminalde çalıştırın, sonra XylarBlox'u yeniden başlatın:"
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Worth a look in Windows"
-msgstr ""
+msgstr "Windows'ta göz atmaya değer"
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Settings that can cost you FPS. XylarBlox shows them and leaves them to you."
-msgstr ""
+msgstr "FPS kaybettirebilecek ayarlar. XylarBlox bunları gösterir ve size bırakır."
 
 #: src/pages/settings/windows_checkup.rs
 msgid "Nothing to improve here"
-msgstr ""
+msgstr "Burada iyileştirilecek bir şey yok"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Graphics API"
-msgstr ""
+msgstr "Grafik API'si"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Automatic suits most computers. If Roblox stutters, try Vulkan and compare"
-msgstr ""
+msgstr "Otomatik çoğu bilgisayara uygundur. Roblox takılıyorsa Vulkan'ı deneyip karşılaştırın"
 
 #: src/pages/settings/windows_performance.rs
 msgid "High performance while playing"
-msgstr ""
+msgstr "Oynarken yüksek performans"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Switches Windows to its High performance power plan and back afterwards. Uses more battery and makes more heat"
-msgstr ""
+msgstr "Windows'u Yüksek performans güç planına, sonra da eskisine geçirir. Daha çok pil harcar ve daha çok ısı üretir"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Priority"
-msgstr ""
+msgstr "Öncelik"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Helps when other programs are busy. High can make voice calls and recordings stutter"
-msgstr ""
+msgstr "Diğer programlar meşgulken işe yarar. Yüksek, sesli aramaları ve kayıtları takıltabilir"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Slow down in the background"
-msgstr ""
+msgstr "Arka planda yavaşlat"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Roblox gives way to other programs while you're in another window"
-msgstr ""
+msgstr "Başka bir penceredeyken Roblox diğer programlara yol verir"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Compress Roblox's files"
-msgstr ""
+msgstr "Roblox'un dosyalarını sıkıştır"
 
 #: src/pages/settings/windows_performance.rs
 msgid "Takes less space on the disk with the compression built into Windows. Turning it off undoes it"
-msgstr ""
+msgstr "Windows'un yerleşik sıkıştırmasıyla diskte daha az yer kaplar. Kapatınca geri alınır"
 
 #: src/state/app_font.rs
 msgid "Wide"
-msgstr ""
+msgstr "Geniş"
 
 #: src/state/fast_flags.rs
 msgid "That isn't a JSON object with flags."
-msgstr ""
+msgstr "Bu, flag içeren bir JSON nesnesi değil."
 
 #: src/state/gamescope.rs
 msgid "Linear (smooth)"
-msgstr ""
+msgstr "Doğrusal (yumuşak)"
 
 #: src/state/gamescope.rs
 msgid "Nearest (blocky)"
-msgstr ""
+msgstr "En yakın (bloklu)"
 
 #: src/state/gamescope.rs
 msgid "Pixel (clean edges)"
-msgstr ""
+msgstr "Piksel (temiz kenarlar)"
 
 #: src/state/gamescope.rs
 msgid "Integer (whole steps)"
-msgstr ""
+msgstr "Tam sayı (tam adımlar)"
 
 #: src/state/gamescope.rs
 msgid "Stretch to fill"
-msgstr ""
+msgstr "Ekranı dolduracak şekilde uzat"
 
 #: src/state/gamescope.rs
 msgid "Full screen"
-msgstr ""
+msgstr "Tam ekran"
 
 #: src/state/gamescope.rs
 msgid "Borderless"
-msgstr ""
+msgstr "Kenarlıksız"
 
 #: src/state/gamescope.rs
 msgid "Window"
-msgstr ""
+msgstr "Pencere"
 
 #: src/state/gamescope_presets.rs
 msgid "Screen size"
-msgstr ""
+msgstr "Ekran boyutu"
 
 #: src/state/gamescope_presets.rs
 msgid "No upscaling"
-msgstr ""
+msgstr "Ölçek yükseltme yok"
 
 #: src/state/launch_mode.rs
 msgid "Go straight into Roblox"
-msgstr ""
+msgstr "Doğrudan Roblox'a gir"
 
 #: src/state/mods.rs
 msgid "Purple crosshair"
-msgstr ""
+msgstr "Mor nişangâh"
 
 #: src/state/mods.rs
 msgid "Dot"
-msgstr ""
+msgstr "Nokta"
 
 #: src/state/mods.rs
 msgid "My own file or folder"
-msgstr ""
+msgstr "Kendi dosyam veya klasörüm"
 
 #: src/state/process_priority.rs
 msgid "Above normal"
-msgstr ""
+msgstr "Normalin üstünde"
 
 #: src/state/process_priority.rs
 msgid "High"
-msgstr ""
+msgstr "Yüksek"
 
 #: src/state/roblox_people.rs
 msgid "Offline"
-msgstr ""
+msgstr "Çevrimdışı"
 
 #: src/state/roblox_people.rs
 msgid "Online"
-msgstr ""
+msgstr "Çevrimiçi"
 
 #: src/state/roblox_people.rs
 msgid "In Studio"
-msgstr ""
+msgstr "Studio'da"
 
 #: src/state/roblox_people.rs
 msgid "Playing"
-msgstr ""
+msgstr "Oynuyor"
 
 #: src/state/rosemary_options.rs
 msgid "Metal (via Vulkan)"
-msgstr ""
+msgstr "Metal (Vulkan üzerinden)"
 
 #: src/state/rosemary_options.rs
 msgid "Immediate (no V-Sync)"
-msgstr ""
+msgstr "Anında (V-Sync yok)"
 
 #: src/state/rosemary_options.rs
 msgid "FIFO (V-Sync)"
-msgstr ""
+msgstr "FIFO (V-Sync)"
 
 #: src/state/rosemary_options.rs
 msgid "FIFO relaxed (adaptive V-Sync)"
-msgstr ""
+msgstr "FIFO gevşek (uyarlanabilir V-Sync)"
 
 #: src/state/rosemary_options.rs
 msgid "Adaptive V-Sync"
-msgstr ""
+msgstr "Uyarlanabilir V-Sync"
 
 #: src/state/rosemary_options.rs
 msgid "Leave it to the headset"
-msgstr ""
+msgstr "Başlığa bırak"
 
 #: src/state/rosemary_options.rs
 msgid "Mac-style"
-msgstr ""
+msgstr "Mac tarzı"
 
 #: src/state/rosemary_options.rs
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 #: src/state.rs
 msgid "Rosemary default"
-msgstr ""
+msgstr "Rosemary varsayılanı"
 
 #: src/state.rs
 msgid "Same as Player"
-msgstr ""
+msgstr "Player ile aynı"
 
 #: src/state.rs
 msgid "Your settings file was unreadable, so everything starts from the defaults."
-msgstr ""
+msgstr "Ayar dosyanız okunamadı, bu yüzden her şey varsayılanlarla başlıyor."
 
 #: src/state.rs
 msgid "These settings had unknown values and went back to their defaults: {names}."
-msgstr ""
+msgstr "Şu ayarlarda bilinmeyen değerler vardı ve varsayılanlarına döndüler: {names}."
 
 #: src/state.rs
 msgid "{what_happened} The old file is kept at {path}."
-msgstr ""
+msgstr "{what_happened} Eski dosya şurada duruyor: {path}."
 
 #: src/state.rs
 msgid "{path} couldn't be opened ({error}), so everything starts from the defaults."
-msgstr ""
+msgstr "{path} açılamadı ({error}), bu yüzden her şey varsayılanlarla başlıyor."
+
+#: src/theme.rs
+msgid "Your own video"
+msgstr "Kendi videonuz"
 
 #: src/xylarblox.rs
 msgid "Servers"
-msgstr ""
-
+msgstr "Sunucular"
