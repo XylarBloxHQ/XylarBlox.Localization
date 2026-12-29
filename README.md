@@ -32,7 +32,7 @@ Everything is in `lang/`, with one file per language:
 | :---: | :---: |
 | [<img src="https://github.com/mrmariixx.png?size=96" width="64" alt=""><br>**Mrmariix**](https://github.com/mrmariixx) | [<img src="https://github.com/KingAR1000.png?size=96" width="64" alt=""><br>**KingAR1000**](https://github.com/KingAR1000) |
 
-Translated by:
+other contributors!! THANKS GUYS I LOVE YOU :)
 
 | Who | Language |
 | --- | --- |
