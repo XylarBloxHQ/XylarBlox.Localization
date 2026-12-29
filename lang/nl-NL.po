@@ -13,15 +13,15 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: Dutch\n"
 "Language: nl_NL\n"
-"PO-Revision-Date: 2026-12-29 02:46\n"
+"PO-Revision-Date: 2026-12-29 17:21\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
-msgstr ""
+msgstr "Nederlands"
 
 #: src/backend/account.rs
 msgid "Quit Roblox first. While it's open it would write the session back."
-msgstr ""
+msgstr "Sluit Roblox eerst af. Zolang het open is, wordt de sessie teruggeschreven."
 
 #: src/backend/account.rs
 msgid "Signing out only works for the prefix XylarBlox manages."
@@ -29,7 +29,7 @@ msgstr ""
 
 #: src/backend/accounts.rs
 msgid "Quit Roblox before you change accounts."
-msgstr ""
+msgstr "Sluit Roblox voordat je van account wisselt."
 
 #: src/backend/accounts.rs
 msgid "Accounts only work with the prefix XylarBlox manages."
@@ -38,7 +38,7 @@ msgstr ""
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Quit Roblox before you clear its cache."
-msgstr ""
+msgstr "Sluit Roblox af voordat je de cache wist."
 
 #: src/backend/cache.rs
 msgid "Only the cache of the prefix XylarBlox manages can be cleared."
@@ -47,11 +47,11 @@ msgstr ""
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Emptying the Roblox cache"
-msgstr ""
+msgstr "De Roblox cache legen"
 
 #: src/backend/desktop_entries.rs
 msgid "Shows the XylarBlox window"
-msgstr ""
+msgstr "Toont het XylarBlox venster"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox"
@@ -59,7 +59,7 @@ msgstr ""
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox Studio"
-msgstr ""
+msgstr "Gaat rechtstreeks naar Roblox Studio"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into this Roblox game"
@@ -101,7 +101,7 @@ msgstr ""
 
 #: src/backend/handlers.rs
 msgid "Sends Roblox links to XylarBlox"
-msgstr ""
+msgstr "Stuurt Roblox koppelingen naar XylarBlox"
 
 #: src/backend/installed_settings.rs
 msgid "Settings worker stopped unexpectedly"
@@ -109,7 +109,7 @@ msgstr ""
 
 #: src/backend/macos.rs
 msgid "Invalid server identifier"
-msgstr ""
+msgstr "Ongeldige server-ID"
 
 #: src/backend/memory_limit.rs
 msgid "Roblox went over your memory limit, so XylarBlox closed it."

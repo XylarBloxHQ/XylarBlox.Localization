@@ -13,15 +13,15 @@ msgstr ""
 "X-Crowdin-File-ID: 6\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-12-29 02:46\n"
+"PO-Revision-Date: 2026-12-29 13:16\n"
 
 #. For example: Italiano
 msgid "Your language's name, as its speakers write it"
-msgstr ""
+msgstr "اسم لغتك، بينما يكتبها المتحدثون"
 
 #: src/backend/account.rs
 msgid "Quit Roblox first. While it's open it would write the session back."
-msgstr ""
+msgstr "أخرج من Roblox أولاً. في أثناء فتحها سوف يكتب جَلسة مرة أخرى."
 
 #: src/backend/account.rs
 msgid "Signing out only works for the prefix XylarBlox manages."
@@ -29,7 +29,7 @@ msgstr ""
 
 #: src/backend/accounts.rs
 msgid "Quit Roblox before you change accounts."
-msgstr ""
+msgstr "أغلق Roblox قبل تغيير الحسابات."
 
 #: src/backend/accounts.rs
 msgid "Accounts only work with the prefix XylarBlox manages."
@@ -38,7 +38,7 @@ msgstr ""
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Quit Roblox before you clear its cache."
-msgstr ""
+msgstr "أغلق Roblox قبل مسح ذاكرة التخزين المؤقت"
 
 #: src/backend/cache.rs
 msgid "Only the cache of the prefix XylarBlox manages can be cleared."
@@ -47,49 +47,49 @@ msgstr ""
 #: src/backend/cache.rs
 #: src/backend/windows/cache.rs
 msgid "Emptying the Roblox cache"
-msgstr ""
+msgstr "مسح ذاكرة التخزين المؤقت Roblox"
 
 #: src/backend/desktop_entries.rs
 msgid "Shows the XylarBlox window"
-msgstr ""
+msgstr "إظهار نافذة XylarBlox"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox"
-msgstr ""
+msgstr "ينتقل مباشرة إلى Roblox"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into Roblox Studio"
-msgstr ""
+msgstr "ينتقل مباشرة إلى استوديو Roblox"
 
 #: src/backend/desktop_entries.rs
 msgid "Goes straight into this Roblox game"
-msgstr ""
+msgstr "يذهب مباشرة إلى لعبة Roblox هذه"
 
 #: src/backend/destination.rs
 msgid "Searching {region_label} for a server"
-msgstr ""
+msgstr "البحث {region_label} عن خادم"
 
 #: src/backend/diagnostics.rs
 msgid "Gathering diagnostics"
-msgstr ""
+msgstr "جمع العمليات"
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
 msgid "Handle Roblox links"
-msgstr ""
+msgstr "التعامل مع روابط Roblox"
 
 #: src/backend/handlers.rs
 #: src/backend/windows/handlers.rs
 msgid "Handle Roblox Studio links"
-msgstr ""
+msgstr "التعامل مع روابط استوديو Roblox"
 
 #: src/backend/handlers.rs
 msgid "Handle place files"
-msgstr ""
+msgstr "التعامل مع ملفات المكان"
 
 #: src/backend/handlers.rs
 msgid "The Play button on roblox.com (roblox:// and roblox-player:)"
-msgstr ""
+msgstr "زر اللعب على roblox.com (roblox:// و roblox-player:)"
 
 #: src/backend/handlers.rs
 msgid "Edit in Studio and Studio sign-in (roblox-studio: and roblox-studio-auth:)"
@@ -125,15 +125,15 @@ msgstr ""
 
 #: src/backend/roblox.rs
 msgid "Fetching {name} {version}"
-msgstr ""
+msgstr "جلب {name} {version}"
 
 #: src/backend/roblox.rs
 msgid "Moving {name} up to {version}"
-msgstr ""
+msgstr "نقل {name} إلى {version}"
 
 #: src/backend/roblox.rs
 msgid "Setting up {name} {version}"
-msgstr ""
+msgstr "جارٍ إعداد {name} {version}"
 
 #: src/backend/roblox.rs
 msgid "Looking for a newer {app}"
@@ -141,7 +141,7 @@ msgstr ""
 
 #: src/backend/roblox_watch.rs
 msgid "Roblox is listening"
-msgstr ""
+msgstr "روبلوكس يستمع"
 
 #: src/backend/roblox_watch.rs
 msgid "Your microphone is on"
@@ -153,7 +153,7 @@ msgstr ""
 
 #: src/backend/server_location.rs
 msgid "This server runs in {location}"
-msgstr ""
+msgstr "يعمل هذا الخادم في {location}"
 
 #: src/backend/side_windows.rs
 #: src/backend.rs
@@ -162,15 +162,15 @@ msgstr ""
 
 #: src/backend/side_windows.rs
 msgid "Preparing the other account"
-msgstr ""
+msgstr "تجهيز الحساب الآخر"
 
 #: src/backend/side_windows.rs
 msgid "Roblox was closed in the meantime, so the other account wasn't opened."
-msgstr ""
+msgstr "تم إغلاق Roblox في هذه الأثناء، لذلك لم يتم فتح الحساب الآخر."
 
 #: src/backend/side_windows.rs
 msgid "The other account's sign-in couldn't be unlocked. Unlock your keyring and try again."
-msgstr ""
+msgstr "لا يمكن فتح تسجيل الدخول للحساب الآخر. افتح المفتاح الخاص بك ثم حاول مرة أخرى."
 
 #: src/backend/side_windows.rs
 msgid "The window playing as {account} closed by itself."
@@ -383,16 +383,16 @@ msgstr ""
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in again"
-msgstr ""
+msgstr "سجل الدخول مرة أخرى"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Sign in to Roblox"
-msgstr ""
+msgstr "تسجيل الدخول إلى Roblox"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 #: src/pages/roblox_menu/home.rs
 msgid "Continue"
-msgstr ""
+msgstr "المتابعة"
 
 #: src/components/custom_ui/sign_in_prompt.rs
 msgid "Asking Roblox…"
